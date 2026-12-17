@@ -6,11 +6,11 @@ from pathlib import Path
 import json,os
 os.chdir(Path(__file__).resolve().parents[1])
 for k,f in [('n','NotoSans-Regular'),('b','NotoSans-Bold'),('s','NotoSerif-Bold'),('i','NotoSerif-Italic')]:
- fm.registerFont(TTFont(k,'/usr/share/fonts/truetype/noto/'+f+'.ttf'))
+ fm.registerFont(TTFont(k,str(Path(os.getenv('NOTO_FONTS','/usr/share/fonts/truetype/noto'))/(f+'.ttf'))))
 C=canvas.Canvas('docs/Carsamba-Sofrasi.pdf',pagesize=(600,840),pageCompression=1)
 C.setTitle('Çarşamba Sofrası  /  Oyun tasarım kitabı');C.setAuthor('İzleme Kulübü')
 ink='#32132a';dark='#48203b'; red='#983a36'; gold='#ffca74';cream='#fff4db'; paper='#fff9ed';muted='#72515a';teal='#145f55';mint='#a5e3c9';line='#e6cfb0'
-def get(n): return json.load(open(n+'.json'))
+def get(n): return json.load(open(n+'.json',encoding='utf-8'))
 P,H,A,E,B,R=[get('data/'+n) for n in ('characters','personal','common','episodes','bonds','rules')]
 T=R['tags']; O=get('docs/report'); X=get('data/retorts')
 def name(id):return P[id-1]['name']

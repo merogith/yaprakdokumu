@@ -3,3 +3,10 @@ node_modules/
 *.log
 __pycache__/
 .env
+.env.*
+*.pem
+*.key
+*.bundle
+*.zip
+.venv/
+Thumbs.db

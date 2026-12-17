@@ -51,3 +51,9 @@ node tools/smoke.mjs
 ## GitHub Pages
 
 Depo adı `yaprakdokumu`. Yayın kaynağı olarak `main` dalının kökü seçildiğinde ek derleme gerekmez. Uygulama, manifest ve servis çalışanı göreli yollar kullanır. İlk başarılı çevrimiçi yüklemeden sonra destekleyen tarayıcıların kurulum seçeneği veya iPhone’da Safari’nin Ana Ekrana Ekle menüsü kullanılabilir. Gerçek telefon kurulumu ve canlı yayın ayrıca doğrulanmalıdır.
+
+## Codex Desktop ve GitHub
+
+[Kurulum, eşitleme ve yayın](GITHUB.md) · [Proje notları](AGENTS.md)
+
+ZIP ile gelen projede `node tools/sync.mjs restore` Git geçmişini korur. `init` yayınlanabilir oyun deposunu kurar. `sync` bir seferlik eşitler. `watch` açık kaldığı sürece temiz çalışma ağacındaki commit’leri iki yönde denetler. `pages` ayrıca GitHub Pages yayınını ayarlar.

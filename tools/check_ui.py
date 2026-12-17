@@ -1,4 +1,4 @@
-import os,json,threading
+import os,json,threading,shutil
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -12,7 +12,8 @@ class Handler(SimpleHTTPRequestHandler):
 srv=ThreadingHTTPServer(('127.0.0.1',0),Handler)
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ chromium=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium') or shutil.which('chromium-browser')
+ b=pw.chromium.launch(executable_path=chromium)
  for width,height in [(390,844),(1280,820),(320,620)]:
   p=b.new_page(viewport={'width':width,'height':height})
   errors=[];p.set_default_timeout(6000)
@@ -52,7 +53,7 @@ with sync_playwright() as pw:
  p.wait_for_function('!!navigator.serviceWorker.controller')
  p.context.set_offline(True)
  p.set_default_timeout(4500)
- plan=json.loads(Path('docs/finals.json').read_text())['Perde yeniden açılıyor']
+ plan=json.loads(Path('docs/finals.json').read_text(encoding='utf-8'))['Perde yeniden açılıyor']
  def tap(sel,i=0):p.locator(sel).nth(i).dispatch_event('click')
  def check():
   assert p.evaluate('document.documentElement.scrollWidth')==390
