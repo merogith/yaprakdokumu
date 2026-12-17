@@ -1,5 +1,5 @@
 const prefix='merogith-yaprakdokumu-';
-const cacheName=prefix+'77a475a984d81396';
+const cacheName=prefix+'f6d04a5782c8c5de';
 const assets=['./','./index.html','./app.webmanifest','./simge192.png','./simge512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(
  assets.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'}))
@@ -13,12 +13,21 @@ self.addEventListener('fetch',event=>{
  const u=new URL(event.request.url);u.search='';u.hash='';
  const url=u.href;if(!assets.some(a=>new URL(a,self.registration.scope).href===url))return;
  event.respondWith((async()=>{
-  const cache=await caches.open(cacheName);
+  const cache=await caches.open(cacheName),saved=await cache.match(url);
+  if(saved&&self.navigator.onLine===false)return saved;
+  const controller=new AbortController();
+  let timer;
   try{
-   const result=await fetch(event.request);
-   if(result.ok&&!result.redirected)await cache.put(url,result.clone()).catch(()=>{});
-   if(result.ok)return result;
-   return (await cache.match(url))||result;
-  }catch{ return (await cache.match(url))||Response.error(); }
+   const request=fetch(event.request,{signal:controller.signal}).then(async result=>{
+    if(result.ok&&!result.redirected)await cache.put(url,result.clone()).catch(()=>{});
+    return result.ok?result:saved||result;
+   });
+   // Bağlantı var görünse bile sunucu hiç yanıt vermeyebilir.
+   if(!saved)return await request;
+   return await Promise.race([request,new Promise(resolve=>{
+    timer=setTimeout(()=>{resolve(saved);controller.abort()},1800);
+   })]);
+  }catch{ return saved||Response.error(); }
+  finally{clearTimeout(timer)}
  })());
 });

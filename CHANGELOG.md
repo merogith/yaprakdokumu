@@ -1,5 +1,10 @@
 # Değişiklik kaydı
 
+## 17 Aralık 2026 · Çevrimdışı açılış
+
+- Kayıtlı sürümü olan oyunda yanıtsız ağ isteği açılışı engelleyebiliyordu. Çevrimdışıyken doğrudan önbellek kullanılıyor. Bağlantı varken yanıt gelmezse 1,8 saniye sonra önbellekteki dosya açılıyor.
+- Test sunucusunda yanıtsız bağlantı ve aynı profilde ikinci tarayıcı işlemiyle çevrimdışı açılış sınanıyor.
+
 ## 17 Aralık 2026 · Mobil sofra ve dördüncü kural sürümü
 
 - Dikey ve yatay telefonda masa, karar kartları, profil ve seyir defteri yenilendi. [Yeni salon ve masa](design/ART.md), özgün portreler ve Türkçe karakter içeren yazı tipleri çevrimdışı açılıyor.

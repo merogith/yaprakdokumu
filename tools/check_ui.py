@@ -1,4 +1,5 @@
 import argparse,hashlib,os,json,threading,shutil
+from tempfile import TemporaryDirectory
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -8,8 +9,17 @@ parser=argparse.ArgumentParser()
 parser.add_argument('--live',action='store_true',help='GitHub Pages sürümünü yerel derlemeyle karşılaştır')
 parser.add_argument('--screenshots',action='store_true',help='docs içindeki üç görseli yeniden üret')
 args=parser.parse_args()
+waiting=threading.Event()
+release=threading.Event()
 class Handler(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
+ def do_GET(self):
+  if self.path=='/yaprakdokumu/?yavas':
+   waiting.set()
+   release.wait(12)
+   self.close_connection=True
+   return
+  super().do_GET()
  def translate_path(self,s):
   if not s.startswith('/yaprakdokumu/'):return str(base / 'not-found')
   return super().translate_path(s[len('/yaprakdokumu'):])
@@ -93,6 +103,13 @@ with sync_playwright() as pw:
   p.wait_for_function('!!navigator.serviceWorker.controller')
   assert p.locator('.episode').count()==1,'Masanın bölüm bağı eksik'
   if width==390:installed(p)
+  if width==390 and not args.live:
+   try:
+    res=p.goto(url+'?yavas',timeout=6500)
+    assert waiting.is_set() and res.from_service_worker and res.status==200
+    assert p.locator('.seat').count()==6
+    print('Yanıtsız bağlantıda kayıtlı sürüm açıldı.')
+   finally:release.set()
   assert len(p.locator('.seat').all())==6
   assert '3. sözde' in p.locator('article').inner_text()
   assert p.evaluate('document.documentElement.scrollWidth')==width
@@ -207,4 +224,24 @@ with sync_playwright() as pw:
  print('24 akşam, sekiz karar, 24 kaynak bağlantısı, son ekran ve çevrimdışı yeniden yüklemeler geçti.')
  p.close()
  b.close()
+ # Aynı profilde tarayıcı işlemini kapat ve ağı keserek yepyeni bir süreç başlat.
+ with TemporaryDirectory(prefix='sofra-cold-') as profile:
+  for offline in [False,True]:
+   ctx=pw.chromium.launch_persistent_context(profile,executable_path=chromium,
+       viewport={'width':390,'height':844},has_touch=True,is_mobile=True,offline=offline)
+   try:
+    page=ctx.pages[0]
+    errors=[];monitor(page,errors)
+    res=page.goto(url,wait_until='domcontentloaded',timeout=30000 if args.live else 12000)
+    page.wait_for_function('!!navigator.serviceWorker.controller')
+    if offline:assert res.from_service_worker
+    else:
+     page.locator('nav button').first.tap()
+     page.locator('nav button').first.tap()
+     expected=page.evaluate("localStorage.getItem('carsamba.kulup.1')")
+    assert page.evaluate("[phase,picks,g.version]")==['reply',['left'],4]
+    assert expected==page.evaluate("localStorage.getItem('carsamba.kulup.1')")
+    assert not errors,errors
+   finally:ctx.close()
+ print('Tarayıcı tamamen kapatıldı. Çevrimdışı açılışta kayıtlı karar ve cevap geri geldi.')
 if not args.live:srv.shutdown()

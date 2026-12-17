@@ -19,6 +19,8 @@ Kural sürümü 4. Kartları kaydırarak veya düğmeyle seçebilirsin. Komşula
 | İçerik ve model | Akşam başına 60 farklı halka düzeni, 128 otomatik kampanya, 24 konuşmacı ve ileride geri dönen 16 karar kontrol edildi. |
 | Kayıt | Üç final kayıttan açıldı. Sürüm 3 açılışı, itirazı, fotoğrafı ve 66 yapraklı finali yeniden oynatıldı. Geçersiz veri yedeklendi. Yedekleme engellendiğinde önceki veri korundu. |
 | Tarayıcı | 320, 375, 390, 844 ve 1280 piksel genişliklerinde hazırlık, karar, ileri sarma ve çevrimdışı yeniden yükleme geçti. 320 × 640 ekranda 192 karar ve 24 bölüm bağlantısı sınandı. Klavye, iki yönlü kaydırma, kısa hareket iptali ve hareketi azaltma ayarı denetlendi. |
+| Çevrimdışı açılış | Yanıtsız bağlantıda ve tarayıcı tamamen kapatıldıktan sonra aynı profille yeni işlemde kayıt kontrol edilir. |
+| Mobil sürüm | [3de2c20 çalışması](https://github.com/merogith/yaprakdokumu/actions/runs/50073315299) geçti. Canlı adreste beş dosya eşleşti. Tarayıcı tamamen kapatıldığında görülen ağ beklemesi için süre sınırı ve iki test eklendi. |
 | İlk yayın | [526daca çalışması](https://github.com/merogith/yaprakdokumu/actions/runs/50034185505) başarılı. Canlı HTTPS yanıtları 200. Beş dosya yerel derlemeyle aynı. İlk yayındaki iki karar sürüm geçişinden sonra çevrimdışı açıldı. |
 | Git | İkinci izleyici engellendi. Bağlantı kesilmesi, bekleyen taslak, ayrışma ve eski derleme senaryoları iki yerel kopyada doğrulandı. İzleyici `83565df` commit’ini GitHub’a kendisi gönderdi. |
 
