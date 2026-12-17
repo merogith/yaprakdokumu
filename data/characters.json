@@ -1,0 +1,626 @@
+[
+  {
+    "id": 1,
+    "name": "Meral",
+    "age": 61,
+    "role": "Kulübün kurucusu",
+    "bio": "Evinin salonunu haftada bir komşulara açtı. Kız kardeşi Şükran’la yirmi yıllık bir kira hesabını kapatamadı.",
+    "portrait": "Gümüş küt saç, iri mor halka küpe, limon sarısı döpiyes. Kaşı kalemin ucuyla birlikte kalkar.",
+    "talk": 5,
+    "temper": 4,
+    "tact": 3,
+    "likes": [
+      "is",
+      "aile"
+    ],
+    "hates": [
+      "sir",
+      "para"
+    ],
+    "trait": "kursu",
+    "traitName": "Kürsü meraklısı",
+    "aside": "Masa benim evdeyse niye kapının orada oturuyorum?",
+    "insistence": 5,
+    "trigger": "aile",
+    "signature": "Evin tapusu bende, son söz de mi?",
+    "motive": "Evi tekrar yalnız kendine kalsın istiyor ama çarşambadan vazgeçemiyor."
+  },
+  {
+    "id": 2,
+    "name": "Sadi",
+    "age": 65,
+    "role": "Aidat sorumlusu",
+    "bio": "Meral’in karşı komşusu. Ekin’in babası. Mutfak defterinde silgi kullananı aidattan men etmek ister.",
+    "portrait": "Buğulu kehribar gözlük, ince beyaz bıyık, fıstık yeşili süveter. Konuşurken gözlüğünü burnunun ucuna indirir.",
+    "talk": 3,
+    "temper": 2,
+    "tact": 4,
+    "likes": [
+      "para",
+      "aile"
+    ],
+    "hates": [
+      "is",
+      "ask"
+    ],
+    "trait": "hesap",
+    "traitName": "Hesap kitap",
+    "aside": "Kızıma harçlık verdim. Açıklamaya bağış yazmış.",
+    "insistence": 4,
+    "trigger": "para",
+    "signature": "Kuruşu kuruşuna",
+    "motive": "Kızına para vermeden destek olmayı öğrenmek istiyor."
+  },
+  {
+    "id": 3,
+    "name": "Ekin",
+    "age": 29,
+    "role": "Podcast yayıncısı",
+    "bio": "Sadi’nin kızı. Yeni ayrıldığı sevgilisini programın ilk bölümüne konuk aldı. Hâlâ telifi konuşuyorlar.",
+    "portrait": "Bakır rengi kısa perçem, tek kaşta çizik, petrol mavisi saten ceket. Bir kulağını hep açıkta bırakır.",
+    "talk": 4,
+    "temper": 3,
+    "tact": 2,
+    "likes": [
+      "is",
+      "ask"
+    ],
+    "hates": [
+      "aile",
+      "para"
+    ],
+    "trait": "yanki",
+    "traitName": "Bir de şu var",
+    "aside": "Babam ilk defa sözümü kesmedi. Mikrofon kapalıymış.",
+    "insistence": 3,
+    "trigger": "sir",
+    "signature": "Kayıttayız",
+    "motive": "Babasının onu takip etmeden dinlemesini istiyor."
+  },
+  {
+    "id": 4,
+    "name": "Bora",
+    "age": 34,
+    "role": "Esnaf lokantacısı",
+    "bio": "Meral’in yeğeni. Her akşam altı kişiye yemek çıkarır. Bir kere de o sıcak yemek yemek istiyor.",
+    "portrait": "Koyu kıvırcık saç, badem biçimli gözler, çivit mavisi önlük. Kulağının arkasında hep bir kalem var.",
+    "talk": 2,
+    "temper": 5,
+    "tact": 2,
+    "likes": [
+      "is",
+      "aile"
+    ],
+    "hates": [
+      "para",
+      "itibar"
+    ],
+    "trait": "fitil",
+    "traitName": "Kısa fitil",
+    "aside": "Pilavı da ben mi izleyeyim?",
+    "insistence": 5,
+    "trigger": "is",
+    "signature": "Önlüğü sen giy",
+    "motive": "Yemek hazırlayanın da sofrada oturmasını savunuyor."
+  },
+  {
+    "id": 5,
+    "name": "Şükran",
+    "age": 67,
+    "role": "Eski sinema gişecisi",
+    "bio": "Meral’in kız kardeşi. Kapanan yazlık sinemanın biletlerini saklıyor. Bir gün mahallede perdeyi yeniden kurmak istiyor.",
+    "portrait": "Beyaz kabarık bukleler, çiçek biçimli gözlük zinciri, erik moru bluz. Sır verirken gözlüklerini çıkarır.",
+    "talk": 4,
+    "temper": 2,
+    "tact": 5,
+    "likes": [
+      "ask",
+      "sir"
+    ],
+    "hates": [
+      "itibar",
+      "is"
+    ],
+    "trait": "tampon",
+    "traitName": "Tatlı dil",
+    "aside": "Bizim zamanımızda sevgili değiştirmek için arayı beklerdin.",
+    "insistence": 4,
+    "trigger": "aile",
+    "signature": "Hatırası var",
+    "motive": "Sinemayı kardeşiyle yeniden açmak istiyor."
+  },
+  {
+    "id": 6,
+    "name": "Tarık",
+    "age": 45,
+    "role": "Apartman görevlisi",
+    "bio": "Çatı katında oturuyor. Çalışma saati bittikten sonra da herkese iyilik yapıyor. Oğlu Doruk bunu hiç komik bulmuyor.",
+    "portrait": "Parlak siyah yan ayrım, uykusuz gözler, dar bordo papyon. Gülümserken sol omzu kalkar.",
+    "talk": 3,
+    "temper": 1,
+    "tact": 5,
+    "likes": [
+      "itibar",
+      "is"
+    ],
+    "hates": [
+      "sir",
+      "ask"
+    ],
+    "trait": "tampon",
+    "traitName": "Tatlı dil",
+    "aside": "İzin günüm çarşamba. Yani kâğıt üzerinde.",
+    "insistence": 2,
+    "trigger": "itibar",
+    "signature": "Ben hallederim",
+    "motive": "Oğluna mesai dışında bir akşam ayırmak istiyor."
+  },
+  {
+    "id": 7,
+    "name": "İpek",
+    "age": 36,
+    "role": "Alt yazı çevirmeni",
+    "bio": "Ozan’la boşandıktan sonra kulübü dönüşümlü kullanmayı denediler. İkisi de çarşambadan vazgeçmedi.",
+    "portrait": "Siyah örgü topuz, uzun inci küpe, beyaz kruvaze takım. Tırnağıyla kuponun kenarını katlar.",
+    "talk": 4,
+    "temper": 4,
+    "tact": 2,
+    "likes": [
+      "ask",
+      "itibar"
+    ],
+    "hates": [
+      "para",
+      "aile"
+    ],
+    "trait": "fitil",
+    "traitName": "Kısa fitil",
+    "aside": "Ayrılıkta koltuk onun, kumanda benim. Mükemmel bir düzen.",
+    "insistence": 5,
+    "trigger": "ask",
+    "signature": "Cümle bitmedi",
+    "motive": "Boşandı diye arkadaşlarını da bölüşmeyi reddediyor."
+  },
+  {
+    "id": 8,
+    "name": "Ozan",
+    "age": 38,
+    "role": "Emlak fotoğrafçısı",
+    "bio": "İpek’in eski eşi. Geniş açıyla çektiği odalara sığmayan mobilyalardan komisyon almayı düşünüyor.",
+    "portrait": "Hafif kırlaşan kirli sakal, dağınık dalgalı saç, soluk turuncu polo yaka. Ağzı hep bir kelime daha söyleyecek gibi aralık.",
+    "talk": 5,
+    "temper": 3,
+    "tact": 1,
+    "likes": [
+      "aile",
+      "para"
+    ],
+    "hates": [
+      "sir",
+      "is"
+    ],
+    "trait": "yanki",
+    "traitName": "Bir de şu var",
+    "aside": "Yalnızım demedim. Salon boş dedim.",
+    "insistence": 5,
+    "trigger": "ask",
+    "signature": "Son bir izah",
+    "motive": "Yakınlığını şaka arkasına gizliyor."
+  },
+  {
+    "id": 9,
+    "name": "Jale",
+    "age": 43,
+    "role": "Arabulucu",
+    "bio": "İpek’in en yakın arkadaşı. Mesleki tarafsızlığı apartman kapısında bitiyor.",
+    "portrait": "Asimetrik kestane saç, köşeli siyah çerçeve, krem rengi yelek. Düşünürken kalemi havada sabit durur.",
+    "talk": 2,
+    "temper": 2,
+    "tact": 5,
+    "likes": [
+      "para",
+      "sir"
+    ],
+    "hates": [
+      "aile",
+      "ask"
+    ],
+    "trait": "hesap",
+    "traitName": "Hesap kitap",
+    "aside": "İtirazını alayım, kararı zaten vermiştim.",
+    "insistence": 3,
+    "trigger": "sir",
+    "signature": "İki tarafı da dinle",
+    "motive": "Yakın arkadaşını korumak için arabuluculuk sınırını zorluyor."
+  },
+  {
+    "id": 10,
+    "name": "Muammer",
+    "age": 58,
+    "role": "Yönetim başkanı",
+    "bio": "Binanın ortak odasını depo yapmak istiyor. Her hafta odada film izleyen ilk kişi de kendisi.",
+    "portrait": "Kel tepe, iki yanda gür beyaz saç, kiremit ceket ve gök mavisi fular. Çenesini kaldırıp uzağa bakar.",
+    "talk": 4,
+    "temper": 4,
+    "tact": 1,
+    "likes": [
+      "para",
+      "itibar"
+    ],
+    "hates": [
+      "is",
+      "sir"
+    ],
+    "trait": "kursu",
+    "traitName": "Kürsü meraklısı",
+    "aside": "Ben karşıyım. Yerimi tutun.",
+    "insistence": 4,
+    "trigger": "para",
+    "signature": "Yönetmeliği okudum",
+    "motive": "Odayı yönetmek istiyor, boş kalmasına da dayanamıyor."
+  },
+  {
+    "id": 11,
+    "name": "Pelin",
+    "age": 27,
+    "role": "Video editörü",
+    "bio": "Mahallenin kısa video hesabını yönetiyor. Yakın arkadaşlar listesinde 14 bin kişi var.",
+    "portrait": "Yüksek koyu at kuyruğu, göz pınarında minik gümüş yıldız, canlı yeşil askılı bluz. Çenesini ışığa doğru çevirir.",
+    "talk": 5,
+    "temper": 3,
+    "tact": 2,
+    "likes": [
+      "itibar",
+      "sir"
+    ],
+    "hates": [
+      "aile",
+      "is"
+    ],
+    "trait": "yanki",
+    "traitName": "Bir de şu var",
+    "aside": "Özel hesap abla. Herkesi tek tek kabul ediyorum.",
+    "insistence": 5,
+    "trigger": "itibar",
+    "signature": "Sadece yakınlar",
+    "motive": "Çekim izniyle ilgi görme isteği arasında kalıyor."
+  },
+  {
+    "id": 12,
+    "name": "Murat",
+    "age": 42,
+    "role": "Belgeselci",
+    "bio": "İlk günden beri kulübü kayda almak istiyor. İnsanların kamerayı unutması için objektifi çaydanlıkla gizledi.",
+    "portrait": "Tuz biber kısa sakal, geriye çevrilmiş lacivert kep, taş rengi cepli yelek. Tek gözünü kısarak dinler.",
+    "talk": 1,
+    "temper": 2,
+    "tact": 4,
+    "likes": [
+      "sir",
+      "is"
+    ],
+    "hates": [
+      "itibar",
+      "ask"
+    ],
+    "trait": "tanik",
+    "traitName": "Görgü tanığı",
+    "aside": "Bu kadar doğal olmayın. Annem de izleyecek.",
+    "insistence": 3,
+    "trigger": "sir",
+    "signature": "Ham bant",
+    "motive": "Bir anıyı kaydederken o anı kaçırmaktan korkuyor."
+  },
+  {
+    "id": 13,
+    "name": "Zuhal",
+    "age": 51,
+    "role": "Koro şefi",
+    "bio": "Eski bir açık hava sinemasında sahneye çıkmış. Dizinin müziğine koro yazıyor, sözler herkesin son kavgasından.",
+    "portrait": "Kızıl kabarık dalgalar, altın rengi far, siyah payetli ceket. Bir elini hep kalbinin üstünde tutar.",
+    "talk": 4,
+    "temper": 4,
+    "tact": 3,
+    "likes": [
+      "ask",
+      "itibar"
+    ],
+    "hates": [
+      "para",
+      "aile"
+    ],
+    "trait": "yanki",
+    "traitName": "Bir de şu var",
+    "aside": "Nefes alın. Bilhassa kavga edenler.",
+    "insistence": 4,
+    "trigger": "ask",
+    "signature": "Ses ver",
+    "motive": "Mahallenin tek bir şarkı üzerinde anlaşmasını hayal ediyor."
+  },
+  {
+    "id": 14,
+    "name": "Vedat",
+    "age": 47,
+    "role": "Marangoz",
+    "bio": "Ortak odanın sandalyelerini yaptı. Maliyeti konuşulunca herkesi ayakta bırakıyor.",
+    "portrait": "Tıraşlı kafa, kalın koyu bıyık, zeytin yeşili gömlek, parlak çelik saat. İki eliyle havada ölçü alır.",
+    "talk": 3,
+    "temper": 5,
+    "tact": 1,
+    "likes": [
+      "para",
+      "is"
+    ],
+    "hates": [
+      "itibar",
+      "sir"
+    ],
+    "trait": "fitil",
+    "traitName": "Kısa fitil",
+    "aside": "Şu masanın en sağlam bağı tutkaldır.",
+    "insistence": 5,
+    "trigger": "is",
+    "signature": "Elini taşın altına koy",
+    "motive": "Masrafları görünür kılmaya çalışıyor."
+  },
+  {
+    "id": 15,
+    "name": "Nermin",
+    "age": 55,
+    "role": "Mahalle temsilcisi",
+    "bio": "Seyir gecelerinin herkese açılmasını istiyor. Anonim anketlerine ad soyad kutusu koyuyor.",
+    "portrait": "Şakakları gümüş, koyu renk sıkı topuz, turkuaz keten gömlek. Gözlüğünün üstünden yoklama alır.",
+    "talk": 3,
+    "temper": 3,
+    "tact": 4,
+    "likes": [
+      "aile",
+      "itibar"
+    ],
+    "hates": [
+      "is",
+      "para"
+    ],
+    "trait": "kursu",
+    "traitName": "Kürsü meraklısı",
+    "aside": "Seni kimseye söylemedim. Zaten biliyorlardı.",
+    "insistence": 4,
+    "trigger": "itibar",
+    "signature": "Bütün sokak biliyor",
+    "motive": "Bütün mahallenin odaya erişmesini savunuyor."
+  },
+  {
+    "id": 16,
+    "name": "Deniz",
+    "age": 25,
+    "role": "Bisikletli kurye",
+    "bio": "Gecenin başında sipariş bırakır, sonunda mutfakta kalır. Çevrimiçi olduğu her dakika sofrada birisi ona su söyler.",
+    "portrait": "Güneşten kızarmış burun, kısa siyah bukle, turuncu reflektörlü mont. Kaskı bir kolunun altında tutar.",
+    "talk": 2,
+    "temper": 3,
+    "tact": 3,
+    "likes": [
+      "para",
+      "ask"
+    ],
+    "hates": [
+      "aile",
+      "is"
+    ],
+    "trait": "hesap",
+    "traitName": "Hesap kitap",
+    "aside": "Paketi bıraktım. Gruptan da bıraksanız beni.",
+    "insistence": 3,
+    "trigger": "para",
+    "signature": "Kapıya geldim",
+    "motive": "Teslimatın ardından davet edilmeyi bekliyor."
+  },
+  {
+    "id": 17,
+    "name": "Sibel",
+    "age": 49,
+    "role": "Perdeci",
+    "bio": "Şükran’la aynı yazlık sinemada çalışmış. Her tartışmada perde ölçer, bir türlü bitiremez.",
+    "portrait": "Çene hizasında bal köpüğü saç, kedi gözü gözlük, lavanta rengi hırka. Ağzının bir yanında hep belli belirsiz bir gülümseme.",
+    "talk": 2,
+    "temper": 2,
+    "tact": 5,
+    "likes": [
+      "aile",
+      "ask"
+    ],
+    "hates": [
+      "itibar",
+      "sir"
+    ],
+    "trait": "tampon",
+    "traitName": "Tatlı dil",
+    "aside": "Benim ölçüm doğru. Oda küçülmüş.",
+    "insistence": 2,
+    "trigger": "aile",
+    "signature": "İki parmak pay",
+    "motive": "Her gösterimde sahnenin arkasındakilere de yer istiyor."
+  },
+  {
+    "id": 18,
+    "name": "Tayfun",
+    "age": 39,
+    "role": "Etkinlik sunucusu",
+    "bio": "Bakkala sponsor paketi satmayı denedi. Şu an kulübe haftada altı turşu giriyor.",
+    "portrait": "Geriye taralı koyu saç, kısacık çene sakalı, leylak blazer, açık yaka. Yakasında kendi baş harfi var.",
+    "talk": 5,
+    "temper": 3,
+    "tact": 3,
+    "likes": [
+      "itibar",
+      "para"
+    ],
+    "hates": [
+      "sir",
+      "ask"
+    ],
+    "trait": "kursu",
+    "traitName": "Kürsü meraklısı",
+    "aside": "Yalnız bir dakika, bu tartışmayı bize kim sunuyor?",
+    "insistence": 5,
+    "trigger": "para",
+    "signature": "Reklam arası",
+    "motive": "Alkış olmadan da fikrinin dinlenmesini istiyor."
+  },
+  {
+    "id": 19,
+    "name": "Belgin",
+    "age": 44,
+    "role": "Kahveci",
+    "bio": "İzleyici kulübünü dükkâna taşımaya çalışıyor. Çarşamba günü kimse kahveye uğramıyor.",
+    "portrait": "Platin kısa saç, kalın siyah kaş, kobalt mavisi yüksek yaka. Çenesini hafifçe yana yatırır.",
+    "talk": 3,
+    "temper": 4,
+    "tact": 4,
+    "likes": [
+      "is",
+      "sir"
+    ],
+    "hates": [
+      "aile",
+      "ask"
+    ],
+    "trait": "fitil",
+    "traitName": "Kısa fitil",
+    "aside": "Şekeri azaltın, dramı ben ayarlarım.",
+    "insistence": 4,
+    "trigger": "is",
+    "signature": "Bizim orada",
+    "motive": "Kahveyi ayakta tutmak için kulübe ihtiyacı var."
+  },
+  {
+    "id": 20,
+    "name": "Orhan",
+    "age": 57,
+    "role": "Anten ustası",
+    "bio": "Kurduğu antenle maç da çekiyor. Mahalle ikiye bölündüğünden beri kabloyu cebinde geziyor.",
+    "portrait": "Gri sakal, gür bitişik kaşlar, lacivert iş tulumu. Uğultuyu dinlerken sol kulağını konuşana verir.",
+    "talk": 2,
+    "temper": 3,
+    "tact": 3,
+    "likes": [
+      "sir",
+      "aile"
+    ],
+    "hates": [
+      "ask",
+      "para"
+    ],
+    "trait": "tanik",
+    "traitName": "Görgü tanığı",
+    "aside": "Bir tek ben kıpırdamayınca görüntü net.",
+    "insistence": 3,
+    "trigger": "is",
+    "signature": "Kabloyu oynatma",
+    "motive": "Hem maçı hem diziyi izleyebilecekleri bir çözüm arıyor."
+  },
+  {
+    "id": 21,
+    "name": "Gaye",
+    "age": 32,
+    "role": "Yerel muhabir",
+    "bio": "Kulübün ilk haberini yazmış. İsimsiz kaynakları sokakta görünce göz kırpıyor.",
+    "portrait": "Koyu kestane kısa kıvırcık saç, minik altın burun halkası, kum rengi trençkot. Sol kaşı soru işareti gibi kıvrılır.",
+    "talk": 4,
+    "temper": 2,
+    "tact": 3,
+    "likes": [
+      "sir",
+      "itibar"
+    ],
+    "hates": [
+      "aile",
+      "para"
+    ],
+    "trait": "tanik",
+    "traitName": "Görgü tanığı",
+    "aside": "Mahalle küçük, manşet büyük.",
+    "insistence": 4,
+    "trigger": "sir",
+    "signature": "Son bir soru",
+    "motive": "Arkadaşlarını habere feda etmekten korkuyor."
+  },
+  {
+    "id": 22,
+    "name": "Doruk",
+    "age": 24,
+    "role": "Öğrenci",
+    "bio": "Tarık’ın oğlu. Ders çalışacak yer ararken kulübü buldu. Ortak odanın sabahları kütüphane olmasını istiyor.",
+    "portrait": "Çilli yüz, dağınık kumral saç, bol beyaz gömlek, kısa siyah yelek. Omzunun üstünden boş tabak kollar.",
+    "talk": 1,
+    "temper": 2,
+    "tact": 4,
+    "likes": [
+      "ask",
+      "aile"
+    ],
+    "hates": [
+      "is",
+      "itibar"
+    ],
+    "trait": "tampon",
+    "traitName": "Tatlı dil",
+    "aside": "Bir kere de sessizlik için sesimi yükselteyim.",
+    "insistence": 2,
+    "trigger": "aile",
+    "signature": "Ben de varım",
+    "motive": "Babasıyla bir bölümü baştan sona seyretmek istiyor."
+  },
+  {
+    "id": 23,
+    "name": "İnci",
+    "age": 31,
+    "role": "Ses teknisyeni",
+    "bio": "İşitme cihazı kullanan komşular için alt yazı gecesi düzenledi. Herkes aynı anda konuşunca çeviriyi bıraktı.",
+    "portrait": "Bir yanı kazınmış koyu mor saç, mat siyah gözlük, bol gri tişört. Kulağında üç minik halka var.",
+    "talk": 2,
+    "temper": 4,
+    "tact": 3,
+    "likes": [
+      "sir",
+      "is"
+    ],
+    "hates": [
+      "itibar",
+      "ask"
+    ],
+    "trait": "tanik",
+    "traitName": "Görgü tanığı",
+    "aside": "Parazit yok. Üst kat tartışıyor.",
+    "insistence": 3,
+    "trigger": "itibar",
+    "signature": "Mikrofon açık",
+    "motive": "Sesi duyulmayan kişiyi fark ediyor."
+  },
+  {
+    "id": 24,
+    "name": "Rauf",
+    "age": 68,
+    "role": "Emekli makinist",
+    "bio": "Eski yazlık sinemanın son makinisti. Bir kutu filmle şehre döndü. Kutuyu açmadan önce eski ekibi bulmak istiyor.",
+    "portrait": "Arkaya taranmış uzun beyaz saç, bronz ten, ince lacivert fular, keten ceket. Gülerken gözleri neredeyse kapanır.",
+    "talk": 3,
+    "temper": 2,
+    "tact": 4,
+    "likes": [
+      "para",
+      "ask"
+    ],
+    "hates": [
+      "sir",
+      "itibar"
+    ],
+    "trait": "hesap",
+    "traitName": "Hesap kitap",
+    "aside": "Ara verdiğimizde mahallede herkes gençti.",
+    "insistence": 4,
+    "trigger": "aile",
+    "signature": "Perde kapanmadan",
+    "motive": "Son makaranın seyircisiz kalmasından korkuyor."
+  }
+]

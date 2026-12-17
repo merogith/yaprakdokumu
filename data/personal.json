@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "p01a",
+    "tag": "aile",
+    "title": "Anahtar kimde",
+    "quote": "Yedek anahtar bende ama apartmanın yarısı benden önce eve giriyor.",
+    "left": {
+      "label": "Kilidi değiştir",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Anahtarcı kapıyı çalmadı. Kendi anahtarı varmış."
+    },
+    "right": {
+      "label": "Salon için nöbet yaz",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "İlk nöbet bana çıktı. Evde olmak kadar yorucu bir şey yok."
+    },
+    "owner": 1
+  },
+  {
+    "id": "p01b",
+    "tag": "is",
+    "title": "Salon meselesi",
+    "quote": "Benim salonda kim ayakkabıyla finale kadar yürüdü?",
+    "left": {
+      "label": "İçeri terlik al",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Terliklere numara yazdım. Biri yine dışarıda giymiş."
+    },
+    "right": {
+      "label": "Kapıya hesap yaz",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Ayakkabı izini takip ettim. Borçlu benim."
+    },
+    "owner": 1
+  },
+  {
+    "id": "p01c",
+    "tag": "aile",
+    "title": "Kardeş payı",
+    "quote": "Benim kardeşim bana en son çiçek getirdiğinde altından haciz kâğıdı çıktı.",
+    "left": {
+      "label": "Çiçeği değiştir",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Bu bukette yalnızca bakım talimatı var. Garip hissettim."
+    },
+    "right": {
+      "label": "Geçmişi aç",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "O kâğıt orkideyi benden fazla yaşattı."
+    },
+    "owner": 1
+  },
+  {
+    "id": "p02a",
+    "tag": "para",
+    "title": "Zarf usulü",
+    "quote": "Her zarf kapalı. Birinin içinde de para olsa güzel olurdu.",
+    "left": {
+      "label": "Zarfları say",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Bir zarfın içinden daha küçük bir zarf çıktı. Bizim aile bütçesi."
+    },
+    "right": {
+      "label": "Açığı fondan öde",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Fonun dibi de zarf gibi. İçinde umut var."
+    },
+    "owner": 2
+  },
+  {
+    "id": "p02b",
+    "tag": "para",
+    "title": "Hesap ekstresi",
+    "quote": "Kızım “maaşım sana ne” dedi. Ben sormadım, tabloya girmesini istedim.",
+    "left": {
+      "label": "Özel kasa tut",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Kasayı ona verdim. Şifresini sormamak için dışarı çıktım."
+    },
+    "right": {
+      "label": "Tabloyu paylaş",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Kızım tablonun sonuna huzur diye bir gider ekledi."
+    },
+    "owner": 2
+  },
+  {
+    "id": "p02c",
+    "tag": "aile",
+    "title": "Takma ad",
+    "quote": "Aynı makbuza iki kişi kefil olmuş. Biriyle flört ediyorum.",
+    "left": {
+      "label": "İkisini çağır",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "İkisi birlikte geldi. Meğer birbirlerine de kefillermiş."
+    },
+    "right": {
+      "label": "Makbuzu gizle",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Makbuz sustu. Kalbim bağımsız denetime girdi."
+    },
+    "owner": 2
+  },
+  {
+    "id": "p03a",
+    "tag": "sir",
+    "title": "Kırpılmış itiraf",
+    "quote": "Dedim ki ben ona dönmem. Kesince ‘ben ona’ kalmış.",
+    "left": {
+      "label": "Kaydı sil",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Sildim. Geri dönüşüm kutusu benden daha romantik."
+    },
+    "right": {
+      "label": "Tamamını yayınla",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Geri dönmedim. Ama dinlenme sayısı eski günlere döndü."
+    },
+    "owner": 3
+  },
+  {
+    "id": "p03b",
+    "tag": "is",
+    "title": "Yanlış alıcı",
+    "quote": "Bölüm yorumunu eski sevgilime atmışım. Geri dönüşü iyi, barışmak istemiyorum.",
+    "left": {
+      "label": "Cevabı yayına al",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Mesajın devamını dinlemek için üye olması gerekiyormuş."
+    },
+    "right": {
+      "label": "Numarayı değiştir",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Eski numaramı anneme verdim. Şimdi annemi özlüyormuş."
+    },
+    "owner": 3
+  },
+  {
+    "id": "p03c",
+    "tag": "ask",
+    "title": "Baba desteği",
+    "quote": "Babam yayına takma adla girip beni övüyor. Adı EkininBabası65.",
+    "left": {
+      "label": "Takma ad bul",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Adını GizliSadi yaptı. Yaşını sakladık bari."
+    },
+    "right": {
+      "label": "Babama üyelik sat",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "En pahalı paketi aldı. Evde reklamsız da dinlememişti beni."
+    },
+    "owner": 3
+  },
+  {
+    "id": "p04a",
+    "tag": "is",
+    "title": "Tencere nöbeti",
+    "quote": "Bölüm bitince bana kimin haklı olduğunu söylemeyin. Başından izlemek istiyorum.",
+    "left": {
+      "label": "Yemeği dışarıdan al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "İlk kez sıcak çorba içtim. Benimki daha güzelmiş."
+    },
+    "right": {
+      "label": "Vardiya koy",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Biri gönüllü olsun diye bekledim. Pilav lapa oldu."
+    },
+    "owner": 4
+  },
+  {
+    "id": "p04b",
+    "tag": "is",
+    "title": "Kaş göz",
+    "quote": "Dün menüdeki eski kaşara gülen kimdi? Annemin arkadaşının önünde çok ayıp oldu.",
+    "left": {
+      "label": "Menüyü yenile",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Eski kaşarı tazeledim. Aynı masa yine güldü."
+    },
+    "right": {
+      "label": "Güleni mutfağa al",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Soğan doğrayınca kendi şakasına ağladı."
+    },
+    "owner": 4
+  },
+  {
+    "id": "p04c",
+    "tag": "aile",
+    "title": "Vardiya",
+    "quote": "Dizi süresince çayı sıcak tutarım da şu masada kime güvenip dükkânı kapatırım?",
+    "left": {
+      "label": "Yevmiye öde",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Dükkân kapandı. Şimdi de kafamın içindeki siparişler açık."
+    },
+    "right": {
+      "label": "Anahtarı devret",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Anahtarı verdim. Yarın kapıya müşteri gibi dayanacağım."
+    },
+    "owner": 4
+  },
+  {
+    "id": "p05a",
+    "tag": "aile",
+    "title": "Arka sıra",
+    "quote": "İki kişi son sırayı kapatmış. Perde öbür tarafta çocuklar.",
+    "left": {
+      "label": "Işığı yak",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Gişeyi açtım. Bir tane de kendi gençliğime bilet kestim."
+    },
+    "right": {
+      "label": "Paravan al",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "İlk kez ışıklar yanmadan bir şeyi beğendim."
+    },
+    "owner": 5
+  },
+  {
+    "id": "p05b",
+    "tag": "ask",
+    "title": "Çantanın yeri",
+    "quote": "Ablam yerimi çantasıyla tutmuş. Çantası benden iyi görüyor.",
+    "left": {
+      "label": "Yastık al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Çantayı yükselttik. Ben hâlâ göremiyorum."
+    },
+    "right": {
+      "label": "Çantayı vestiyere ver",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Cebinden benden eski bir bilet çıktı."
+    },
+    "owner": 5
+  },
+  {
+    "id": "p05c",
+    "tag": "sir",
+    "title": "Gişedeki aşk",
+    "quote": "Bir zamanlar gişede tanıştığım adam burada. Eşi de yanımda. Ben yerime nasıl döneceğim?",
+    "left": {
+      "label": "Işıkları aç",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "İlk defa bir ışık yandığında gençliğim karardı."
+    },
+    "right": {
+      "label": "Çay molası ver",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Hanımefendi çayıma iki şeker attı. Beni hatırlıyor."
+    },
+    "owner": 5
+  },
+  {
+    "id": "p06a",
+    "tag": "itibar",
+    "title": "Mesai bitti",
+    "quote": "Bir kere de ben zile basayım, kapıyı içinizden biri açsın.",
+    "left": {
+      "label": "Yardımcı çağır",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Çocuk bana da çay getirdi. Nereye bırakacağımı bilemedim."
+    },
+    "right": {
+      "label": "Görev çizelgesi as",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Adımı üç yerden sildik. Kendimi tatilde sandım."
+    },
+    "owner": 6
+  },
+  {
+    "id": "p06b",
+    "tag": "itibar",
+    "title": "Skor tabelası",
+    "quote": "Yukarıda maç, burada dizi. İki daire arasında golü de ayrılığı da ben bildiriyorum.",
+    "left": {
+      "label": "Skoru anons et",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Aşağıda gol, burada ayrılık. Bina tek ağızdan bağırdı."
+    },
+    "right": {
+      "label": "İkinci anten al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "İki yayını birden aldık. Şimdi iki taraf da hakeme kızıyor."
+    },
+    "owner": 6
+  },
+  {
+    "id": "p06c",
+    "tag": "is",
+    "title": "Susuz akşam",
+    "quote": "Oğlum bize geldiğinde çayı ben götürmeyeyim diye susuz oturuyor.",
+    "left": {
+      "label": "Çay termosu al",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Termosu oğlum doldurmuş. Sıcaklık hâlâ ondan geliyor."
+    },
+    "right": {
+      "label": "Herkese sıra ver",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Bu hafta çayı oğlum getiriyor. Oturduk sonunda."
+    },
+    "owner": 6
+  },
+  {
+    "id": "p07a",
+    "tag": "ask",
+    "title": "Kimin üyeliği",
+    "quote": "Şifreyi değiştirince eski kocam annemi aramış. Yahu uygulamanın destek hattı var.",
+    "left": {
+      "label": "Yeni hesap aç",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Şifremi artık annem de bilmiyor. İkimiz birden dışarıda kaldık."
+    },
+    "right": {
+      "label": "Cihazları çıkar",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Yedi televizyon kapandı. Altı evlilik tartışılıyor."
+    },
+    "owner": 7
+  },
+  {
+    "id": "p07b",
+    "tag": "ask",
+    "title": "Paylaşım",
+    "quote": "Boşanırken çatal bıçak takımını ikiye böldük. Bende sadece bıçaklar var.",
+    "left": {
+      "label": "Takımı tamamla",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Kendime ilk kez tam takım bir sofra kurdum."
+    },
+    "right": {
+      "label": "Takas masası aç",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Üç çatal geldi, bir kaşık hâlâ kayıp."
+    },
+    "owner": 7
+  },
+  {
+    "id": "p07c",
+    "tag": "itibar",
+    "title": "Sessiz çeviri",
+    "quote": "Küfürleri çevirmiyorum. Ama yüzünüze bakılırsa herkes gayet iyi anladı.",
+    "left": {
+      "label": "Geçiş müziği al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "En ağır küfürde flüt giriyor. Artık flütten utanıyorum."
+    },
+    "right": {
+      "label": "Sansürü kapat",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Alt yazılar ilk defa dudaklara yetişti."
+    },
+    "owner": 7
+  },
+  {
+    "id": "p08a",
+    "tag": "ask",
+    "title": "Kira ilanı",
+    "quote": "Salonu çekip ilana koydum, aynadan donum çıkmış. Daireye talip var ama.",
+    "left": {
+      "label": "İlanı olduğu gibi bırak",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "İlk mesaj geldi. Adam aynı donun lacivertini arıyor."
+    },
+    "right": {
+      "label": "Çekimi yenile",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Bu kez aynayı kaldırdım. Nereden bileyim adam evi aynası için tutmuş?"
+    },
+    "owner": 8
+  },
+  {
+    "id": "p08b",
+    "tag": "aile",
+    "title": "Kedi payı",
+    "quote": "Fotoğrafta bana ait koltuğu eski karımın kedisi kullanıyor.",
+    "left": {
+      "label": "Kedi yatağı al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Kedi yatağı bana kaldı. Koltuk hâlâ onda."
+    },
+    "right": {
+      "label": "Kira talep et",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Ödemeyi tüy cinsinden yaptılar."
+    },
+    "owner": 8
+  },
+  {
+    "id": "p08c",
+    "tag": "para",
+    "title": "Tek eşleşme",
+    "quote": "Flört uygulamasında tek eşleşmem emlak ofisimin kurumsal hesabı.",
+    "left": {
+      "label": "İlanı göster",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "İlanı annem kaydetmiş. Bekâr oğlan arayanlar için."
+    },
+    "right": {
+      "label": "Üyelik al",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Eşleşme arttı. İki müşteri, bir de kiralık dükkân."
+    },
+    "owner": 8
+  },
+  {
+    "id": "p09a",
+    "tag": "sir",
+    "title": "Ücretsiz danışma",
+    "quote": "Daha çorbadan önce üç boşanma, bir de tapu sordular. Siz ne koydunuz buna?",
+    "left": {
+      "label": "Bir seans öde",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "İlk kez mesaiye yemek dahil. Hiçbir soruyu bedavaya cevaplamayacağım."
+    },
+    "right": {
+      "label": "Soruları ücretlendir",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Tapu kuyruğu mutfağa kadar uzandı."
+    },
+    "owner": 9
+  },
+  {
+    "id": "p09b",
+    "tag": "para",
+    "title": "İki kişilik dava",
+    "quote": "Bu salonda iki kişi barıştırdım, beni birbirlerine düşman gösterip balayına gittiler.",
+    "left": {
+      "label": "Danışmanlık kes",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Aşkın bedelini bu kez ben kestim."
+    },
+    "right": {
+      "label": "Dosyayı kapat",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "İkinci balayında beni aramayacaklar. Bunu da başarı sayıyorum."
+    },
+    "owner": 9
+  },
+  {
+    "id": "p09c",
+    "tag": "sir",
+    "title": "Kanıt torbası",
+    "quote": "Çay kaşıkları için delil torbası mı isteyeceğiz? Hepsinde aynı parmak izi var.",
+    "left": {
+      "label": "Yenisini al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Yeni kaşıklarda da iz var. Benim."
+    },
+    "right": {
+      "label": "Mutfakta sorgula",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Suçlu çaydanlık çıktı. Herkesin eli değmiş."
+    },
+    "owner": 9
+  },
+  {
+    "id": "p10a",
+    "tag": "para",
+    "title": "Depo kararı",
+    "quote": "Ortak odada boş kutular var. Altı tanesi de yönetim kurulu üyesi.",
+    "left": {
+      "label": "Depo kirala",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Kutuları götürdük. Yönetim hâlâ burada."
+    },
+    "right": {
+      "label": "Kutuları dağıt",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "İçlerinden yıllardır aradığımız toplantı tutanağı çıktı."
+    },
+    "owner": 10
+  },
+  {
+    "id": "p10b",
+    "tag": "para",
+    "title": "Asansör",
+    "quote": "Bu binada yalnız asansör kararımı dinliyor. O da üç kişiden fazla olunca duruyor.",
+    "left": {
+      "label": "Bakım çağır",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Asansör düzeldi. İtirazlar hâlâ kat kat."
+    },
+    "right": {
+      "label": "Yönetimi topla",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Karar oybirliğiyle çıktı. Asansöre tek bindim."
+    },
+    "owner": 10
+  },
+  {
+    "id": "p10c",
+    "tag": "itibar",
+    "title": "Gizli oy",
+    "quote": "Oylama gizli ama herkesin kalemi ayrı renk. Kırmızı olanın aidat borcu var.",
+    "left": {
+      "label": "Tek kalem al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Herkes aynı renkte yazınca ilk kez imzalarına baktım."
+    },
+    "right": {
+      "label": "Sonucu sesli oku",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Kırmızı kalem benimmiş. Toplantıya ara verdim."
+    },
+    "owner": 10
+  },
+  {
+    "id": "p11a",
+    "tag": "itibar",
+    "title": "Dikey çekim",
+    "quote": "Ekrana iki kişi sığıyor. Ötekileri boşanmış gibi keseceğim.",
+    "left": {
+      "label": "Kadrajı oylat",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Kadraj dışında kalanlar daha çok takipçi aldı."
+    },
+    "right": {
+      "label": "İkinci kamera tut",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Altı kişiyi iki kareye sığdırdık. Bir çift hâlâ barışmış görünüyor."
+    },
+    "owner": 11
+  },
+  {
+    "id": "p11b",
+    "tag": "itibar",
+    "title": "Yedi saniye",
+    "quote": "Yedi saniyelik videoya “devamı gelsin” yazmışlar. Devamında annem beni terlikle kovalıyor.",
+    "left": {
+      "label": "Klip satın al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Klibin telifi annemde. Terliği kiraladım."
+    },
+    "right": {
+      "label": "Annemle anlaş",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Annem benden iyi pazarlık yaptı. Menajerim artık o."
+    },
+    "owner": 11
+  },
+  {
+    "id": "p11c",
+    "tag": "sir",
+    "title": "Filtresiz",
+    "quote": "Filtreyi çıkarınca kapı zili beni tanımadı. Evde kaldım ama evin dışında.",
+    "left": {
+      "label": "Filtreyi göster",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Komşular ekranda beni arıyor. Yanlarında oturuyorum."
+    },
+    "right": {
+      "label": "Yazılım al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Uygulama yüzümü açtı ama telefon hâlâ kararsız."
+    },
+    "owner": 11
+  },
+  {
+    "id": "p12a",
+    "tag": "sir",
+    "title": "Mahalle prömiyeri",
+    "quote": "Jeneriğe altı kişi sığdı. Dedikodu kaynakları için ikinci perde lazım.",
+    "left": {
+      "label": "Ek süre satın al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "İkinci perdede bütün mahalle kendi adını aradı."
+    },
+    "right": {
+      "label": "İsimleri açıkla",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "En çok itiraz gizli kalmak istemeyenlerden geldi."
+    },
+    "owner": 12
+  },
+  {
+    "id": "p12b",
+    "tag": "sir",
+    "title": "İlk sarılma",
+    "quote": "Babam beni bir defa kucaklamış. O sırada kamerayı ben tuttuğum için duvar var.",
+    "left": {
+      "label": "İkinci çekim yap",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Bu defa kamerayı komodine koydum. Babamı bırakmadım."
+    },
+    "right": {
+      "label": "Kaydı onart",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Duvarda babamın gölgesini bulduk. O bile bana yetti."
+    },
+    "owner": 12
+  },
+  {
+    "id": "p12c",
+    "tag": "is",
+    "title": "Kayıt biter",
+    "quote": "Mahalleden bana “kes” dediler. Ne dedikodu kesildi ne de ben kamerayı kapattım.",
+    "left": {
+      "label": "Filmi kaldır",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "En çok görülmeyen filmim merak edildi."
+    },
+    "right": {
+      "label": "Bilet sat",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Gişeyi baştan saydım. Bir dedikodu tam on iki bilet."
+    },
+    "owner": 12
+  },
+  {
+    "id": "p13a",
+    "tag": "ask",
+    "title": "Kırık nota",
+    "quote": "Nakaratta altı kişi ayrı ayrı ‘ben demiştim’ diyor. Çok seslilik bu mu?",
+    "left": {
+      "label": "Prova odası tut",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Şimdi altı ayrı odada haklıyız."
+    },
+    "right": {
+      "label": "Solo seç",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Soloyu en sessiz kişiye verdik. Üç dakika huzur."
+    },
+    "owner": 13
+  },
+  {
+    "id": "p13b",
+    "tag": "ask",
+    "title": "İki ses",
+    "quote": "Koro ikiye bölündü. Biri barışsınlar diyor, biri bas sesle boşansınlar.",
+    "left": {
+      "label": "Prova kirala",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "İki tarafı da aynı akorda sövdürmeyi başardım."
+    },
+    "right": {
+      "label": "Seyirciye bırak",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Seyirci barışsınlar dedi. Baslar istifa etti."
+    },
+    "owner": 13
+  },
+  {
+    "id": "p13c",
+    "tag": "itibar",
+    "title": "Alt komşu",
+    "quote": "Öyle bir notaya çıktım ki eski sevgilim alt kattan özür diledi.",
+    "left": {
+      "label": "Yalıtım al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Yalıtım tuttu. İlk defa kendi sesimi duydum."
+    },
+    "right": {
+      "label": "Balkon konseri ver",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Alt kattaki bis istedi. Adam pişmanlığa abone oldu."
+    },
+    "owner": 13
+  },
+  {
+    "id": "p14a",
+    "tag": "is",
+    "title": "Gıcırdayan tahta",
+    "quote": "Biri her yalan söylediğinde sandalye ötüyor. Zamk pahalı, hakikat bedava.",
+    "left": {
+      "label": "Sandalyeyi açık artır",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Sandalyeyi en çok itiraz eden aldı."
+    },
+    "right": {
+      "label": "Minder al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Ses kesildi. Yalancılar ilk defa rahat oturdu."
+    },
+    "owner": 14
+  },
+  {
+    "id": "p14b",
+    "tag": "para",
+    "title": "Kazılı isim",
+    "quote": "Masada birinin ismi kazılı. Üstü çizilmiş. Altında telefon numarası sağlam.",
+    "left": {
+      "label": "Üstünü cilala",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "İsim gitti. Biri daha derin kazımış, o kaldı."
+    },
+    "right": {
+      "label": "Kimin diye sor",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Üç kişi o tarihi hatırladı. İki kişi erken ayrıldı."
+    },
+    "owner": 14
+  },
+  {
+    "id": "p14c",
+    "tag": "is",
+    "title": "Garanti",
+    "quote": "Sandalyeye garanti verdim. Üstünde verilen sözlere veremem.",
+    "left": {
+      "label": "Garanti şartını oku",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Yalnız tahtayı değiştirebiliyorum. Kafayı değil."
+    },
+    "right": {
+      "label": "Başka sandalye al",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Yeni sandalyeye de aynı adam oturdu."
+    },
+    "owner": 14
+  },
+  {
+    "id": "p15a",
+    "tag": "itibar",
+    "title": "İmza masası",
+    "quote": "Listede beş imza var ama altı kişi itiraz etti.",
+    "left": {
+      "label": "Yeni form bastır",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Yeni formları herkes imzaladı. Bu sefer kâğıtları kaybettim."
+    },
+    "right": {
+      "label": "Mükerrerleri duyur",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "İki defa imza atan benim. İki ayrı konuda kızmıştım."
+    },
+    "owner": 15
+  },
+  {
+    "id": "p15b",
+    "tag": "aile",
+    "title": "Saha çalışması",
+    "quote": "Pencereden içeri baktım diye kızıyorlar. Ben mahalleyi sahada dinliyorum.",
+    "left": {
+      "label": "Pencereyi kürsü yap",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Mahalle komisyonu oybirliğiyle beni içeri çağırdı."
+    },
+    "right": {
+      "label": "Perde al",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Perdeyi bana aldınız diye ilk kez kimseyi göremedim."
+    },
+    "owner": 15
+  },
+  {
+    "id": "p15c",
+    "tag": "itibar",
+    "title": "Gürültü",
+    "quote": "Komşular gürültüye itiraz etmiş. İtiraz toplantısı daha sesli oldu.",
+    "left": {
+      "label": "Ses yalıtımı al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Bu defa yalnız benim iç sesim kaldı. O da bağırıyor."
+    },
+    "right": {
+      "label": "Tutanağı açıkla",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Kimse kendi adını duymadı. Ses çoktu."
+    },
+    "owner": 15
+  },
+  {
+    "id": "p16a",
+    "tag": "para",
+    "title": "Konum at",
+    "quote": "Bütün siparişler üçüncü kata. Bahşiş hep giriş katta kalıyor.",
+    "left": {
+      "label": "Yol parasını ver",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Bisiklete yeni bir lastik aldım. Şimdi yokuşla konuşuyorum."
+    },
+    "right": {
+      "label": "Kat farkı koy",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Birinci kattakiler yemeği kapıda teslim almaya başladı."
+    },
+    "owner": 16
+  },
+  {
+    "id": "p16b",
+    "tag": "para",
+    "title": "Konum bilgisi",
+    "quote": "Aşk hayatıma da konumdan baksak. İki saattir yaklaşıyor, gelen yok.",
+    "left": {
+      "label": "Taksi çağır",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Şoför bile “biraz bekletiyorlar seni” dedi."
+    },
+    "right": {
+      "label": "Randevuyu iptal et",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Ekrana beş yıldız verdim. Hiç değilse o geldi."
+    },
+    "owner": 16
+  },
+  {
+    "id": "p16c",
+    "tag": "ask",
+    "title": "Pahalı koku",
+    "quote": "Yemek taşıyorum, üstümde siparişin kokusu. Masadaki en pahalı parfüm bende.",
+    "left": {
+      "label": "Formayı yıka",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Parfüm gitti, bahşiş de gitti. Meğer herkes acıkıyormuş."
+    },
+    "right": {
+      "label": "Kokuyu markalaştır",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "İlk kokumuz Gece Üçte Kokoreç. Kalıcılığı ertesi güne kadar."
+    },
+    "owner": 16
+  },
+  {
+    "id": "p17a",
+    "tag": "aile",
+    "title": "Karanlık oda",
+    "quote": "Pencereden bütün mahalle izliyor. İçeridekilerden daha sessizler.",
+    "left": {
+      "label": "Pencereye gişe aç",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "İlk bilet kendi penceremize gitti."
+    },
+    "right": {
+      "label": "Kalın perde dik",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Perde arkasından bir alkış koptu. Dışarıda da seyircimiz varmış."
+    },
+    "owner": 17
+  },
+  {
+    "id": "p17b",
+    "tag": "aile",
+    "title": "Güneş tutulması",
+    "quote": "Yeni perde o kadar kalın ki kocam güneşin doğmadığını sanıp işe gitmedi.",
+    "left": {
+      "label": "Tül al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Güneş geldi. Kocam yıllık izne geçti."
+    },
+    "right": {
+      "label": "Perdeyi geri sat",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Perdeyi patronu aldı. Bu sefer o geç kaldı."
+    },
+    "owner": 17
+  },
+  {
+    "id": "p17c",
+    "tag": "ask",
+    "title": "Çift en",
+    "quote": "Ölçü almaya gittim. Evlilik kaç metre diye sordular. Boyu yetiyor da eni dar.",
+    "left": {
+      "label": "Tek kişilik dik",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Tek kişilik bitti. İkisi de aynı tarafa uzandı."
+    },
+    "right": {
+      "label": "Ek pay bırak",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "İki santim bıraktım. Bazen insanı o kurtarıyor."
+    },
+    "owner": 17
+  },
+  {
+    "id": "p18a",
+    "tag": "para",
+    "title": "Ürün yerleştirme",
+    "quote": "Kavganın en hararetli yerinde turşu kavanozunu öne alsak?",
+    "left": {
+      "label": "Anlaşmayı boz",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Turşucu küstü. Kavanozu da geri istedi."
+    },
+    "right": {
+      "label": "Sponsor bul",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Reklamda herkesin sesi kısıldı, kapak açılınca salon inledi."
+    },
+    "owner": 18
+  },
+  {
+    "id": "p18b",
+    "tag": "itibar",
+    "title": "Kiralık davet",
+    "quote": "Yayın sırasında beş defa “bize katılın” dedim. Birisi gerçekten taşındı.",
+    "left": {
+      "label": "Yayına çıkar",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Kendisini yeni komşumuz diye sunduk. Çıkmayı reddetti."
+    },
+    "right": {
+      "label": "Taşınmaya yardım et",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Taşınma bitti, adam artık canlı yayına duvardan katılıyor."
+    },
+    "owner": 18
+  },
+  {
+    "id": "p18c",
+    "tag": "para",
+    "title": "Alkış makinesi",
+    "quote": "Alkış makinesi aldım. Ayrılık haberinde yanlış düğmeye bastım.",
+    "left": {
+      "label": "Cihazı değiştir",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Yeni cihaz yalnız fiş kesince alkışlıyor."
+    },
+    "right": {
+      "label": "Alkışı sahiplen",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Boşanan çift beni yıldönümüne çağırdı. Ayrılığınki."
+    },
+    "owner": 18
+  },
+  {
+    "id": "p19a",
+    "tag": "is",
+    "title": "Fincan dibi",
+    "quote": "Falda uzun bir yol var. Hesabı siz öderseniz hemen çıkacağım.",
+    "left": {
+      "label": "Hesabı kapat",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Yola çıktım. Fincanın arkasında çıkmaz sokak da varmış."
+    },
+    "right": {
+      "label": "Falı menüye ekle",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Yolu kısa isteyenlere yarım fincan veriyorum."
+    },
+    "owner": 19
+  },
+  {
+    "id": "p19b",
+    "tag": "is",
+    "title": "Bir gün önce",
+    "quote": "Kahveyi içip falı benden dinliyorlar. Dün söylediğimi yarın yaşamış gibi anlatıyorlar.",
+    "left": {
+      "label": "Bir tur ikram et",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Falı bozduk. Bedava kahve çıkan fincan ilk defa doğru söyledi."
+    },
+    "right": {
+      "label": "Fal ücreti koy",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Fiyatı gören gelecek haftaya bakmadan gitti."
+    },
+    "owner": 19
+  },
+  {
+    "id": "p19c",
+    "tag": "sir",
+    "title": "Köpük",
+    "quote": "İki fincan cezveye üç ayrı küslük nasıl sığıyor? Köpüğü bile taraf tutuyor.",
+    "left": {
+      "label": "Yeni cezve al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Barıştılar. Meğer küs olan cezveymiş."
+    },
+    "right": {
+      "label": "Tek fincana indir",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Köpüğü kura çekip kazandım. Kahveyi kimseye bırakmadım."
+    },
+    "owner": 19
+  },
+  {
+    "id": "p20a",
+    "tag": "is",
+    "title": "Çatı katı",
+    "quote": "Çatıda görüntü şahane. Aşağıda oturanlar için de bir şey düşünürüz.",
+    "left": {
+      "label": "Çatıya bilet kes",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Çatı katı ilk defa deniz gördü. O da ekrandan."
+    },
+    "right": {
+      "label": "Kablo uzat",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Kabloyu aşağı indirdik. Şimdi çatıdakiler isyan ediyor."
+    },
+    "owner": 20
+  },
+  {
+    "id": "p20b",
+    "tag": "sir",
+    "title": "Askıda yayın",
+    "quote": "Antenin ucunda sütyen var. Çekim hiç bu kadar net değildi.",
+    "left": {
+      "label": "Yeni anten tak",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Anten değişti. Üst kat çamaşır ipini arıyor."
+    },
+    "right": {
+      "label": "Sahibini çağır",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Sahibi benim hanım. Ben bir çatıya çıkıp geleyim."
+    },
+    "owner": 20
+  },
+  {
+    "id": "p20c",
+    "tag": "aile",
+    "title": "Hat meselesi",
+    "quote": "Kablonun öbür ucu bende kaldı. Komşular zeminden uydu izlediklerine inanıyor.",
+    "left": {
+      "label": "Kurulumu faturalandır",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "İlk faturaya sinyal zayıf diye itiraz geldi."
+    },
+    "right": {
+      "label": "Yeni hat çek",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Kabloyu takip ettim. Benim eve kadar geldi."
+    },
+    "owner": 20
+  },
+  {
+    "id": "p21a",
+    "tag": "sir",
+    "title": "Düzeltme metni",
+    "quote": "Gazetede ‘ortak oda’ yerine ‘ortak koca’ yazmışız. Telefonlar susmuyor.",
+    "left": {
+      "label": "Yeniden bastır",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Ek baskı yetişti. İlk baskıyı kimse geri vermedi."
+    },
+    "right": {
+      "label": "Okur toplantısı yap",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "On yedi komşu geldi. Hepsi bir isim bekliyor."
+    },
+    "owner": 21
+  },
+  {
+    "id": "p21b",
+    "tag": "sir",
+    "title": "Kim demiş?",
+    "quote": "Benim haber kaynağım bana “bunu kim dedi” diye mesaj attı.",
+    "left": {
+      "label": "Düzeltme yayınla",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Gazetede ertesi gün “Bunu ben demedim” çıktı. İmzasız."
+    },
+    "right": {
+      "label": "Kaynağı sakla",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Kaynağım rahatladı. Kendisine bir daha anlatmamamı rica etti."
+    },
+    "owner": 21
+  },
+  {
+    "id": "p21c",
+    "tag": "itibar",
+    "title": "Bir düzeltme",
+    "quote": "Mahallede sadece bir kişiyle röportaj yaptım. On iki ayrı aile yalanladı.",
+    "left": {
+      "label": "Sayfa satın al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Cevaplara bir sayfa yetti. Soy ağacına iki ek verdik."
+    },
+    "right": {
+      "label": "Açık oturum yap",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "On iki aile ilk defa bir konuda anlaştı. Ben suçluyum."
+    },
+    "owner": 21
+  },
+  {
+    "id": "p22a",
+    "tag": "aile",
+    "title": "Vize haftası",
+    "quote": "Sınavda bu aile çıkarsa okulu birincilikle bitiririm.",
+    "left": {
+      "label": "Etüt odası tut",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Masada ilk defa bir şey açtım. Ders kitabı."
+    },
+    "right": {
+      "label": "Notları satışa çıkar",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Dizinin akrabalık şeması iki dönemlik harç çıkardı."
+    },
+    "owner": 22
+  },
+  {
+    "id": "p22b",
+    "tag": "ask",
+    "title": "İki saat",
+    "quote": "Babamla aynı koltukta ilk defa yan yanayız. Yayını durdurmayın, işe kalkıyor.",
+    "left": {
+      "label": "Yerine birini tut",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Babam ilk defa bölüm bittiğinde hâlâ yanımdaydı."
+    },
+    "right": {
+      "label": "Geceyi ona ver",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "O akşamı bana verdi. Sahne bitince ikimiz de kaldık."
+    },
+    "owner": 22
+  },
+  {
+    "id": "p22c",
+    "tag": "aile",
+    "title": "Burs",
+    "quote": "Burs paramla çay söyledim. Babam bursu değil, bardağı geri götürdü.",
+    "left": {
+      "label": "Burs fonu kur",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Parayı babam yatırdı. Bu fon biraz aile içinde kaldı."
+    },
+    "right": {
+      "label": "Hesabı eşit böl",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Babam kendi payını da benim cüzdanıma koymuş."
+    },
+    "owner": 22
+  },
+  {
+    "id": "p23a",
+    "tag": "itibar",
+    "title": "İkinci ses",
+    "quote": "Sol kanalda dizi, sağda komşular. Arada bir aynı yere bağlıyorlar.",
+    "left": {
+      "label": "Yorum kanalı aç",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "İzleyici orijinal sesi kapattı. Bizden devam ediyormuş."
+    },
+    "right": {
+      "label": "Kulaklık al",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "İlk defa sol ve sağ birbirine karışmadı."
+    },
+    "owner": 23
+  },
+  {
+    "id": "p23b",
+    "tag": "sir",
+    "title": "Kablo ucu",
+    "quote": "Kulaklığı takınca herkes arkamdan konuşuyor. Kablo masanın üstünde çocuklar.",
+    "left": {
+      "label": "Kablo satın al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Artık gerçekten duymuyorum. Azıcık özledim."
+    },
+    "right": {
+      "label": "Duyduklarımı anlat",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Şimdi de herkes kulaklık takmış gibi davranıyor."
+    },
+    "owner": 23
+  },
+  {
+    "id": "p23c",
+    "tag": "is",
+    "title": "Anlaşılmayan ses",
+    "quote": "Alt yazıya “anlaşılmayan sesler” yazdım. Binanın ilk ortak kararı bu oldu.",
+    "left": {
+      "label": "Yorumu dağıt",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Binanın özetini tek satırla çıkardım. Alkış sesleri."
+    },
+    "right": {
+      "label": "Çevirmen çağır",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Çevirmen ilk satıra derin bir iç çekiş koydu."
+    },
+    "owner": 23
+  },
+  {
+    "id": "p24a",
+    "tag": "aile",
+    "title": "Makara meselesi",
+    "quote": "Görüntü var, ses yok. Bizim evliliğin son üç yılı.",
+    "left": {
+      "label": "Film onart",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Sesi geri geldi. Birinin nefesini duymayı özlemişim."
+    },
+    "right": {
+      "label": "Sessiz gösterim yap",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Perdeye kendi sesimizi verdik. Bu sefer sonunu değiştirebildik."
+    },
+    "owner": 24
+  },
+  {
+    "id": "p24b",
+    "tag": "para",
+    "title": "İlk öpücük",
+    "quote": "Bir filmde ilk öpücüğü kaçırmıştım. O sırada kendi ilk öpücüğümdü.",
+    "left": {
+      "label": "Salona anlat",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Salondan biri tarihini düzeltti. Demek o da burada."
+    },
+    "right": {
+      "label": "Eski kopyayı al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "O sahne on saniyeymiş. Ben yıllarca uzun metraj hatırladım."
+    },
+    "owner": 24
+  },
+  {
+    "id": "p24c",
+    "tag": "ask",
+    "title": "On dakika",
+    "quote": "Son gösterimde kimse çıkmadı. Ben de boş perdeye on dakika daha ışık verdim.",
+    "left": {
+      "label": "Bir gece daha tut",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Işık kapanınca herkes birbirini bekledi. Ben de bekledim."
+    },
+    "right": {
+      "label": "Anıyı gösteriye çevir",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Beyaz perdeye bakmak için yeniden para verdik. İyi ki verdik."
+    },
+    "owner": 24
+  }
+]

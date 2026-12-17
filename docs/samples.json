@@ -1,0 +1,3703 @@
+[
+  {
+    "id": 1,
+    "seats": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5
+    ],
+    "seed": 2654435761,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e1",
+        "speaker": 6,
+        "side": "right",
+        "before": [
+          6,
+          52,
+          48
+        ],
+        "after": [
+          9,
+          50,
+          56
+        ]
+      },
+      {
+        "card": "p01c",
+        "speaker": 1,
+        "side": "left",
+        "before": [
+          9,
+          50,
+          56
+        ],
+        "after": [
+          3,
+          51,
+          49
+        ]
+      },
+      {
+        "card": "r01",
+        "speaker": 4,
+        "side": "right",
+        "before": [
+          3,
+          51,
+          49
+        ],
+        "after": [
+          8,
+          50,
+          58
+        ]
+      },
+      {
+        "card": "p03a",
+        "speaker": 3,
+        "side": "right",
+        "before": [
+          8,
+          50,
+          58
+        ],
+        "after": [
+          17,
+          47,
+          67
+        ]
+      },
+      {
+        "card": "c69",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          17,
+          47,
+          67
+        ],
+        "after": [
+          25,
+          56,
+          67
+        ]
+      },
+      {
+        "card": "p05b",
+        "speaker": 5,
+        "side": "right",
+        "before": [
+          25,
+          56,
+          67
+        ],
+        "after": [
+          33,
+          62,
+          64
+        ]
+      },
+      {
+        "card": "c49",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          33,
+          62,
+          64
+        ],
+        "after": [
+          39,
+          70,
+          64
+        ]
+      },
+      {
+        "card": "p02b",
+        "speaker": 2,
+        "side": "left",
+        "before": [
+          39,
+          70,
+          64
+        ],
+        "after": [
+          39,
+          71,
+          60
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r01",
+      "a": 6,
+      "b": 4,
+      "before": 2,
+      "after": 3,
+      "recall": "En ön sırayı yine satıyorlar. Ben tencerenin kapağından izliyorum.",
+      "returnAt": 14,
+      "side": "right"
+    }
+  },
+  {
+    "id": 2,
+    "seats": [
+      2,
+      6,
+      8,
+      1,
+      7,
+      9
+    ],
+    "seed": 3668339984,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e2",
+        "speaker": 2,
+        "side": "right",
+        "before": [
+          13,
+          52,
+          53
+        ],
+        "after": [
+          17,
+          58,
+          54
+        ]
+      },
+      {
+        "card": "p06b",
+        "speaker": 6,
+        "side": "left",
+        "before": [
+          17,
+          58,
+          54
+        ],
+        "after": [
+          24,
+          62,
+          54
+        ]
+      },
+      {
+        "card": "r02",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          24,
+          62,
+          54
+        ],
+        "after": [
+          32,
+          69,
+          53
+        ]
+      },
+      {
+        "card": "c54",
+        "speaker": 6,
+        "side": "left",
+        "before": [
+          32,
+          69,
+          53
+        ],
+        "after": [
+          38,
+          68,
+          63
+        ]
+      },
+      {
+        "card": "p07c",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          38,
+          68,
+          63
+        ],
+        "after": [
+          42,
+          66,
+          72
+        ]
+      },
+      {
+        "card": "p09b",
+        "speaker": 9,
+        "side": "right",
+        "before": [
+          42,
+          66,
+          72
+        ],
+        "after": [
+          41,
+          69,
+          67
+        ]
+      },
+      {
+        "card": "c42",
+        "speaker": 1,
+        "side": "left",
+        "before": [
+          41,
+          69,
+          67
+        ],
+        "after": [
+          38,
+          71,
+          60
+        ]
+      },
+      {
+        "card": "p08b",
+        "speaker": 8,
+        "side": "right",
+        "before": [
+          38,
+          71,
+          60
+        ],
+        "after": [
+          45,
+          69,
+          69
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r02",
+      "a": 2,
+      "b": 1,
+      "before": 2,
+      "after": 3,
+      "recall": "Sadi oğlan kiraya da makbuz kesmiş. Kendine.",
+      "returnAt": 6,
+      "side": "right"
+    }
+  },
+  {
+    "id": 3,
+    "seats": [
+      5,
+      1,
+      4,
+      18,
+      7,
+      17
+    ],
+    "seed": 387276911,
+    "interruptAt": 2,
+    "history": [],
+    "log": [
+      {
+        "card": "e3",
+        "speaker": 5,
+        "side": "right",
+        "before": [
+          9,
+          57,
+          48
+        ],
+        "after": [
+          14,
+          55,
+          56
+        ]
+      },
+      {
+        "card": "r03",
+        "speaker": 17,
+        "side": "left",
+        "before": [
+          14,
+          55,
+          56
+        ],
+        "after": [
+          19,
+          55,
+          63
+        ]
+      },
+      {
+        "card": "p07b",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          19,
+          55,
+          63
+        ],
+        "after": [
+          22,
+          52,
+          72
+        ]
+      },
+      {
+        "card": "p18b",
+        "speaker": 18,
+        "side": "left",
+        "before": [
+          22,
+          52,
+          72
+        ],
+        "after": [
+          37,
+          56,
+          72
+        ]
+      },
+      {
+        "card": "c46",
+        "speaker": 7,
+        "side": "left",
+        "before": [
+          37,
+          56,
+          72
+        ],
+        "after": [
+          32,
+          57,
+          65
+        ]
+      },
+      {
+        "card": "c43",
+        "speaker": 18,
+        "side": "left",
+        "before": [
+          32,
+          57,
+          65
+        ],
+        "after": [
+          36,
+          60,
+          58
+        ]
+      },
+      {
+        "card": "p01a",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          36,
+          60,
+          58
+        ],
+        "after": [
+          41,
+          66,
+          55
+        ]
+      },
+      {
+        "card": "p04b",
+        "speaker": 4,
+        "side": "right",
+        "before": [
+          41,
+          66,
+          55
+        ],
+        "after": [
+          46,
+          64,
+          63
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r03",
+      "a": 5,
+      "b": 17,
+      "before": -2,
+      "after": -1,
+      "recall": "Öbür sene isimlerin yerini değiştireceğiz. Abla olmak sıra beklememekmiş meğer.",
+      "returnAt": 7,
+      "side": "left"
+    }
+  },
+  {
+    "id": 4,
+    "seats": [
+      8,
+      2,
+      7,
+      9,
+      3,
+      12
+    ],
+    "seed": 1401181134,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e4",
+        "speaker": 8,
+        "side": "right",
+        "before": [
+          17,
+          52,
+          53
+        ],
+        "after": [
+          27,
+          58,
+          51
+        ]
+      },
+      {
+        "card": "p12a",
+        "speaker": 12,
+        "side": "right",
+        "before": [
+          27,
+          58,
+          51
+        ],
+        "after": [
+          35,
+          59,
+          59
+        ]
+      },
+      {
+        "card": "r04",
+        "speaker": 9,
+        "side": "left",
+        "before": [
+          35,
+          59,
+          59
+        ],
+        "after": [
+          39,
+          58,
+          66
+        ]
+      },
+      {
+        "card": "c19",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          39,
+          58,
+          66
+        ],
+        "after": [
+          33,
+          61,
+          59
+        ]
+      },
+      {
+        "card": "c35",
+        "speaker": 7,
+        "side": "left",
+        "before": [
+          33,
+          61,
+          59
+        ],
+        "after": [
+          44,
+          66,
+          57
+        ]
+      },
+      {
+        "card": "c65",
+        "speaker": 7,
+        "side": "left",
+        "before": [
+          44,
+          66,
+          57
+        ],
+        "after": [
+          42,
+          67,
+          49
+        ]
+      },
+      {
+        "card": "c22",
+        "speaker": 3,
+        "side": "right",
+        "before": [
+          42,
+          67,
+          49
+        ],
+        "after": [
+          51,
+          65,
+          58
+        ]
+      },
+      {
+        "card": "c56",
+        "speaker": 2,
+        "side": "right",
+        "before": [
+          51,
+          65,
+          58
+        ],
+        "after": [
+          53,
+          66,
+          48
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r04",
+      "a": 8,
+      "b": 9,
+      "before": 2,
+      "after": 3,
+      "recall": "İpek’in ilk defa sözünü kesmeden dinledik. İki dakikada çözüldü.",
+      "returnAt": 5,
+      "side": "left"
+    }
+  },
+  {
+    "id": 5,
+    "seats": [
+      9,
+      7,
+      6,
+      8,
+      18,
+      11
+    ],
+    "seed": 2415085357,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r04",
+        "a": 8,
+        "b": 9,
+        "before": 2,
+        "after": 3,
+        "recall": "İpek’in ilk defa sözünü kesmeden dinledik. İki dakikada çözüldü.",
+        "returnAt": 5,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e5",
+        "speaker": 9,
+        "side": "right",
+        "before": [
+          13,
+          57,
+          48
+        ],
+        "after": [
+          23,
+          55,
+          59
+        ]
+      },
+      {
+        "card": "c09",
+        "speaker": 18,
+        "side": "right",
+        "before": [
+          23,
+          55,
+          59
+        ],
+        "after": [
+          33,
+          52,
+          68
+        ]
+      },
+      {
+        "card": "r05",
+        "speaker": 6,
+        "side": "left",
+        "before": [
+          33,
+          52,
+          68
+        ],
+        "after": [
+          29,
+          53,
+          59
+        ]
+      },
+      {
+        "card": "p08c",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          29,
+          53,
+          59
+        ],
+        "after": [
+          36,
+          58,
+          57
+        ]
+      },
+      {
+        "card": "c26",
+        "speaker": 18,
+        "side": "left",
+        "before": [
+          36,
+          58,
+          57
+        ],
+        "after": [
+          45,
+          62,
+          57
+        ]
+      },
+      {
+        "card": "c08",
+        "speaker": 9,
+        "side": "right",
+        "before": [
+          45,
+          62,
+          57
+        ],
+        "after": [
+          41,
+          64,
+          51
+        ]
+      },
+      {
+        "card": "p07a",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          41,
+          64,
+          51
+        ],
+        "after": [
+          52,
+          70,
+          48
+        ]
+      },
+      {
+        "card": "p11c",
+        "speaker": 11,
+        "side": "right",
+        "before": [
+          52,
+          70,
+          48
+        ],
+        "after": [
+          49,
+          72,
+          42
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r05",
+      "a": 9,
+      "b": 6,
+      "before": 0,
+      "after": -1,
+      "recall": "Babamla çay içtim cümlesini çocuk ilk kez bu kadar keyifle söyledi.",
+      "returnAt": null,
+      "side": "left"
+    }
+  },
+  {
+    "id": 6,
+    "seats": [
+      3,
+      1,
+      12,
+      13,
+      2,
+      23
+    ],
+    "seed": 3428989580,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r02",
+        "a": 2,
+        "b": 1,
+        "before": 2,
+        "after": 3,
+        "recall": "Sadi oğlan kiraya da makbuz kesmiş. Kendine.",
+        "returnAt": 6,
+        "side": "right"
+      }
+    ],
+    "log": [
+      {
+        "card": "e6",
+        "speaker": 3,
+        "side": "right",
+        "before": [
+          17,
+          52,
+          53
+        ],
+        "after": [
+          23,
+          58,
+          51
+        ]
+      },
+      {
+        "card": "p12b",
+        "speaker": 12,
+        "side": "left",
+        "before": [
+          23,
+          58,
+          51
+        ],
+        "after": [
+          32,
+          65,
+          51
+        ]
+      },
+      {
+        "card": "r06",
+        "speaker": 13,
+        "side": "right",
+        "before": [
+          32,
+          65,
+          51
+        ],
+        "after": [
+          36,
+          73,
+          51
+        ]
+      },
+      {
+        "card": "c52",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          36,
+          73,
+          51
+        ],
+        "after": [
+          42,
+          82,
+          51
+        ]
+      },
+      {
+        "card": "p02a",
+        "speaker": 2,
+        "side": "right",
+        "before": [
+          42,
+          82,
+          51
+        ],
+        "after": [
+          43,
+          84,
+          48
+        ]
+      },
+      {
+        "card": "c23",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          43,
+          84,
+          48
+        ],
+        "after": [
+          55,
+          89,
+          46
+        ]
+      },
+      {
+        "card": "p13a",
+        "speaker": 13,
+        "side": "left",
+        "before": [
+          55,
+          89,
+          46
+        ],
+        "after": [
+          54,
+          92,
+          39
+        ]
+      },
+      {
+        "card": "p23c",
+        "speaker": 23,
+        "side": "left",
+        "before": [
+          54,
+          92,
+          39
+        ],
+        "after": [
+          59,
+          96,
+          39
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r06",
+      "a": 3,
+      "b": 13,
+      "before": 1,
+      "after": 2,
+      "recall": "Yedi saniye sessizlik satmaya başladım. Kulüp topluca abone oldu.",
+      "returnAt": 8,
+      "side": "right"
+    }
+  },
+  {
+    "id": 7,
+    "seats": [
+      16,
+      3,
+      17,
+      5,
+      12,
+      22
+    ],
+    "seed": 147926507,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r03",
+        "a": 5,
+        "b": 17,
+        "before": -2,
+        "after": -1,
+        "recall": "Öbür sene isimlerin yerini değiştireceğiz. Abla olmak sıra beklememekmiş meğer.",
+        "returnAt": 7,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e7",
+        "speaker": 16,
+        "side": "right",
+        "before": [
+          26,
+          53,
+          44
+        ],
+        "after": [
+          32,
+          51,
+          52
+        ]
+      },
+      {
+        "card": "p17c",
+        "speaker": 17,
+        "side": "left",
+        "before": [
+          32,
+          51,
+          52
+        ],
+        "after": [
+          35,
+          55,
+          52
+        ]
+      },
+      {
+        "card": "r07",
+        "speaker": 12,
+        "side": "left",
+        "before": [
+          35,
+          55,
+          52
+        ],
+        "after": [
+          42,
+          54,
+          62
+        ]
+      },
+      {
+        "card": "p22b",
+        "speaker": 22,
+        "side": "left",
+        "before": [
+          42,
+          54,
+          62
+        ],
+        "after": [
+          34,
+          56,
+          55
+        ]
+      },
+      {
+        "card": "c12",
+        "speaker": 12,
+        "side": "right",
+        "before": [
+          34,
+          56,
+          55
+        ],
+        "after": [
+          47,
+          54,
+          63
+        ]
+      },
+      {
+        "card": "c39",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          47,
+          54,
+          63
+        ],
+        "after": [
+          41,
+          49,
+          65
+        ]
+      },
+      {
+        "card": "p16c",
+        "speaker": 16,
+        "side": "right",
+        "before": [
+          41,
+          49,
+          65
+        ],
+        "after": [
+          45,
+          55,
+          62
+        ]
+      },
+      {
+        "card": "p05a",
+        "speaker": 5,
+        "side": "right",
+        "before": [
+          45,
+          55,
+          62
+        ],
+        "after": [
+          38,
+          58,
+          54
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r07",
+      "a": 16,
+      "b": 12,
+      "before": 0,
+      "after": 1,
+      "recall": "Geri geldin. Bu kez kamerayı eve bıraktım.",
+      "returnAt": 8,
+      "side": "left"
+    }
+  },
+  {
+    "id": 8,
+    "seats": [
+      12,
+      13,
+      16,
+      11,
+      3,
+      23
+    ],
+    "seed": 1161830730,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r06",
+        "a": 3,
+        "b": 13,
+        "before": 1,
+        "after": 2,
+        "recall": "Yedi saniye sessizlik satmaya başladım. Kulüp topluca abone oldu.",
+        "returnAt": 8,
+        "side": "right"
+      },
+      {
+        "id": "r07",
+        "a": 16,
+        "b": 12,
+        "before": 0,
+        "after": 1,
+        "recall": "Geri geldin. Bu kez kamerayı eve bıraktım.",
+        "returnAt": 8,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e8",
+        "speaker": 12,
+        "side": "right",
+        "before": [
+          22,
+          48,
+          49
+        ],
+        "after": [
+          26,
+          57,
+          47
+        ]
+      },
+      {
+        "card": "c58",
+        "speaker": 23,
+        "side": "left",
+        "before": [
+          26,
+          57,
+          47
+        ],
+        "after": [
+          38,
+          67,
+          47
+        ]
+      },
+      {
+        "card": "r08",
+        "speaker": 16,
+        "side": "left",
+        "before": [
+          38,
+          67,
+          47
+        ],
+        "after": [
+          43,
+          74,
+          46
+        ]
+      },
+      {
+        "card": "p03b",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          43,
+          74,
+          46
+        ],
+        "after": [
+          52,
+          79,
+          44
+        ]
+      },
+      {
+        "card": "c02",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          52,
+          79,
+          44
+        ],
+        "after": [
+          55,
+          83,
+          44
+        ]
+      },
+      {
+        "card": "p11b",
+        "speaker": 11,
+        "side": "left",
+        "before": [
+          55,
+          83,
+          44
+        ],
+        "after": [
+          52,
+          86,
+          37
+        ]
+      },
+      {
+        "card": "c63",
+        "speaker": 12,
+        "side": "right",
+        "before": [
+          52,
+          86,
+          37
+        ],
+        "after": [
+          56,
+          98,
+          37
+        ]
+      },
+      {
+        "card": "c15",
+        "speaker": 13,
+        "side": "left",
+        "before": [
+          56,
+          98,
+          37
+        ],
+        "after": [
+          57,
+          93,
+          39
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r08",
+      "a": 12,
+      "b": 16,
+      "before": 1,
+      "after": 0,
+      "recall": "İmza alana kadar kaşıkla işim bitti. Çatal kullanıyorum.",
+      "returnAt": null,
+      "side": "left"
+    }
+  },
+  {
+    "id": 9,
+    "seats": [
+      11,
+      18,
+      8,
+      21,
+      7,
+      19
+    ],
+    "seed": 2175734953,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e9",
+        "speaker": 11,
+        "side": "right",
+        "before": [
+          26,
+          53,
+          44
+        ],
+        "after": [
+          33,
+          51,
+          52
+        ]
+      },
+      {
+        "card": "p18c",
+        "speaker": 18,
+        "side": "right",
+        "before": [
+          33,
+          51,
+          52
+        ],
+        "after": [
+          41,
+          48,
+          61
+        ]
+      },
+      {
+        "card": "r09",
+        "speaker": 7,
+        "side": "left",
+        "before": [
+          41,
+          48,
+          61
+        ],
+        "after": [
+          36,
+          49,
+          52
+        ]
+      },
+      {
+        "card": "c60",
+        "speaker": 18,
+        "side": "right",
+        "before": [
+          36,
+          49,
+          52
+        ],
+        "after": [
+          44,
+          58,
+          52
+        ]
+      },
+      {
+        "card": "p19c",
+        "speaker": 19,
+        "side": "right",
+        "before": [
+          44,
+          58,
+          52
+        ],
+        "after": [
+          52,
+          56,
+          61
+        ]
+      },
+      {
+        "card": "p21c",
+        "speaker": 21,
+        "side": "left",
+        "before": [
+          52,
+          56,
+          61
+        ],
+        "after": [
+          46,
+          58,
+          54
+        ]
+      },
+      {
+        "card": "c53",
+        "speaker": 8,
+        "side": "right",
+        "before": [
+          46,
+          58,
+          54
+        ],
+        "after": [
+          50,
+          52,
+          54
+        ]
+      },
+      {
+        "card": "c25",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          50,
+          52,
+          54
+        ],
+        "after": [
+          47,
+          55,
+          47
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r09",
+      "a": 11,
+      "b": 7,
+      "before": 2,
+      "after": 1,
+      "recall": "Ben kadrajdan çıktım da sesim hâlâ masada Pelin.",
+      "returnAt": 20,
+      "side": "left"
+    }
+  },
+  {
+    "id": 10,
+    "seats": [
+      15,
+      21,
+      10,
+      6,
+      20,
+      23
+    ],
+    "seed": 3189639176,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e10",
+        "speaker": 15,
+        "side": "right",
+        "before": [
+          22,
+          48,
+          49
+        ],
+        "after": [
+          29,
+          54,
+          47
+        ]
+      },
+      {
+        "card": "p15b",
+        "speaker": 15,
+        "side": "left",
+        "before": [
+          29,
+          54,
+          47
+        ],
+        "after": [
+          38,
+          59,
+          45
+        ]
+      },
+      {
+        "card": "r10",
+        "speaker": 10,
+        "side": "right",
+        "before": [
+          38,
+          59,
+          45
+        ],
+        "after": [
+          47,
+          58,
+          54
+        ]
+      },
+      {
+        "card": "p23b",
+        "speaker": 23,
+        "side": "left",
+        "before": [
+          47,
+          58,
+          54
+        ],
+        "after": [
+          40,
+          64,
+          47
+        ]
+      },
+      {
+        "card": "c59",
+        "speaker": 23,
+        "side": "right",
+        "before": [
+          40,
+          64,
+          47
+        ],
+        "after": [
+          44,
+          72,
+          47
+        ]
+      },
+      {
+        "card": "c16",
+        "speaker": 21,
+        "side": "right",
+        "before": [
+          44,
+          72,
+          47
+        ],
+        "after": [
+          48,
+          70,
+          56
+        ]
+      },
+      {
+        "card": "p20b",
+        "speaker": 20,
+        "side": "left",
+        "before": [
+          48,
+          70,
+          56
+        ],
+        "after": [
+          41,
+          74,
+          49
+        ]
+      },
+      {
+        "card": "p06a",
+        "speaker": 6,
+        "side": "right",
+        "before": [
+          41,
+          74,
+          49
+        ],
+        "after": [
+          47,
+          72,
+          57
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r10",
+      "a": 15,
+      "b": 10,
+      "before": 2,
+      "after": 3,
+      "recall": "Ayakta oy kullanmayı öğrendim. Yönetimi hâlâ hazmedemiyorum.",
+      "returnAt": 11,
+      "side": "right"
+    }
+  },
+  {
+    "id": 11,
+    "seats": [
+      10,
+      1,
+      14,
+      2,
+      15,
+      9
+    ],
+    "seed": 4203543399,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r10",
+        "a": 15,
+        "b": 10,
+        "before": 2,
+        "after": 3,
+        "recall": "Ayakta oy kullanmayı öğrendim. Yönetimi hâlâ hazmedemiyorum.",
+        "returnAt": 11,
+        "side": "right"
+      }
+    ],
+    "log": [
+      {
+        "card": "e11",
+        "speaker": 10,
+        "side": "right",
+        "before": [
+          28,
+          53,
+          44
+        ],
+        "after": [
+          35,
+          51,
+          52
+        ]
+      },
+      {
+        "card": "c18",
+        "speaker": 2,
+        "side": "right",
+        "before": [
+          35,
+          51,
+          52
+        ],
+        "after": [
+          45,
+          49,
+          60
+        ]
+      },
+      {
+        "card": "r11",
+        "speaker": 14,
+        "side": "right",
+        "before": [
+          45,
+          49,
+          60
+        ],
+        "after": [
+          42,
+          51,
+          52
+        ]
+      },
+      {
+        "card": "p01b",
+        "speaker": 1,
+        "side": "left",
+        "before": [
+          42,
+          51,
+          52
+        ],
+        "after": [
+          43,
+          46,
+          54
+        ]
+      },
+      {
+        "card": "p10b",
+        "speaker": 10,
+        "side": "left",
+        "before": [
+          43,
+          46,
+          54
+        ],
+        "after": [
+          37,
+          48,
+          47
+        ]
+      },
+      {
+        "card": "c33",
+        "speaker": 15,
+        "side": "right",
+        "before": [
+          37,
+          48,
+          47
+        ],
+        "after": [
+          44,
+          45,
+          56
+        ]
+      },
+      {
+        "card": "c36",
+        "speaker": 1,
+        "side": "left",
+        "before": [
+          44,
+          45,
+          56
+        ],
+        "after": [
+          44,
+          47,
+          49
+        ]
+      },
+      {
+        "card": "p09c",
+        "speaker": 9,
+        "side": "right",
+        "before": [
+          44,
+          47,
+          49
+        ],
+        "after": [
+          57,
+          45,
+          57
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r11",
+      "a": 10,
+      "b": 14,
+      "before": 2,
+      "after": 1,
+      "recall": "Senin gözlerin dolar dolmaz kasa çaldı başkan.",
+      "returnAt": 13,
+      "side": "right"
+    }
+  },
+  {
+    "id": 12,
+    "seats": [
+      24,
+      5,
+      1,
+      3,
+      2,
+      13
+    ],
+    "seed": 922480326,
+    "interruptAt": 2,
+    "history": [],
+    "log": [
+      {
+        "card": "e12",
+        "speaker": 24,
+        "side": "right",
+        "before": [
+          26,
+          48,
+          49
+        ],
+        "after": [
+          31,
+          54,
+          47
+        ]
+      },
+      {
+        "card": "r12",
+        "speaker": 5,
+        "side": "left",
+        "before": [
+          31,
+          54,
+          47
+        ],
+        "after": [
+          36,
+          54,
+          54
+        ]
+      },
+      {
+        "card": "p24c",
+        "speaker": 24,
+        "side": "right",
+        "before": [
+          36,
+          54,
+          54
+        ],
+        "after": [
+          38,
+          51,
+          63
+        ]
+      },
+      {
+        "card": "c04",
+        "speaker": 5,
+        "side": "left",
+        "before": [
+          38,
+          51,
+          63
+        ],
+        "after": [
+          32,
+          52,
+          56
+        ]
+      },
+      {
+        "card": "p02c",
+        "speaker": 2,
+        "side": "left",
+        "before": [
+          32,
+          52,
+          56
+        ],
+        "after": [
+          49,
+          57,
+          54
+        ]
+      },
+      {
+        "card": "c47",
+        "speaker": 3,
+        "side": "right",
+        "before": [
+          49,
+          57,
+          54
+        ],
+        "after": [
+          49,
+          60,
+          46
+        ]
+      },
+      {
+        "card": "p13b",
+        "speaker": 13,
+        "side": "left",
+        "before": [
+          49,
+          60,
+          46
+        ],
+        "after": [
+          42,
+          55,
+          48
+        ]
+      },
+      {
+        "card": "c55",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          42,
+          55,
+          48
+        ],
+        "after": [
+          55,
+          64,
+          48
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r12",
+      "a": 24,
+      "b": 5,
+      "before": -1,
+      "after": 0,
+      "recall": "Rauf, o gece perdeyi bırakmadın. Hâlâ cebinden beyaz ipler çıkıyor.",
+      "returnAt": 17,
+      "side": "left"
+    }
+  },
+  {
+    "id": 13,
+    "seats": [
+      14,
+      15,
+      20,
+      10,
+      6,
+      22
+    ],
+    "seed": 1936384549,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r11",
+        "a": 10,
+        "b": 14,
+        "before": 2,
+        "after": 1,
+        "recall": "Senin gözlerin dolar dolmaz kasa çaldı başkan.",
+        "returnAt": 13,
+        "side": "right"
+      }
+    ],
+    "log": [
+      {
+        "card": "e13",
+        "speaker": 14,
+        "side": "right",
+        "before": [
+          35,
+          49,
+          40
+        ],
+        "after": [
+          51,
+          47,
+          48
+        ]
+      },
+      {
+        "card": "c70",
+        "speaker": 6,
+        "side": "left",
+        "before": [
+          51,
+          47,
+          48
+        ],
+        "after": [
+          55,
+          55,
+          49
+        ]
+      },
+      {
+        "card": "r13",
+        "speaker": 20,
+        "side": "left",
+        "before": [
+          55,
+          55,
+          49
+        ],
+        "after": [
+          58,
+          56,
+          41
+        ]
+      },
+      {
+        "card": "p10c",
+        "speaker": 10,
+        "side": "left",
+        "before": [
+          58,
+          56,
+          41
+        ],
+        "after": [
+          52,
+          59,
+          34
+        ]
+      },
+      {
+        "card": "p15a",
+        "speaker": 15,
+        "side": "left",
+        "before": [
+          52,
+          59,
+          34
+        ],
+        "after": [
+          56,
+          54,
+          36
+        ]
+      },
+      {
+        "card": "c57",
+        "speaker": 6,
+        "side": "right",
+        "before": [
+          56,
+          54,
+          36
+        ],
+        "after": [
+          59,
+          62,
+          36
+        ]
+      },
+      {
+        "card": "c17",
+        "speaker": 15,
+        "side": "right",
+        "before": [
+          59,
+          62,
+          36
+        ],
+        "after": [
+          62,
+          65,
+          28
+        ]
+      },
+      {
+        "card": "c66",
+        "speaker": 22,
+        "side": "right",
+        "before": [
+          62,
+          65,
+          28
+        ],
+        "after": [
+          72,
+          73,
+          28
+        ]
+      }
+    ],
+    "stars": 1,
+    "memory": {
+      "id": "r13",
+      "a": 14,
+      "b": 20,
+      "before": 2,
+      "after": 1,
+      "recall": "Rafı birlikte tuttuk. Bir işimizi de birbirimizin üstüne yıkmadık.",
+      "returnAt": 14,
+      "side": "left"
+    }
+  },
+  {
+    "id": 14,
+    "seats": [
+      20,
+      16,
+      4,
+      14,
+      6,
+      23
+    ],
+    "seed": 2950288772,
+    "interruptAt": 2,
+    "history": [
+      {
+        "id": "r01",
+        "a": 6,
+        "b": 4,
+        "before": 2,
+        "after": 3,
+        "recall": "En ön sırayı yine satıyorlar. Ben tencerenin kapağından izliyorum.",
+        "returnAt": 14,
+        "side": "right"
+      },
+      {
+        "id": "r13",
+        "a": 14,
+        "b": 20,
+        "before": 2,
+        "after": 1,
+        "recall": "Rafı birlikte tuttuk. Bir işimizi de birbirimizin üstüne yıkmadık.",
+        "returnAt": 14,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e14",
+        "speaker": 20,
+        "side": "right",
+        "before": [
+          31,
+          44,
+          45
+        ],
+        "after": [
+          40,
+          50,
+          43
+        ]
+      },
+      {
+        "card": "r14",
+        "speaker": 23,
+        "side": "right",
+        "before": [
+          40,
+          50,
+          43
+        ],
+        "after": [
+          47,
+          48,
+          52
+        ]
+      },
+      {
+        "card": "p06c",
+        "speaker": 6,
+        "side": "right",
+        "before": [
+          47,
+          48,
+          52
+        ],
+        "after": [
+          53,
+          45,
+          61
+        ]
+      },
+      {
+        "card": "c31",
+        "speaker": 16,
+        "side": "left",
+        "before": [
+          53,
+          45,
+          61
+        ],
+        "after": [
+          57,
+          48,
+          57
+        ]
+      },
+      {
+        "card": "c13",
+        "speaker": 6,
+        "side": "left",
+        "before": [
+          57,
+          48,
+          57
+        ],
+        "after": [
+          54,
+          51,
+          50
+        ]
+      },
+      {
+        "card": "c03",
+        "speaker": 16,
+        "side": "left",
+        "before": [
+          54,
+          51,
+          50
+        ],
+        "after": [
+          48,
+          46,
+          52
+        ]
+      },
+      {
+        "card": "p04a",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          48,
+          46,
+          52
+        ],
+        "after": [
+          43,
+          47,
+          45
+        ]
+      },
+      {
+        "card": "p14c",
+        "speaker": 14,
+        "side": "left",
+        "before": [
+          43,
+          47,
+          45
+        ],
+        "after": [
+          48,
+          52,
+          43
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r14",
+      "a": 20,
+      "b": 23,
+      "before": -2,
+      "after": -1,
+      "recall": "Bak, yine fotoğrafı benim çekmemi istiyorlar. Biriniz yerimi tutsun.",
+      "returnAt": 15,
+      "side": "right"
+    }
+  },
+  {
+    "id": 15,
+    "seats": [
+      23,
+      3,
+      18,
+      11,
+      13,
+      20
+    ],
+    "seed": 3964192995,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r14",
+        "a": 20,
+        "b": 23,
+        "before": -2,
+        "after": -1,
+        "recall": "Bak, yine fotoğrafı benim çekmemi istiyorlar. Biriniz yerimi tutsun.",
+        "returnAt": 15,
+        "side": "right"
+      }
+    ],
+    "log": [
+      {
+        "card": "e15",
+        "speaker": 23,
+        "side": "right",
+        "before": [
+          29,
+          49,
+          40
+        ],
+        "after": [
+          34,
+          47,
+          48
+        ]
+      },
+      {
+        "card": "c38",
+        "speaker": 18,
+        "side": "left",
+        "before": [
+          34,
+          47,
+          48
+        ],
+        "after": [
+          40,
+          51,
+          48
+        ]
+      },
+      {
+        "card": "r15",
+        "speaker": 11,
+        "side": "left",
+        "before": [
+          40,
+          51,
+          48
+        ],
+        "after": [
+          47,
+          51,
+          58
+        ]
+      },
+      {
+        "card": "c10",
+        "speaker": 18,
+        "side": "left",
+        "before": [
+          47,
+          51,
+          58
+        ],
+        "after": [
+          41,
+          52,
+          51
+        ]
+      },
+      {
+        "card": "c06",
+        "speaker": 13,
+        "side": "right",
+        "before": [
+          41,
+          52,
+          51
+        ],
+        "after": [
+          52,
+          50,
+          59
+        ]
+      },
+      {
+        "card": "p20a",
+        "speaker": 20,
+        "side": "right",
+        "before": [
+          52,
+          50,
+          59
+        ],
+        "after": [
+          47,
+          52,
+          53
+        ]
+      },
+      {
+        "card": "p03c",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          47,
+          52,
+          53
+        ],
+        "after": [
+          48,
+          54,
+          46
+        ]
+      },
+      {
+        "card": "c07",
+        "speaker": 3,
+        "side": "right",
+        "before": [
+          48,
+          54,
+          46
+        ],
+        "after": [
+          57,
+          60,
+          43
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r15",
+      "a": 23,
+      "b": 11,
+      "before": 1,
+      "after": 2,
+      "recall": "İki versiyonun da altına aynı yorum düşmüş. “Bunun annesi kim?”",
+      "returnAt": 20,
+      "side": "left"
+    }
+  },
+  {
+    "id": 16,
+    "seats": [
+      19,
+      7,
+      6,
+      18,
+      8,
+      10
+    ],
+    "seed": 683129922,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e16",
+        "speaker": 19,
+        "side": "right",
+        "before": [
+          31,
+          44,
+          45
+        ],
+        "after": [
+          42,
+          50,
+          43
+        ]
+      },
+      {
+        "card": "p08a",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          42,
+          50,
+          43
+        ],
+        "after": [
+          57,
+          54,
+          43
+        ]
+      },
+      {
+        "card": "r16",
+        "speaker": 18,
+        "side": "right",
+        "before": [
+          57,
+          54,
+          43
+        ],
+        "after": [
+          57,
+          48,
+          45
+        ]
+      },
+      {
+        "card": "c71",
+        "speaker": 19,
+        "side": "right",
+        "before": [
+          57,
+          48,
+          45
+        ],
+        "after": [
+          58,
+          39,
+          45
+        ]
+      },
+      {
+        "card": "p10a",
+        "speaker": 10,
+        "side": "left",
+        "before": [
+          58,
+          39,
+          45
+        ],
+        "after": [
+          52,
+          40,
+          38
+        ]
+      },
+      {
+        "card": "c34",
+        "speaker": 6,
+        "side": "right",
+        "before": [
+          52,
+          40,
+          38
+        ],
+        "after": [
+          58,
+          38,
+          47
+        ]
+      },
+      {
+        "card": "c67",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          58,
+          38,
+          47
+        ],
+        "after": [
+          58,
+          40,
+          39
+        ]
+      },
+      {
+        "card": "c20",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          58,
+          40,
+          39
+        ],
+        "after": [
+          57,
+          42,
+          33
+        ]
+      }
+    ],
+    "stars": 2,
+    "memory": {
+      "id": "r16",
+      "a": 19,
+      "b": 18,
+      "before": 1,
+      "after": 2,
+      "recall": "Tek mikrofonlu düzende beni yalnızca pastayla susturabilirsiniz.",
+      "returnAt": 19,
+      "side": "right"
+    }
+  },
+  {
+    "id": 17,
+    "seats": [
+      17,
+      5,
+      1,
+      4,
+      24,
+      16
+    ],
+    "seed": 1697034145,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r12",
+        "a": 24,
+        "b": 5,
+        "before": -1,
+        "after": 0,
+        "recall": "Rauf, o gece perdeyi bırakmadın. Hâlâ cebinden beyaz ipler çıkıyor.",
+        "returnAt": 17,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e17",
+        "speaker": 17,
+        "side": "right",
+        "before": [
+          27,
+          49,
+          40
+        ],
+        "after": [
+          38,
+          47,
+          48
+        ]
+      },
+      {
+        "card": "c29",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          38,
+          47,
+          48
+        ],
+        "after": [
+          43,
+          52,
+          46
+        ]
+      },
+      {
+        "card": "r17",
+        "speaker": 24,
+        "side": "right",
+        "before": [
+          43,
+          52,
+          46
+        ],
+        "after": [
+          51,
+          50,
+          54
+        ]
+      },
+      {
+        "card": "p05c",
+        "speaker": 5,
+        "side": "right",
+        "before": [
+          51,
+          50,
+          54
+        ],
+        "after": [
+          52,
+          52,
+          48
+        ]
+      },
+      {
+        "card": "p16b",
+        "speaker": 16,
+        "side": "left",
+        "before": [
+          52,
+          52,
+          48
+        ],
+        "after": [
+          49,
+          54,
+          44
+        ]
+      },
+      {
+        "card": "c48",
+        "speaker": 16,
+        "side": "right",
+        "before": [
+          49,
+          54,
+          44
+        ],
+        "after": [
+          57,
+          52,
+          52
+        ]
+      },
+      {
+        "card": "c50",
+        "speaker": 1,
+        "side": "left",
+        "before": [
+          57,
+          52,
+          52
+        ],
+        "after": [
+          49,
+          54,
+          45
+        ]
+      },
+      {
+        "card": "p17a",
+        "speaker": 17,
+        "side": "left",
+        "before": [
+          49,
+          54,
+          45
+        ],
+        "after": [
+          61,
+          59,
+          43
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r17",
+      "a": 17,
+      "b": 24,
+      "before": 0,
+      "after": 1,
+      "recall": "Bunca yıl ilk kez bir insan benden para istemeden perdeyi açtı.",
+      "returnAt": null,
+      "side": "right"
+    }
+  },
+  {
+    "id": 18,
+    "seats": [
+      21,
+      12,
+      19,
+      2,
+      9,
+      15
+    ],
+    "seed": 2710938368,
+    "interruptAt": 2,
+    "history": [],
+    "log": [
+      {
+        "card": "e18",
+        "speaker": 21,
+        "side": "right",
+        "before": [
+          31,
+          44,
+          45
+        ],
+        "after": [
+          37,
+          50,
+          43
+        ]
+      },
+      {
+        "card": "r18",
+        "speaker": 15,
+        "side": "right",
+        "before": [
+          37,
+          50,
+          43
+        ],
+        "after": [
+          43,
+          58,
+          43
+        ]
+      },
+      {
+        "card": "p15c",
+        "speaker": 15,
+        "side": "right",
+        "before": [
+          43,
+          58,
+          43
+        ],
+        "after": [
+          50,
+          56,
+          51
+        ]
+      },
+      {
+        "card": "p12c",
+        "speaker": 12,
+        "side": "left",
+        "before": [
+          50,
+          56,
+          51
+        ],
+        "after": [
+          47,
+          51,
+          53
+        ]
+      },
+      {
+        "card": "p21b",
+        "speaker": 21,
+        "side": "left",
+        "before": [
+          47,
+          51,
+          53
+        ],
+        "after": [
+          52,
+          59,
+          51
+        ]
+      },
+      {
+        "card": "p19b",
+        "speaker": 19,
+        "side": "left",
+        "before": [
+          52,
+          59,
+          51
+        ],
+        "after": [
+          51,
+          54,
+          53
+        ]
+      },
+      {
+        "card": "c41",
+        "speaker": 2,
+        "side": "right",
+        "before": [
+          51,
+          54,
+          53
+        ],
+        "after": [
+          58,
+          57,
+          45
+        ]
+      },
+      {
+        "card": "p09a",
+        "speaker": 9,
+        "side": "left",
+        "before": [
+          58,
+          57,
+          45
+        ],
+        "after": [
+          53,
+          52,
+          47
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r18",
+      "a": 21,
+      "b": 15,
+      "before": -2,
+      "after": -1,
+      "recall": "Sehven yazan kâğıdı çerçevelettik. Yarın kapıya asarız.",
+      "returnAt": null,
+      "side": "right"
+    }
+  },
+  {
+    "id": 19,
+    "seats": [
+      18,
+      7,
+      13,
+      17,
+      19,
+      8
+    ],
+    "seed": 3724842591,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r16",
+        "a": 19,
+        "b": 18,
+        "before": 1,
+        "after": 2,
+        "recall": "Tek mikrofonlu düzende beni yalnızca pastayla susturabilirsiniz.",
+        "returnAt": 19,
+        "side": "right"
+      }
+    ],
+    "log": [
+      {
+        "card": "e19",
+        "speaker": 18,
+        "side": "right",
+        "before": [
+          41,
+          47,
+          38
+        ],
+        "after": [
+          55,
+          45,
+          46
+        ]
+      },
+      {
+        "card": "c01",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          55,
+          45,
+          46
+        ],
+        "after": [
+          53,
+          48,
+          39
+        ]
+      },
+      {
+        "card": "r19",
+        "speaker": 19,
+        "side": "right",
+        "before": [
+          53,
+          48,
+          39
+        ],
+        "after": [
+          58,
+          49,
+          31
+        ]
+      },
+      {
+        "card": "c11",
+        "speaker": 7,
+        "side": "left",
+        "before": [
+          58,
+          49,
+          31
+        ],
+        "after": [
+          70,
+          54,
+          29
+        ]
+      },
+      {
+        "card": "p13c",
+        "speaker": 13,
+        "side": "left",
+        "before": [
+          70,
+          54,
+          29
+        ],
+        "after": [
+          66,
+          55,
+          22
+        ]
+      },
+      {
+        "card": "p18a",
+        "speaker": 18,
+        "side": "right",
+        "before": [
+          66,
+          55,
+          22
+        ],
+        "after": [
+          81,
+          53,
+          30
+        ]
+      },
+      {
+        "card": "p17b",
+        "speaker": 17,
+        "side": "left",
+        "before": [
+          81,
+          53,
+          30
+        ],
+        "after": [
+          87,
+          56,
+          23
+        ]
+      },
+      {
+        "card": "c40",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          87,
+          56,
+          23
+        ],
+        "after": [
+          81,
+          57,
+          16
+        ]
+      }
+    ],
+    "stars": 1,
+    "memory": {
+      "id": "r19",
+      "a": 18,
+      "b": 19,
+      "before": 2,
+      "after": 3,
+      "recall": "Adımızı afişten kazıdık. Yağmur yağınca yine çıkıyor.",
+      "returnAt": null,
+      "side": "right"
+    }
+  },
+  {
+    "id": 20,
+    "seats": [
+      13,
+      7,
+      3,
+      23,
+      8,
+      11
+    ],
+    "seed": 443779518,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r09",
+        "a": 11,
+        "b": 7,
+        "before": 2,
+        "after": 1,
+        "recall": "Ben kadrajdan çıktım da sesim hâlâ masada Pelin.",
+        "returnAt": 20,
+        "side": "left"
+      },
+      {
+        "id": "r15",
+        "a": 23,
+        "b": 11,
+        "before": 1,
+        "after": 2,
+        "recall": "İki versiyonun da altına aynı yorum düşmüş. “Bunun annesi kim?”",
+        "returnAt": 20,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e20",
+        "speaker": 13,
+        "side": "right",
+        "before": [
+          37,
+          42,
+          43
+        ],
+        "after": [
+          45,
+          48,
+          41
+        ]
+      },
+      {
+        "card": "c64",
+        "speaker": 7,
+        "side": "left",
+        "before": [
+          45,
+          48,
+          41
+        ],
+        "after": [
+          55,
+          57,
+          41
+        ]
+      },
+      {
+        "card": "r20",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          55,
+          57,
+          41
+        ],
+        "after": [
+          63,
+          55,
+          48
+        ]
+      },
+      {
+        "card": "c61",
+        "speaker": 13,
+        "side": "right",
+        "before": [
+          63,
+          55,
+          48
+        ],
+        "after": [
+          60,
+          55,
+          40
+        ]
+      },
+      {
+        "card": "p11a",
+        "speaker": 11,
+        "side": "right",
+        "before": [
+          60,
+          55,
+          40
+        ],
+        "after": [
+          58,
+          58,
+          32
+        ]
+      },
+      {
+        "card": "p23a",
+        "speaker": 23,
+        "side": "left",
+        "before": [
+          58,
+          58,
+          32
+        ],
+        "after": [
+          65,
+          63,
+          30
+        ]
+      },
+      {
+        "card": "c28",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          65,
+          63,
+          30
+        ],
+        "after": [
+          73,
+          61,
+          39
+        ]
+      },
+      {
+        "card": "c45",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          73,
+          61,
+          39
+        ],
+        "after": [
+          78,
+          56,
+          41
+        ]
+      }
+    ],
+    "stars": 2,
+    "memory": {
+      "id": "r20",
+      "a": 13,
+      "b": 3,
+      "before": 2,
+      "after": 1,
+      "recall": "Şarkıyı söylemedik ama sonunu ikimiz de öğrendik.",
+      "returnAt": null,
+      "side": "left"
+    }
+  },
+  {
+    "id": 21,
+    "seats": [
+      4,
+      16,
+      1,
+      5,
+      6,
+      22
+    ],
+    "seed": 1457683741,
+    "interruptAt": 2,
+    "history": [],
+    "log": [
+      {
+        "card": "e21",
+        "speaker": 4,
+        "side": "right",
+        "before": [
+          27,
+          47,
+          38
+        ],
+        "after": [
+          32,
+          45,
+          46
+        ]
+      },
+      {
+        "card": "r21",
+        "speaker": 22,
+        "side": "right",
+        "before": [
+          32,
+          45,
+          46
+        ],
+        "after": [
+          38,
+          45,
+          54
+        ]
+      },
+      {
+        "card": "c27",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          38,
+          45,
+          54
+        ],
+        "after": [
+          47,
+          42,
+          63
+        ]
+      },
+      {
+        "card": "c37",
+        "speaker": 5,
+        "side": "left",
+        "before": [
+          47,
+          42,
+          63
+        ],
+        "after": [
+          46,
+          45,
+          56
+        ]
+      },
+      {
+        "card": "c24",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          46,
+          45,
+          56
+        ],
+        "after": [
+          46,
+          47,
+          49
+        ]
+      },
+      {
+        "card": "p16a",
+        "speaker": 16,
+        "side": "left",
+        "before": [
+          46,
+          47,
+          49
+        ],
+        "after": [
+          51,
+          48,
+          45
+        ]
+      },
+      {
+        "card": "c14",
+        "speaker": 16,
+        "side": "right",
+        "before": [
+          51,
+          48,
+          45
+        ],
+        "after": [
+          52,
+          50,
+          39
+        ]
+      },
+      {
+        "card": "c62",
+        "speaker": 6,
+        "side": "right",
+        "before": [
+          52,
+          50,
+          39
+        ],
+        "after": [
+          58,
+          59,
+          39
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r21",
+      "a": 4,
+      "b": 22,
+      "before": -2,
+      "after": -1,
+      "recall": "Fazla mesaiyi ilk kez defterde gördüm. Bir gün kasada da görürüz.",
+      "returnAt": 22,
+      "side": "right"
+    }
+  },
+  {
+    "id": 22,
+    "seats": [
+      22,
+      4,
+      24,
+      21,
+      5,
+      6
+    ],
+    "seed": 2471587964,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r21",
+        "a": 4,
+        "b": 22,
+        "before": -2,
+        "after": -1,
+        "recall": "Fazla mesaiyi ilk kez defterde gördüm. Bir gün kasada da görürüz.",
+        "returnAt": 22,
+        "side": "right"
+      }
+    ],
+    "log": [
+      {
+        "card": "e22",
+        "speaker": 22,
+        "side": "right",
+        "before": [
+          33,
+          42,
+          43
+        ],
+        "after": [
+          41,
+          48,
+          41
+        ]
+      },
+      {
+        "card": "c44",
+        "speaker": 5,
+        "side": "left",
+        "before": [
+          41,
+          48,
+          41
+        ],
+        "after": [
+          52,
+          52,
+          41
+        ]
+      },
+      {
+        "card": "r22",
+        "speaker": 21,
+        "side": "right",
+        "before": [
+          52,
+          52,
+          41
+        ],
+        "after": [
+          62,
+          64,
+          39
+        ]
+      },
+      {
+        "card": "c21",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          62,
+          64,
+          39
+        ],
+        "after": [
+          56,
+          59,
+          41
+        ]
+      },
+      {
+        "card": "p21a",
+        "speaker": 21,
+        "side": "left",
+        "before": [
+          56,
+          59,
+          41
+        ],
+        "after": [
+          53,
+          57,
+          43
+        ]
+      },
+      {
+        "card": "c68",
+        "speaker": 6,
+        "side": "left",
+        "before": [
+          53,
+          57,
+          43
+        ],
+        "after": [
+          57,
+          65,
+          42
+        ]
+      },
+      {
+        "card": "c05",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          57,
+          65,
+          42
+        ],
+        "after": [
+          63,
+          70,
+          40
+        ]
+      },
+      {
+        "card": "p24b",
+        "speaker": 24,
+        "side": "right",
+        "before": [
+          63,
+          70,
+          40
+        ],
+        "after": [
+          69,
+          72,
+          37
+        ]
+      }
+    ],
+    "stars": 3,
+    "memory": {
+      "id": "r22",
+      "a": 22,
+      "b": 21,
+      "before": 1,
+      "after": 2,
+      "recall": "Bir daha birinin adını bu kadar büyük yazmadan önce iki kez soracağım.",
+      "returnAt": null,
+      "side": "right"
+    }
+  },
+  {
+    "id": 23,
+    "seats": [
+      1,
+      5,
+      2,
+      4,
+      3,
+      24
+    ],
+    "seed": 3485492187,
+    "interruptAt": 3,
+    "history": [],
+    "log": [
+      {
+        "card": "e23",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          37,
+          47,
+          38
+        ],
+        "after": [
+          53,
+          42,
+          46
+        ]
+      },
+      {
+        "card": "c32",
+        "speaker": 1,
+        "side": "right",
+        "before": [
+          53,
+          42,
+          46
+        ],
+        "after": [
+          48,
+          44,
+          40
+        ]
+      },
+      {
+        "card": "r23",
+        "speaker": 2,
+        "side": "left",
+        "before": [
+          48,
+          44,
+          40
+        ],
+        "after": [
+          59,
+          42,
+          50
+        ]
+      },
+      {
+        "card": "c72",
+        "speaker": 5,
+        "side": "left",
+        "before": [
+          59,
+          42,
+          50
+        ],
+        "after": [
+          62,
+          36,
+          50
+        ]
+      },
+      {
+        "card": "p04c",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          62,
+          36,
+          50
+        ],
+        "after": [
+          57,
+          39,
+          43
+        ]
+      },
+      {
+        "card": "c30",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          57,
+          39,
+          43
+        ],
+        "after": [
+          53,
+          41,
+          36
+        ]
+      },
+      {
+        "card": "c51",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          53,
+          41,
+          36
+        ],
+        "after": [
+          62,
+          50,
+          36
+        ]
+      },
+      {
+        "card": "p24a",
+        "speaker": 24,
+        "side": "left",
+        "before": [
+          62,
+          50,
+          36
+        ],
+        "after": [
+          60,
+          52,
+          29
+        ]
+      }
+    ],
+    "stars": 2,
+    "memory": {
+      "id": "r23",
+      "a": 1,
+      "b": 2,
+      "before": 3,
+      "after": 2,
+      "recall": "Meral, dün iki kat indik ama ilk kez aynı yere vardık.",
+      "returnAt": 24,
+      "side": "left"
+    }
+  },
+  {
+    "id": 24,
+    "seats": [
+      7,
+      1,
+      8,
+      2,
+      4,
+      3
+    ],
+    "seed": 204429114,
+    "interruptAt": 3,
+    "history": [
+      {
+        "id": "r23",
+        "a": 1,
+        "b": 2,
+        "before": 3,
+        "after": 2,
+        "recall": "Meral, dün iki kat indik ama ilk kez aynı yere vardık.",
+        "returnAt": 24,
+        "side": "left"
+      }
+    ],
+    "log": [
+      {
+        "card": "e24",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          37,
+          42,
+          43
+        ],
+        "after": [
+          47,
+          48,
+          41
+        ]
+      },
+      {
+        "card": "c17",
+        "speaker": 3,
+        "side": "left",
+        "before": [
+          47,
+          48,
+          41
+        ],
+        "after": [
+          57,
+          53,
+          39
+        ]
+      },
+      {
+        "card": "r24",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          57,
+          53,
+          39
+        ],
+        "after": [
+          67,
+          53,
+          46
+        ]
+      },
+      {
+        "card": "c55",
+        "speaker": 8,
+        "side": "left",
+        "before": [
+          67,
+          53,
+          46
+        ],
+        "after": [
+          63,
+          54,
+          39
+        ]
+      },
+      {
+        "card": "c66",
+        "speaker": 4,
+        "side": "left",
+        "before": [
+          63,
+          54,
+          39
+        ],
+        "after": [
+          59,
+          56,
+          32
+        ]
+      },
+      {
+        "card": "c13",
+        "speaker": 1,
+        "side": "left",
+        "before": [
+          59,
+          56,
+          32
+        ],
+        "after": [
+          62,
+          59,
+          25
+        ]
+      },
+      {
+        "card": "c59",
+        "speaker": 7,
+        "side": "right",
+        "before": [
+          62,
+          59,
+          25
+        ],
+        "after": [
+          70,
+          67,
+          25
+        ]
+      },
+      {
+        "card": "c09",
+        "speaker": 2,
+        "side": "left",
+        "before": [
+          70,
+          67,
+          25
+        ],
+        "after": [
+          68,
+          62,
+          27
+        ]
+      }
+    ],
+    "stars": 2,
+    "memory": {
+      "id": "r24",
+      "a": 7,
+      "b": 8,
+      "before": 2,
+      "after": 1,
+      "recall": "Koltukları ayırdık. İki insanı yan yana tutmanın en iyi yolu bazen bu.",
+      "returnAt": null,
+      "side": "left"
+    }
+  }
+]

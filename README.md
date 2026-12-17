@@ -1,0 +1,53 @@
+# Çarşamba Sofrası
+
+**Yaprak Dökümü izleme kulübü · 24 çarşamba, altı sandalye ve tek bir kumanda**
+
+Bir apartmanda eski bir televizyon bulundu. Komşular her çarşamba toplanıp dizi izliyor. Yönetim ortak odayı depoya çevirmek istiyor. Dizinin sonuna kadar sofrayı bir arada tut, televizyonu kimin getirdiğini öğren ve odanın geleceğine karar ver.
+
+![İlk akşamın masa görünümü](docs/masa.png)
+
+Bu bağımsız hayran çalışması, 2006–2010 arasında yayımlanan Yaprak Dökümü dizisini birlikte izleyen özgün komşular hakkındadır. Diziyle resmî bağlantısı yoktur. Oyuncu fotoğrafı, dizi müziği ve video kullanılmaz. Portreler proje için yapay zekâyla üretilmiştir. 18+ aile komedisi, argo, aldatma, maddi sıkıntılar ve yetişkin imaları içerir. Bölüm bağlantıları sürprizleri açık edebilir.
+
+## Oyna
+
+Dosyaları indirdiysen `index.html` dosyasını tarayıcıda aç. JS ve portreler içindedir. Cihazın dosya ön izlemesi betikleri desteklemiyorsa tarayıcıyla açmak gerekir. Yerel dosya kaydı tarayıcıya göre değişir. İnternet üzerinden kurulum için HTTPS gerekir.
+
+1. Bora ile Şükran’a dokunarak yerlerini değiştir. Tarık’a kimin hangi sırada itiraz edeceğini kontrol et. Profil düğmesinden tepkileri öğren.
+2. Sofrayı kur ve her konuşmada bir karar ver. Üç sayının altında seçimin ve masa tepkisinin birlikte oluşturduğu net fark görünür. Gerilim 100 olursa, güven veya kasa sıfıra düşerse aynı geceyi tekrar denersin.
+3. Herkes en az bir söz alır. İtirazdan sonraki bir konuşmayı **İleri sar** ile kesebilirsin. İlk konuşmada 10, ikinci konuşmada 15 gerilim ve her iki halde de 6 güven kaybedersin.
+4. **Bölümler** menüsünde geçmiş kararları ve Kanal D’deki ilgili bölüm bağlantılarını bulabilirsin. Kulüp konuşmaları kurgudur. 91. bölüm gecesinde çekilen fotoğrafı unutma.
+5. Her başarı bir yaprak verir. Perdeye göre belirlenen gerilim tavanını, güven ve kasa tabanını da tutturmak iki ek yaprak kazandırır. Sürtüşmeler ve yapraklar birlikte üç sondan birini açar.
+
+## Oyun tasarımı
+
+[78 sayfalık tasarım kitabı](docs/Carsamba-Sofrasi.pdf) · [Telefon görünümü](docs/telefon.png) · [İtiraz ekranı](docs/itiraz.png)
+
+- **24 kişi** için Söz, Öfke, İncelik ve İnat puanları, altı temel özellikten biri, bir imza davranışı, hassas konular, kişisel amaç ve üç özel kart bulunur. 66 başlangıç bağı ve sonradan oluşabilen sürtüşmeler vardır.
+- **192 kart** içinde 24 açılış, 24 itiraz, 72 kişisel ve 72 ortak konu vardır. Her kartın iki kararı bulunur. Bir kampanya sekizer sözden 192 tur sürer. Kart seçimine göre aynı kampanyada kataloğun tamamı görünmeyebilir.
+- **Hafıza** ilk karardan sonra itiraz metnini değiştirir. İtirazda alınan karar bağı günceller. 16 itirazda aynı iki kişi daha sonra yine buluşur. Diğer 8 itirazın sonucu o akşam görülür.
+- **Denge** için [ölçümler](docs/report.json), [bir tam kampanya](docs/samples.json) ve [üç sonun çözümü](docs/finals.json) bulunur. Son dosya sürprizleri açık eder. Otomatik oyuncu düşük gerilimli masayla başlayıp en zayıf göstergeyi koruduğunda kaybetmedi. Gerçek oyuncu testi yapılmadı.
+
+## Kaynaklar ve sınırlar
+
+Kanal D’nin 174 bölüm tanıtımını içeren araştırma dizininden seçilmiş 24 bölümün numaraları ve resmî adresleri [episodes.json](data/episodes.json) içindedir. Bağlantılar oyunda da görüntülenir. Özellikle 9, 20, 86, 91, 100, 102 ve 173. bölüm sofraları tematik referanstır. 96. bölümdeki oyuncu değişimi ayrıca tanıtımda yer alır. Komşuların kişisel öykülerini ve diyaloglarını diziye ait olay veya alıntı olarak aktarmayın.
+
+[Resmî bölüm sayfaları](https://www.kanald.com.tr/yaprakdokumu/bolumler) · [Ay Yapım](https://www.ayyapim.com/tr/yaprak-dokumu)
+
+## Geliştirme ve kontrol
+
+Node.js 24 ile kök dizinden çalıştır. Harici npm paketine ihtiyaç yoktur.
+
+```sh
+node tools/verify.mjs
+node tools/preview.mjs
+node tools/smoke.mjs
+```
+
+- `data/` içindeki yedi JSON içerik ve denge verileridir. `tools/model.mjs` aynı girişte aynı sonucu verir. `design/sofra.template` arayüzü, `tools/preview.mjs` ise tek dosyalık dağıtımı üretir. Üretilen HTML’yi elle değiştirme.
+- `tools/check_ui.py` Python, Playwright ve Chromium ile yerel bir test sunucusu kullanır. GitHub Pages alt yolunu taklit eder, cihazı çevrimdışı yapar, kumandayı ve kayıt yüklemeyi dener. Bir tam kampanya boyunca yatay taşmayı ve kaynak menüsünü denetler. `tools/book.py` ReportLab, WebP okuyabilen Pillow ve Noto yazı tiplerini kullanır.
+- Kayıtlar `carsamba.kulup.1` anahtarı altında yalnız o tarayıcıda saklanır. Kaydedilen koltuklar ile kararlar yeniden oynatılır. Kararların anlamı değiştiğinde kayıt sürümünü yükselt. Son ekranda yeni kampanya seçilince kayıt sıfırlanır.
+- PWA, uygulama dosyalarını yeniden açılış için önbelleğe alır. Varlıkları değiştirirken `sw.js` içindeki önbellek sürümünü de artır. Haricî kaynak bağlantıları internet gerektirir.
+
+## GitHub Pages
+
+Depo adı `yaprakdokumu`. Yayın kaynağı olarak `main` dalının kökü seçildiğinde ek derleme gerekmez. Uygulama, manifest ve servis çalışanı göreli yollar kullanır. İlk başarılı çevrimiçi yüklemeden sonra destekleyen tarayıcıların kurulum seçeneği veya iPhone’da Safari’nin Ana Ekrana Ekle menüsü kullanılabilir. Gerçek telefon kurulumu ve canlı yayın ayrıca doğrulanmalıdır.

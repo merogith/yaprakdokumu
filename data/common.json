@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "c01",
+    "tag": "para",
+    "title": "Bugünkü parayla",
+    "quote": "Ekrandaki maaşı bugüne çevirdik. Salondaki üç kişi sessizce iş ilanlarına geçti.",
+    "left": {
+      "label": "Herkese tatlı söyle",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Üç kişi tatlıyı da enflasyona göre böldü."
+    },
+    "right": {
+      "label": "Bordroları aç",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Herkesin sesi kesildi. Bir tek hesap makinesi konuşuyor."
+    }
+  },
+  {
+    "id": "c02",
+    "tag": "sir",
+    "title": "Durdur da bakayım",
+    "quote": "Televizyonun içinde bir televizyon açık. İçindekini tanıdım diyorum, kimse inanmıyor.",
+    "left": {
+      "label": "İddiaları topla",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Kazanan eski bölüm arşivini getirmiş. Profesyonel var aramızda."
+    },
+    "right": {
+      "label": "Kaydı büyüt",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Yaklaştırınca biz çıktık. Ekran yansımaymış."
+    }
+  },
+  {
+    "id": "c03",
+    "tag": "aile",
+    "title": "Kimin suçu",
+    "quote": "Ailenin bütün derdini bir kişiye yazdık. Birimiz de o kişinin avukatı kesildi.",
+    "left": {
+      "label": "Savunmaya çay ver",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Bir çayda beraat etti. İkinciyi kimseye vermedim."
+    },
+    "right": {
+      "label": "Herkesi oylat",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Suçluyu seçtik. Sonra o da ankete katıldı."
+    }
+  },
+  {
+    "id": "c04",
+    "tag": "itibar",
+    "title": "Yılın özeti",
+    "quote": "Romanla diziyi karıştıran biri yine bölüm özeti anlatıyor. Sayfa numarası verdi.",
+    "left": {
+      "label": "Kitabı getir",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Kenarına geçen sene kimin haklı olduğunu yazmışım."
+    },
+    "right": {
+      "label": "Bilgi yarışması aç",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Romanı okuyan tek kişi, diziyi izleyenlere elendi."
+    }
+  },
+  {
+    "id": "c05",
+    "tag": "ask",
+    "title": "Takım tutar gibi",
+    "quote": "İki kardeşin kavgasında taraf seçtik. Benimle aynı tarafta tek kişi var. Eski sevgilim.",
+    "left": {
+      "label": "Ortak savunma yap",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Ortak savunmayı yaparken kendi ayrılığımızı da çözdük."
+    },
+    "right": {
+      "label": "Yerleri ayır",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Bir koltuk açınca birbirimize mesaj atmaya başladık."
+    }
+  },
+  {
+    "id": "c06",
+    "tag": "is",
+    "title": "Geri sarma vergisi",
+    "quote": "Bir kişi tuvalete gitti diye üçüncü defa aynı merdiveni çıkıyoruz.",
+    "left": {
+      "label": "Mola ver",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Kalanlar merdiveni ezberledi. Dönüşte hep birlikte çıktık."
+    },
+    "right": {
+      "label": "Tekrarı ücretlendir",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Bu kez herkes çaydan vazgeçti."
+    }
+  },
+  {
+    "id": "c07",
+    "tag": "para",
+    "title": "Kur farkı",
+    "quote": "Ekrandaki evin fiyatına bugün bizim sokakta ne alırız? Kapı kolu diyen var.",
+    "left": {
+      "label": "Çayı tazele",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "İlk yudum sessizdi. İkinciye ev sahibi aradı."
+    },
+    "right": {
+      "label": "Fiyatları karşılaştır",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Kapı kolu da geçen aya kadar öyleymiş."
+    }
+  },
+  {
+    "id": "c08",
+    "tag": "sir",
+    "title": "Duyulmasın",
+    "quote": "Televizyonun sesini kıstık. Yukarıdaki komşunun ifadesini dinliyoruz artık.",
+    "left": {
+      "label": "Kapıyı çal",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Komşu “bu haftayı izlemediyseniz anlatmayayım” dedi."
+    },
+    "right": {
+      "label": "Kulaklık al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Yukarıyı duymadık. Sonucu kapıya not bırakmışlar."
+    }
+  },
+  {
+    "id": "c09",
+    "tag": "aile",
+    "title": "Asıl şimdi başlıyor",
+    "quote": "Her bölüm başında annemi arıyorum. Bugün annem önce aradı, “sus, başladı” dedi.",
+    "left": {
+      "label": "Kontör gönder",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Annem teşekkür edip kapattı. Daha reklam girmemiş."
+    },
+    "right": {
+      "label": "Anneleri gruba al",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Üç anne yazıyor. Çocuklar için bildirimleri kapattık."
+    }
+  },
+  {
+    "id": "c10",
+    "tag": "itibar",
+    "title": "Ekrana bak",
+    "quote": "Ağlayınca fotoğrafımı çekip çıkartma yapmışlar. Ben bile birine yanlışlıkla yolladım.",
+    "left": {
+      "label": "Fotoğrafı kaldır",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Grup resmini değiştirdik. Eski fotoğrafım şimdi duvar kâğıdı."
+    },
+    "right": {
+      "label": "Telif iste",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "İlk ödemeyi kendime yaptım. En çok ben kullanmışım."
+    }
+  },
+  {
+    "id": "c11",
+    "tag": "ask",
+    "title": "Bir bakış",
+    "quote": "Yüzük masada, el cepte. Bu sahnenin devamı hakkında balkondan iki ayrı teori geldi.",
+    "left": {
+      "label": "Tahmin yarışı aç",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Doğru cevabı alyansı tamir eden kuyumcu bildi."
+    },
+    "right": {
+      "label": "Perdeyi çek",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Balkon sustu, mutfaktan üçüncü teori geldi."
+    }
+  },
+  {
+    "id": "c12",
+    "tag": "is",
+    "title": "İzin günü",
+    "quote": "Çarşamba mesaisine kalana bölüm anlatma işi artık tam zamanlı. Kim üstlenecek?",
+    "left": {
+      "label": "Kayıt cihazı al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Kaydın yarısı “dur dur şimdi önemli” diyenlerden ibaret."
+    },
+    "right": {
+      "label": "Gönüllü seç",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "İşi beş dakikada bitirdi. Biz iki saattir düzeltme yapıyoruz."
+    }
+  },
+  {
+    "id": "c13",
+    "tag": "para",
+    "title": "Çay endeksi",
+    "quote": "Aşk sahnesi uzayınca elektrikli çaydanlık üç kere kendi kendine karar değiştirdi.",
+    "left": {
+      "label": "Termos getir",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Bir bardakla bütün akşamı çıkardık. Termos da bir ara bunaldı."
+    },
+    "right": {
+      "label": "Bardak say",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Altı kişi on sekiz bardak. Bu evdeki tek dengeli ilişki."
+    }
+  },
+  {
+    "id": "c14",
+    "tag": "sir",
+    "title": "Önceki bölüm",
+    "quote": "En sessizimiz sonrasını biliyor. Yüzünden gelecek üç bölümü okuduk.",
+    "left": {
+      "label": "Tahminini yazdır",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Kâğıdı ters çevirdim. Üç ünlem var."
+    },
+    "right": {
+      "label": "Paravan getir",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Yüzünü kapattık. Bu kez omuzlarıyla her şeyi anlattı."
+    }
+  },
+  {
+    "id": "c15",
+    "tag": "aile",
+    "title": "İsimleri karıştırdım",
+    "quote": "Bir an kendi ablama dizideki ablanın adıyla seslendim. Tepkisi birebir aynıydı.",
+    "left": {
+      "label": "Çiçek yolla",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Kartın üstüne gerçek adını yazdırdım. Onu da yanlış yazmışlar."
+    },
+    "right": {
+      "label": "Ablayı ara",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Ablam sesimi duyar duymaz masadaki herkes sustu. Otorite bu."
+    }
+  },
+  {
+    "id": "c16",
+    "tag": "itibar",
+    "title": "Çatal bıçak",
+    "quote": "Lahmacunu çatalla yedim. Bir saat önce konuşulan ihanetten daha büyük tepki aldı.",
+    "left": {
+      "label": "Dürüm al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Dürümü de ortadan kestim. Dosyam yeniden açıldı."
+    },
+    "right": {
+      "label": "Sofra jürisi kur",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "İlk jüri üyesi tatlıya bıçakla girişti."
+    }
+  },
+  {
+    "id": "c17",
+    "tag": "ask",
+    "title": "Kalp koyma",
+    "quote": "Eski sevgilim bölüm yorumumu beğenmiş. Üç ayrı komşu nikâh tarihi sordu.",
+    "left": {
+      "label": "Cevabı birlikte yaz",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Altı kişi iki kelime yazdık. “Sen kimsin?”"
+    },
+    "right": {
+      "label": "Telefonu kapat",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Kapalı telefona bakmanın da bir süresi olmalı."
+    }
+  },
+  {
+    "id": "c18",
+    "tag": "is",
+    "title": "Yayın arası",
+    "quote": "Dizi donunca birbirimizin yüzüne baktık. Birimiz çok değişmiş.",
+    "left": {
+      "label": "Hattı yükselt",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Artık donmuyor. Birbirimize bakmayı biraz özleyeceğiz."
+    },
+    "right": {
+      "label": "İsimleri tahmin et",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "İki doğru çıktı. Birimiz kendini de tanımadı."
+    }
+  },
+  {
+    "id": "c19",
+    "tag": "para",
+    "title": "Altın hesabı",
+    "quote": "Eski fiyatlarla bugünkü takıları yan yana koyduk. Sessizliği kuyumcu bozdu.",
+    "left": {
+      "label": "Kıyaslamayı kapat",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Kuyumcu sessizce tatlıdan ikinciyi aldı."
+    },
+    "right": {
+      "label": "Eski defteri aç",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Meğer altından çok işçilik koymuşuz bu muhabbete."
+    }
+  },
+  {
+    "id": "c20",
+    "tag": "sir",
+    "title": "Gören gözler",
+    "quote": "Ekrandaki perde bizim evdekiyle aynıymış. Birisi “içeriden de öyle” dedi.",
+    "left": {
+      "label": "Kim girmiş diye sor",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Perdeciymiş. İnsan bir de mesleğini söyler."
+    },
+    "right": {
+      "label": "Konuyu değiştir",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Konuyu değiştirdik. Birisi de duvar boyasını bildi."
+    }
+  },
+  {
+    "id": "c21",
+    "tag": "aile",
+    "title": "Nasihat arası",
+    "quote": "Uzun konuşmaları ileri saralım dedim. Dayım “beni de mi” dedi. Soru güzel.",
+    "left": {
+      "label": "Dayıya kahve al",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Kahve bitene kadar bizi geçmişten bugüne getirdi."
+    },
+    "right": {
+      "label": "Konuşmaya süre koy",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Dayım süresini iki kuzeninden borç aldı."
+    }
+  },
+  {
+    "id": "c22",
+    "tag": "itibar",
+    "title": "İlk izleyiş",
+    "quote": "Sonunu bilmiyorum demiştim. Jenerikten önce ağlamaya başlayınca inandırıcı olmadı.",
+    "left": {
+      "label": "Peçete al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Herkes bir tane aldı. Rol yapıyormuşuz meğer."
+    },
+    "right": {
+      "label": "İzleme geçmişini aç",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Dördüncü turdaymışım. Ekran bile şaşırmadı."
+    }
+  },
+  {
+    "id": "c23",
+    "tag": "ask",
+    "title": "Sıradaki bölüm",
+    "quote": "Birlikte izlediğim kişi bensiz iki bölüm ilerlemiş. Bu ilişkiyi nereden geri sarıyoruz?",
+    "left": {
+      "label": "Hesabı böl",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Şimdi ayrı ayrı aynı sahnede ağlıyoruz."
+    },
+    "right": {
+      "label": "İki bölüm telafi et",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "İki bölüm de yanımda uyudu. İlişkide eşitliği kurduk."
+    }
+  },
+  {
+    "id": "c24",
+    "tag": "is",
+    "title": "Yayın hakları",
+    "quote": "Apartman toplantısını çarşambaya almışlar. Toplantıda konuşacak tek şey zaten bu.",
+    "left": {
+      "label": "Odayı ayrı tut",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Apartman toplantısına başkandan başka gelen olmadı."
+    },
+    "right": {
+      "label": "Oylamaya git",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Toplantı diziye oybirliğiyle ara verdi. On saniye dayanabildik."
+    }
+  },
+  {
+    "id": "c25",
+    "tag": "para",
+    "title": "Son lokma",
+    "quote": "Tatlıdan altı porsiyon çıktı ama üstüne yedi kişi yemin ediyor.",
+    "left": {
+      "label": "Bir tepsi daha al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Yedinci kişi dilimi iki kardeş adına sayıyormuş."
+    },
+    "right": {
+      "label": "Borcunu say",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Borç kapandı, eski bayram hesapları açıldı."
+    }
+  },
+  {
+    "id": "c26",
+    "tag": "sir",
+    "title": "Ayna payı",
+    "quote": "Ekran kararınca arkamdaki iki kişinin işaretleştiğini gördüm. Bir daha kararsın diye bekliyorum.",
+    "left": {
+      "label": "Ekranı kapat",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Sözde sürpriz hazırlıyorlarmış. Benim sürprizim daha erken oldu."
+    },
+    "right": {
+      "label": "Işıkları yak",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "İşaret diliyle su istiyorlarmış. Biraz hayal kırıklığına uğradım."
+    }
+  },
+  {
+    "id": "c27",
+    "tag": "aile",
+    "title": "Siz bize gelin",
+    "quote": "“Bir akşam bize de bekleriz” dedim. Biri tarihi söyledi, öteki anahtarı aldı.",
+    "left": {
+      "label": "Masayı büyüt",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Masayı büyüttük. Bir kişi daha tarih sordu."
+    },
+    "right": {
+      "label": "Listeyi sınırla",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Listenin dışında kalan ilk kişi evin sahibi."
+    }
+  },
+  {
+    "id": "c28",
+    "tag": "itibar",
+    "title": "Sene kaç",
+    "quote": "Bölümü kıyafetlerden tanıyacağını söyledi. Annesi o bluzu hâlâ giyiyormuş.",
+    "left": {
+      "label": "Anneye bluz al",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Annesi bluzu yine değiştirmedi. Sağlam delil."
+    },
+    "right": {
+      "label": "Tarihi oylat",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Üç ayrı yıl çıktı. Bluzun on iki sezonu varmış."
+    }
+  },
+  {
+    "id": "c29",
+    "tag": "ask",
+    "title": "Eski usul",
+    "quote": "Birisi kapıya çiçek bırakmış. Kartta daire numarası var, isim yok. Evde üç eski sevgili var.",
+    "left": {
+      "label": "Göndereni ara",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Çiçekçi yanlış zile basmış. Evin önü şimdi daha karışık."
+    },
+    "right": {
+      "label": "Üç vazoya böl",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Hepsine aynı kartı koyunca üç ilişki birden bitti."
+    }
+  },
+  {
+    "id": "c30",
+    "tag": "is",
+    "title": "Kısır döngü",
+    "quote": "Her hafta kısır yapan kişi bu hafta isyan etti. Biber salçasıyla istifa mektubu yazmış.",
+    "left": {
+      "label": "Hazır yemek al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Kısır geldi. İstifa eden de tarifini sordu."
+    },
+    "right": {
+      "label": "Listeyi yenile",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Yeni görevli tarifi eskisinden aldı. Döngü tamamlandı."
+    }
+  },
+  {
+    "id": "c31",
+    "tag": "para",
+    "title": "Taksitle huzur",
+    "quote": "Kumandaya pil alırken taksit sordum. Kasiyer hangi bölümde olduğumuzu sordu.",
+    "left": {
+      "label": "Yedek pil al",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Yedek pilleri babam sağlama almak için sakladı. Nerede olduğunu söylemiyor."
+    },
+    "right": {
+      "label": "Kumandayı sat",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Televizyonun yanına en genç olanımız oturdu."
+    }
+  },
+  {
+    "id": "c32",
+    "tag": "sir",
+    "title": "Arşivci",
+    "quote": "Birinin ajandasında kim kime hangi akşam kızdı yazıyor. Benim sayfam çift taraflı.",
+    "left": {
+      "label": "Dizini oku",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Benim adımın yanında “devamı var” yazıyor."
+    },
+    "right": {
+      "label": "Yeni defter al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Yeni defterin ilk sayfasına bu masrafı yazdı."
+    }
+  },
+  {
+    "id": "c33",
+    "tag": "aile",
+    "title": "Aynı tabak",
+    "quote": "Yemeğin tuzuna laf ettim diye üç kuşak aynı anda kaşık bıraktı.",
+    "left": {
+      "label": "Yemeği yenile",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Bu defa üç kuşak birlikte tuz istedi."
+    },
+    "right": {
+      "label": "Tuzluğu oylat",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Tuzluk iki oy farkla masada kaldı."
+    }
+  },
+  {
+    "id": "c34",
+    "tag": "itibar",
+    "title": "Yazılı sınav",
+    "quote": "Bilgi yarışmasında soruyu ben yazdım. Cevabım yanlış çıktı. İtiraz nereye?",
+    "left": {
+      "label": "Ödülü paylaş",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Yanlış cevabım da çeyrek ödül kazandı."
+    },
+    "right": {
+      "label": "Soruyu iptal et",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Tek bildiğim soruyu da kendim eledim."
+    }
+  },
+  {
+    "id": "c35",
+    "tag": "ask",
+    "title": "Hazır cevap",
+    "quote": "Ayrılık mesajımı yanlışlıkla alt yazı taslağına yapıştırmışım. Kimse yadırgamadı.",
+    "left": {
+      "label": "Okuma provası yap",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "İkinci okumada eski sevgilime hak verdiler. Berbat bir prova."
+    },
+    "right": {
+      "label": "Dosyayı yenile",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Yeni dosyaya “son kesin son” adını verdim. İlişki de böyle bitmişti."
+    }
+  },
+  {
+    "id": "c36",
+    "tag": "is",
+    "title": "Komşu yayını",
+    "quote": "Yandaki bina bizden beş saniye önde izliyor. Onların ahından bizim eyvahı anlıyoruz.",
+    "left": {
+      "label": "Yayını eşitle",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Senkron olduk. Şimdi biz hep birlikte şaşırıyoruz."
+    },
+    "right": {
+      "label": "Balkon yorumu aç",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Yandaki bina geleceği bilmenin bedelini istiyor."
+    }
+  },
+  {
+    "id": "c37",
+    "tag": "para",
+    "title": "Mangal payı",
+    "quote": "Etin fiyatı ekranda görününce bütün mahalle televizyona doğru sandalye çekti.",
+    "left": {
+      "label": "Köfte söyle",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Köfte gelince ekrandaki etiketlerle aramıza mesafe koyduk."
+    },
+    "right": {
+      "label": "Eski fişleri getir",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Fişi açtım. O zaman da pahalı diye arkasına not düşmüşüz."
+    }
+  },
+  {
+    "id": "c38",
+    "tag": "sir",
+    "title": "İsim vermeden",
+    "quote": "Birisi “İsim vermeyeceğim” deyip evin katını, cephesini, plakasını söyledi.",
+    "left": {
+      "label": "İfadeyi kayda al",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Plakayı sansürledik. Arabanın üstünde adamın dükkânı yazıyor."
+    },
+    "right": {
+      "label": "Mola ver",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "Molanın sonunda herkes aynı kapının önündeydi."
+    }
+  },
+  {
+    "id": "c39",
+    "tag": "aile",
+    "title": "Fotoğraf albümü",
+    "quote": "Eski aile fotoğrafında bir yabancı var. Bizimkilerden daha içten sarılmış bana.",
+    "left": {
+      "label": "Fotoğrafı çoğalt",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Bir kopyasını da yabancıya verdik. İlk kez aileden biri gibi aradı."
+    },
+    "right": {
+      "label": "Aileyi sorgula",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Benim eski öğretmenim çıktı. Sınıfça mezun olmuşuz o gün."
+    }
+  },
+  {
+    "id": "c40",
+    "tag": "itibar",
+    "title": "Başrol",
+    "quote": "Annem kendini başrolde görüyor. Ben onun hikâyesinde “kapıyı açan kız” bile değilim.",
+    "left": {
+      "label": "Anneye sahne kur",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Açılıştan sonra kapıyı da kendisi açtı."
+    },
+    "right": {
+      "label": "Rolleri seç",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Annem beni kendi annesi seçti. İşte şimdi hesaplaşacağız."
+    }
+  },
+  {
+    "id": "c41",
+    "tag": "ask",
+    "title": "Yedek anahtar",
+    "quote": "Ayrıldığımızda anahtarı geri verdi. Anahtarlıkta yeni evinin adresi var. Bu davet mi?",
+    "left": {
+      "label": "Telefon et",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "“Kargo bendeydi” dedi. Romantizm yine dağıtımda."
+    },
+    "right": {
+      "label": "Kuryeyle geri ver",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Kurye adresi benden iyi biliyor. Bunu konuşmak istemiyorum."
+    }
+  },
+  {
+    "id": "c42",
+    "tag": "is",
+    "title": "Sessiz sinema",
+    "quote": "Sesi kestik, herkes bir kişiyi seslendiriyor. Bir komşu hem anne hem enişte oldu.",
+    "left": {
+      "label": "Ses sistemini onar",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "Ses geldi. Bizim eniştenin tonlaması daha iyiymiş."
+    },
+    "right": {
+      "label": "Gösteriye bilet kes",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "İkinci gösterimde roller değişti. Anne aynı kaldı."
+    }
+  },
+  {
+    "id": "c43",
+    "tag": "para",
+    "title": "Tam hesap",
+    "quote": "Biri katkı payını bir kilo limonla ödedi. Kurunu kim belirleyecek?",
+    "left": {
+      "label": "Limonata yap",
+      "delta": [
+        -6,
+        3,
+        -7
+      ],
+      "reply": "Buz getiren kişi ortak oldu. Suyumuza da yatırım geldi."
+    },
+    "right": {
+      "label": "Müzayede aç",
+      "delta": [
+        8,
+        6,
+        -3
+      ],
+      "reply": "Herkes limonun değil, kabuğun peşinde."
+    }
+  },
+  {
+    "id": "c44",
+    "tag": "sir",
+    "title": "Yasak kelime",
+    "quote": "Finali ağzımdan kaçırmamak için ağzıma lokum tıktım. Biri altyazı açmış.",
+    "left": {
+      "label": "Tahminleri sat",
+      "delta": [
+        7,
+        4,
+        0
+      ],
+      "reply": "Yarısını bilemediler. Birkaç şeyi ben de hatırlamıyormuşum."
+    },
+    "right": {
+      "label": "İkinci kutuyu al",
+      "delta": [
+        -5,
+        2,
+        -6
+      ],
+      "reply": "İki kutu lokum sonra bir tek gözlerim konuşuyor."
+    }
+  },
+  {
+    "id": "c45",
+    "tag": "aile",
+    "title": "Aynı susuş",
+    "quote": "Babamla aynı anda gözlük sildik. Gözlük takmayan tek kişi bendim.",
+    "left": {
+      "label": "Mendil getir",
+      "delta": [
+        -5,
+        -5,
+        2
+      ],
+      "reply": "Babam ilk defa gözünü silerken yüzünü dönmedi."
+    },
+    "right": {
+      "label": "Aileye anlat",
+      "delta": [
+        6,
+        -3,
+        9
+      ],
+      "reply": "Hâlâ gözlük arıyorlar. Ben babama bir çay daha koydum."
+    }
+  },
+  {
+    "id": "c46",
+    "tag": "itibar",
+    "title": "Kamera arkası",
+    "quote": "Televizyon kapalıyken prova yaptığımı görmüşler. Kim bir kavga için prova yapmaz ki?",
+    "left": {
+      "label": "Kapıyı onar",
+      "delta": [
+        -7,
+        1,
+        -7
+      ],
+      "reply": "Kapı kapanıyor. Sesim hâlâ boşlukta yankılanıyor."
+    },
+    "right": {
+      "label": "Canlı prova yap",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Prova sonunda gerçek kavga çıktı. Tekrarına gerek kalmadı."
+    }
+  },
+  {
+    "id": "c47",
+    "tag": "ask",
+    "title": "İki mavi tik",
+    "quote": "Bana “biz konuşalım” yazdı. Mesaja üç kişi kalp koydu. Hangi biz?",
+    "left": {
+      "label": "Grubu topla",
+      "delta": [
+        8,
+        5,
+        -2
+      ],
+      "reply": "Dört kişiyiz. İlişkimiz ilk defa toplantı yeter sayısına ulaştı."
+    },
+    "right": {
+      "label": "Özelden ara",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "Telefon meşgul. Demek diğer biz daha hızlı davrandı."
+    }
+  },
+  {
+    "id": "c48",
+    "tag": "is",
+    "title": "Kapanış yazısı",
+    "quote": "Krediler akarken bulaşıkları bir kişi yıkıyorsa o kişinin adı niye en altta?",
+    "left": {
+      "label": "Temizliğe destek al",
+      "delta": [
+        -6,
+        2,
+        -7
+      ],
+      "reply": "İlk kez son şarkının ikinci kıtasını da duydum."
+    },
+    "right": {
+      "label": "İş bölümü yap",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Herkes tabağını yıkadı. Jenerik bu kez gerçekten kısa sürdü."
+    }
+  },
+  {
+    "id": "c49",
+    "tag": "ask",
+    "title": "Konum at",
+    "quote": "Flört uygulamasında mesafe sıfır metre. Beğendiğim kişi ya bu masada ya da ben kendime yürüdüm.",
+    "left": {
+      "label": "Masaya tanışma turu aç",
+      "delta": [
+        5,
+        8,
+        0
+      ],
+      "reply": "İlk sorum basitti. “Evli misiniz?” Üç kişi tuvalete gitti."
+    },
+    "right": {
+      "label": "Telefonları sepete topla",
+      "delta": [
+        -4,
+        -7,
+        0
+      ],
+      "reply": "Telefonu veren herkes saatinden yazıyor. Aşk yolunu buldu."
+    }
+  },
+  {
+    "id": "c50",
+    "tag": "ask",
+    "title": "Beni bir dinle",
+    "quote": "Ayrılan çift karşılıklı ses kaydı yollayıp duruyor. Biri on iki dakika. Diğerinde jenerik var.",
+    "left": {
+      "label": "Arabulucuya oda ayır",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Kapıyı kapattım. Şimdi iki podcast içeride baş başa."
+    },
+    "right": {
+      "label": "İki dakikalık söz hakkı ver",
+      "delta": [
+        6,
+        9,
+        0
+      ],
+      "reply": "İlk dakika nefes aldılar. İkincide “Sen bilirsin” deyip kalktılar."
+    }
+  },
+  {
+    "id": "c51",
+    "tag": "is",
+    "title": "Patron kim",
+    "quote": "Mutfakta üç kişi emir veriyor, biri de kenarda “Aynen” diyor. Şu an dört müdür var.",
+    "left": {
+      "label": "Ekibe bir sorumlu seçtir",
+      "delta": [
+        7,
+        9,
+        0
+      ],
+      "reply": "Bulaşıkçı seçildi. İlk icraatı üç kişiyi bulaşığa çekmek."
+    },
+    "right": {
+      "label": "Bu akşam düzeni bozma",
+      "delta": [
+        -3,
+        -7,
+        0
+      ],
+      "reply": "Aynen Bey terfi aldı. Artık “Kesinlikle” diyor."
+    }
+  },
+  {
+    "id": "c52",
+    "tag": "is",
+    "title": "Bir el de sen at",
+    "quote": "Gönüllü diye yazılanlar gönüllü olduklarını biraz önce öğrendi. İsimleri kim verdi acaba?",
+    "left": {
+      "label": "Listeyi geri çek, yevmiye ver",
+      "delta": [
+        -6,
+        3,
+        -9
+      ],
+      "reply": "Para görünce gönüllü sayısı üçe katlandı."
+    },
+    "right": {
+      "label": "Listeyi yazan da çalışsın",
+      "delta": [
+        7,
+        9,
+        0
+      ],
+      "reply": "Kalemi elinden alıp paspası verdiler. İmzası daha okunaklı şimdi."
+    }
+  },
+  {
+    "id": "c53",
+    "tag": "aile",
+    "title": "Tatlı rekabet",
+    "quote": "Aile grubuna “Tatlıyı ben yaptım” yazan iki teyzenin de poşeti aynı pastaneden.",
+    "left": {
+      "label": "Pastaneyi sahneye çağır",
+      "delta": [
+        7,
+        8,
+        1
+      ],
+      "reply": "Usta mikrofonu aldı. “Anne diye bildiğiniz kadınlar...” diye başladı."
+    },
+    "right": {
+      "label": "İkisine de teşekkür et",
+      "delta": [
+        -3,
+        -6,
+        0
+      ],
+      "reply": "Pastaneci de aileye girmiş oldu. Kimse soyadını sormadı."
+    }
+  },
+  {
+    "id": "c54",
+    "tag": "aile",
+    "title": "Torun kontenjanı",
+    "quote": "Yeni evlilere çocuk sorusu başına kumbaraya para atılsın diyorlar. Kim tutacak şu kumbarayı?",
+    "left": {
+      "label": "Kumbarayı kapıya koy",
+      "delta": [
+        8,
+        -1,
+        10
+      ],
+      "reply": "İlk on dakikada kreş parası çıktı."
+    },
+    "right": {
+      "label": "Soruları sessizce süz",
+      "delta": [
+        -5,
+        -7,
+        0
+      ],
+      "reply": "“Köpek düşünüyor musunuz?” sorusunu da eledim. Tonu aynıydı."
+    }
+  },
+  {
+    "id": "c55",
+    "tag": "aile",
+    "title": "Miras provası",
+    "quote": "Masa örtüsüne tükenmez kalemle yazlık bölmüşler. Deniz gören tarafı biri ekmekle kapatıyor.",
+    "left": {
+      "label": "Örtüyü değiştir",
+      "delta": [
+        -6,
+        1,
+        -7
+      ],
+      "reply": "Dedem hayatta, masa örtüsü rahmetli oldu."
+    },
+    "right": {
+      "label": "Çizimi masaya açıkla",
+      "delta": [
+        9,
+        9,
+        0
+      ],
+      "reply": "Deniz gören taraf meğer otoparkmış. İki kuzen barıştı."
+    }
+  },
+  {
+    "id": "c56",
+    "tag": "aile",
+    "title": "Aile indirimi",
+    "quote": "Kapıdaki herkes “Biz yabancı mıyız?” diyor. Son gelenin akrabalığı iki aktarmalı.",
+    "left": {
+      "label": "Akrabaları tek tek saydır",
+      "delta": [
+        6,
+        -2,
+        9
+      ],
+      "reply": "Bir adam bacanağın komşusu çıktı. Aktarmada kalmış."
+    },
+    "right": {
+      "label": "Ek sandalyeleri bizden aç",
+      "delta": [
+        -6,
+        1,
+        -10
+      ],
+      "reply": "Beş dakikada sülale genişledi. Soy ağacına imar çıktı."
+    }
+  },
+  {
+    "id": "c57",
+    "tag": "aile",
+    "title": "Geri dönüşüm",
+    "quote": "Aynı borcam dört bayramdır evden eve geziyormuş. Bu akşam üç ayrı anne altında kendi adını buldu.",
+    "left": {
+      "label": "Her eve bir borcam al",
+      "delta": [
+        -5,
+        2,
+        -8
+      ],
+      "reply": "Borcamın velayeti çözüldü. Kapak için ayrı oturum var."
+    },
+    "right": {
+      "label": "Üçüne de geçmişini anlattır",
+      "delta": [
+        6,
+        8,
+        0
+      ],
+      "reply": "Bu kabın benden daha dolu bir sosyal hayatı var."
+    }
+  },
+  {
+    "id": "c58",
+    "tag": "aile",
+    "title": "El öpme sırası",
+    "quote": "El öpmek istemeyen biri var. Büyükler “Ayıp” diyor. İnsan ağzıyla yoklama mı verir?",
+    "left": {
+      "label": "Teması herkes kendi seçsin",
+      "delta": [
+        7,
+        10,
+        0
+      ],
+      "reply": "En yaşlı amca yumruk tokuşturdu. Sıra ona döndü."
+    },
+    "right": {
+      "label": "Tören yerine çiçek dağıt",
+      "delta": [
+        -5,
+        1,
+        -7
+      ],
+      "reply": "Çiçekler elden ele gezdi. Nihayet kimse kimseyi yalamadı."
+    }
+  },
+  {
+    "id": "c59",
+    "tag": "aile",
+    "title": "Küsler albümü",
+    "quote": "Aile fotoğrafında iki kardeş yan yana durmazmış. Aralarına uzaktan bir akraba aranıyor. Boyu en az 1,85.",
+    "left": {
+      "label": "Ayrı ayrı çektir",
+      "delta": [
+        -4,
+        0,
+        -6
+      ],
+      "reply": "İki ayrı karede de aynı suratı asmışlar. Genetik."
+    },
+    "right": {
+      "label": "İkisine de açıkça sor",
+      "delta": [
+        7,
+        8,
+        0
+      ],
+      "reply": "Meğer bunlar barışmış. Haberi olmayan anneleri şimdi birbirine küstü."
+    }
+  },
+  {
+    "id": "c60",
+    "tag": "sir",
+    "title": "Açık mikrofon",
+    "quote": "Telsiz mikrofonda biri “Ben o herifle bir daha aynı yatağa girmem” dedi. Salona sadece “herifle” gitti.",
+    "left": {
+      "label": "Kaydı sil, mikrofonu kapat",
+      "delta": [
+        -6,
+        -7,
+        0
+      ],
+      "reply": "Şu an on dört adam eve nasıl döneceğini düşünüyor."
+    },
+    "right": {
+      "label": "Konuşana özelden haber ver",
+      "delta": [
+        7,
+        9,
+        0
+      ],
+      "reply": "Horlamayı kastetmiş. Yine de on dört adama geçmiş olsun."
+    }
+  },
+  {
+    "id": "c61",
+    "tag": "sir",
+    "title": "Gizli sekme",
+    "quote": "Projeksiyonu açınca “boşanma sonrası İzmir ucuz 1+1” araması göründü. Biri ekranı alkışladı.",
+    "left": {
+      "label": "Cihaz sahibine durumu anlat",
+      "delta": [
+        6,
+        9,
+        0
+      ],
+      "reply": "“Ucuz bulursanız bana da söyleyin” dedi. Masadan üç el kalktı."
+    },
+    "right": {
+      "label": "Ekranı kapat, cihaz değiştir",
+      "delta": [
+        -5,
+        0,
+        -8
+      ],
+      "reply": "Yeni bilgisayarda sadece dağ manzarası var. Kirasına bakmadık."
+    }
+  },
+  {
+    "id": "c62",
+    "tag": "sir",
+    "title": "Yanlış grup",
+    "quote": "“Bu masadakilerden bir tek seni çekebiliyorum” mesajı aile grubuna gitti. Herkes kendini sanıyor.",
+    "left": {
+      "label": "Silinmiş gibi yap",
+      "delta": [
+        -6,
+        -8,
+        0
+      ],
+      "reply": "Çifte mavi tik bile bu kadar yalan söylemedi."
+    },
+    "right": {
+      "label": "Yazana düzeltme fırsatı ver",
+      "delta": [
+        8,
+        9,
+        0
+      ],
+      "reply": "“Fotoğraf çekmekten bahsettim” dedi. Ayakta alkışlıyorum."
+    }
+  },
+  {
+    "id": "c63",
+    "tag": "sir",
+    "title": "Okundu bilgisi",
+    "quote": "Aile grubuna gece ikide “Kocam uyudu, gel” yazdı. Sabah kocası kalp attı. Konu açıldı mı?",
+    "left": {
+      "label": "Yine günaydın gülü yolla",
+      "delta": [
+        -4,
+        -6,
+        0
+      ],
+      "reply": "Sekiz tane daha gül geldi. Cenaze gibi oldu."
+    },
+    "right": {
+      "label": "“Abi sen iyi misin?” diye sor",
+      "delta": [
+        6,
+        9,
+        0
+      ],
+      "reply": "“Çağırdığımız adam horlamıyor en azından” dedi. Çay koyayım."
+    }
+  },
+  {
+    "id": "c64",
+    "tag": "sir",
+    "title": "Dilek kutusu",
+    "quote": "Dilek kutusundan “İnşallah yakalanmayız” çıktı. Arkasında da bu akşamın tarihi var.",
+    "left": {
+      "label": "İsimsiz açıklama iste",
+      "delta": [
+        8,
+        9,
+        0
+      ],
+      "reply": "Sürpriz pasta ekibiymiş. Peki kalan altı kişi niye terledi?"
+    },
+    "right": {
+      "label": "Kutuyu mühürle",
+      "delta": [
+        -5,
+        -8,
+        0
+      ],
+      "reply": "Herkesin yüzü bir parça rahatladı. O da ayrı bir mesele."
+    }
+  },
+  {
+    "id": "c65",
+    "tag": "ask",
+    "title": "Vapur aşkı",
+    "quote": "Karşıyaka vapurunda iki eski sevgili birbirine bakıp duruyor. İkisi de bu akşam ayrı masalar ayırtmış.",
+    "left": {
+      "label": "Ayrı bölüm hazırla",
+      "delta": [
+        -5,
+        1,
+        -8
+      ],
+      "reply": "Bari karşılıklı olmasın. Deniz manzarası diye birbirlerini kesiyorlar."
+    },
+    "right": {
+      "label": "İkisinden de açıkça onay al",
+      "delta": [
+        7,
+        9,
+        1
+      ],
+      "reply": "Aynı şeyi sordular. “O ne dedi?”"
+    }
+  },
+  {
+    "id": "c66",
+    "tag": "ask",
+    "title": "Yazlık aşk",
+    "quote": "Foça’da eski sevgilimle yattım. Sabah da karısı kahvaltıya geldi. Açık ilişkileri varmış. Ben niye kapıda kaldım?",
+    "left": {
+      "label": "Kendine bir oda tut",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Oda deniz görüyor. Ben artık hiçbirini görmüyorum."
+    },
+    "right": {
+      "label": "Üçünüz oturup konuşun",
+      "delta": [
+        6,
+        8,
+        0
+      ],
+      "reply": "Kahvaltı iki kişilikmiş. Mevzu bu kadar. İnsan bir söyler."
+    }
+  },
+  {
+    "id": "c67",
+    "tag": "aile",
+    "title": "Yazlık devri",
+    "quote": "Seferihisar’daki aile yazlığı için kura çekilecek. Herkes ağustosu istiyor, kimse çarşaf yıkamıyor.",
+    "left": {
+      "label": "Temizlik hizmeti al",
+      "delta": [
+        -5,
+        2,
+        -8
+      ],
+      "reply": "Şimdi de herkes temizlikten sonraki haftayı istiyor."
+    },
+    "right": {
+      "label": "Nöbet tutana öncelik ver",
+      "delta": [
+        7,
+        9,
+        0
+      ],
+      "reply": "Bir anda dört kişi deterjan markası sordu. Demokrasi şahane."
+    }
+  },
+  {
+    "id": "c68",
+    "tag": "aile",
+    "title": "Şirince hatırası",
+    "quote": "Şirince’den aileye aldığımız şaraplar karışmış. Herkes en pahalı şişeyi kendine yakıştırmış.",
+    "left": {
+      "label": "Şişeleri birlikte aç",
+      "delta": [
+        6,
+        8,
+        -1
+      ],
+      "reply": "En pahalısı vişne suyuymuş. Soyumuzun damak tadına sağlık."
+    },
+    "right": {
+      "label": "Herkese aynı şişeyi al",
+      "delta": [
+        -6,
+        2,
+        -10
+      ],
+      "reply": "Küçük enişte etiketin bir milim daha eğri olduğunu keşfetti."
+    }
+  },
+  {
+    "id": "c69",
+    "tag": "aile",
+    "title": "Teleferik yükü",
+    "quote": "Balçova Teleferik’e ailecek bineceğiz. Teyzeler kim kiminle küs diye kabin planını bize yollamış.",
+    "left": {
+      "label": "İkinci turu da öde",
+      "delta": [
+        -5,
+        2,
+        -8
+      ],
+      "reply": "Meğer bütün kavga kimin manzaraya sırtı dönük oturacağıymış."
+    },
+    "right": {
+      "label": "Küsleri barışmaya çağır",
+      "delta": [
+        7,
+        9,
+        0
+      ],
+      "reply": "Zirvede helalleştiler. İnişte miras açıldı."
+    }
+  },
+  {
+    "id": "c70",
+    "tag": "aile",
+    "title": "Çekyat belediyesi",
+    "quote": "İzmir’e okumaya gelen bütün kuzenlere aynı çekyat vaat edilmiş. Dördü de valizle kapıda.",
+    "left": {
+      "label": "Aileden oda iste",
+      "delta": [
+        7,
+        8,
+        1
+      ],
+      "reply": "“Bizim ev küçük” diyen dayının salonunda yankı var."
+    },
+    "right": {
+      "label": "Bir haftalık pansiyon tut",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Bir haftaya mezun olur mu bunlar?"
+    }
+  },
+  {
+    "id": "c71",
+    "tag": "sir",
+    "title": "Aile boyu üyelik",
+    "quote": "İzmir’de bir çift partisine gitmişler. Vestiyerde karşılaşınca “Siz de mi?” demişler. Dünürler.",
+    "left": {
+      "label": "Davetiye kuralını netleştir",
+      "delta": [
+        8,
+        10,
+        -3
+      ],
+      "reply": "Listede akraba filtresi istediler. İzmir’de geriye üç kişi kaldı."
+    },
+    "right": {
+      "label": "Hiç duymamış olalım",
+      "delta": [
+        -6,
+        -9,
+        0
+      ],
+      "reply": "Ben de duymadım. Ama iki aile artık bayramı beraber geçiriyor."
+    }
+  },
+  {
+    "id": "c72",
+    "tag": "sir",
+    "title": "Midye sayacı",
+    "quote": "Alsancak’ta gece üçte midyeciye kim ne itiraf ettiyse peçeteye yazmış. Peçeteler yanlışlıkla bize geldi.",
+    "left": {
+      "label": "Okumadan geri yolla",
+      "delta": [
+        -4,
+        -6,
+        0
+      ],
+      "reply": "Biri limonla yazmış. Okumak zaten ayrı mesaiydi."
+    },
+    "right": {
+      "label": "Etkilenenleri uyar",
+      "delta": [
+        8,
+        9,
+        -1
+      ],
+      "reply": "Şu an herkes kaç tane yediğini hatırlıyor. Tek kelimeyi hatırlayan yok."
+    }
+  }
+]

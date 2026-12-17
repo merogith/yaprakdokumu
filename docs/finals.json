@@ -1,0 +1,1601 @@
+{
+  "Perde yeniden açılıyor": {
+    "stars": 66,
+    "path": [
+      {
+        "id": 1,
+        "seed": 2654435761,
+        "seats": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 2,
+        "seed": 3668339984,
+        "seats": [
+          2,
+          6,
+          8,
+          1,
+          7,
+          9
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 3,
+        "seed": 387276911,
+        "seats": [
+          5,
+          1,
+          4,
+          18,
+          7,
+          17
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 4,
+        "seed": 1401181134,
+        "seats": [
+          8,
+          2,
+          7,
+          9,
+          3,
+          12
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 5,
+        "seed": 2415085357,
+        "seats": [
+          9,
+          7,
+          6,
+          8,
+          18,
+          11
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 6,
+        "seed": 3428989580,
+        "seats": [
+          3,
+          1,
+          2,
+          13,
+          12,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 7,
+        "seed": 147926507,
+        "seats": [
+          16,
+          3,
+          17,
+          5,
+          12,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 8,
+        "seed": 1161830730,
+        "seats": [
+          12,
+          16,
+          11,
+          13,
+          3,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 9,
+        "seed": 2175734953,
+        "seats": [
+          11,
+          18,
+          8,
+          21,
+          7,
+          19
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 10,
+        "seed": 3189639176,
+        "seats": [
+          15,
+          21,
+          10,
+          6,
+          20,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 11,
+        "seed": 4203543399,
+        "seats": [
+          10,
+          1,
+          14,
+          2,
+          15,
+          9
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 12,
+        "seed": 922480326,
+        "seats": [
+          24,
+          3,
+          5,
+          1,
+          2,
+          13
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 13,
+        "seed": 1936384549,
+        "seats": [
+          14,
+          15,
+          20,
+          10,
+          6,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 14,
+        "seed": 2950288772,
+        "seats": [
+          20,
+          16,
+          4,
+          14,
+          6,
+          23
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 15,
+        "seed": 3964192995,
+        "seats": [
+          23,
+          3,
+          13,
+          11,
+          18,
+          20
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 16,
+        "seed": 683129922,
+        "seats": [
+          19,
+          7,
+          6,
+          18,
+          8,
+          10
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 17,
+        "seed": 1697034145,
+        "seats": [
+          17,
+          5,
+          24,
+          4,
+          1,
+          16
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 18,
+        "seed": 2710938368,
+        "seats": [
+          21,
+          12,
+          19,
+          2,
+          9,
+          15
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 19,
+        "seed": 3724842591,
+        "seats": [
+          18,
+          8,
+          13,
+          17,
+          7,
+          19
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 20,
+        "seed": 443779518,
+        "seats": [
+          13,
+          7,
+          3,
+          23,
+          8,
+          11
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 21,
+        "seed": 1457683741,
+        "seats": [
+          4,
+          16,
+          1,
+          5,
+          6,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 22,
+        "seed": 2471587964,
+        "seats": [
+          22,
+          4,
+          21,
+          24,
+          5,
+          6
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 23,
+        "seed": 3485492187,
+        "seats": [
+          1,
+          2,
+          4,
+          3,
+          24,
+          5
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 24,
+        "seed": 204429114,
+        "seats": [
+          7,
+          1,
+          8,
+          2,
+          4,
+          3
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right"
+        ]
+      }
+    ]
+  },
+  "Sessiz grup": {
+    "stars": 64,
+    "path": [
+      {
+        "id": 1,
+        "seed": 2654435761,
+        "seats": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 2,
+        "seed": 3668339984,
+        "seats": [
+          2,
+          6,
+          8,
+          1,
+          7,
+          9
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 3,
+        "seed": 387276911,
+        "seats": [
+          5,
+          1,
+          4,
+          18,
+          7,
+          17
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 4,
+        "seed": 1401181134,
+        "seats": [
+          8,
+          2,
+          7,
+          9,
+          3,
+          12
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 5,
+        "seed": 2415085357,
+        "seats": [
+          9,
+          7,
+          6,
+          8,
+          18,
+          11
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 6,
+        "seed": 3428989580,
+        "seats": [
+          3,
+          1,
+          12,
+          13,
+          2,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 7,
+        "seed": 147926507,
+        "seats": [
+          16,
+          3,
+          17,
+          5,
+          12,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 8,
+        "seed": 1161830730,
+        "seats": [
+          12,
+          13,
+          16,
+          11,
+          3,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 9,
+        "seed": 2175734953,
+        "seats": [
+          11,
+          18,
+          8,
+          21,
+          7,
+          19
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 10,
+        "seed": 3189639176,
+        "seats": [
+          15,
+          21,
+          10,
+          6,
+          20,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 11,
+        "seed": 4203543399,
+        "seats": [
+          10,
+          1,
+          14,
+          2,
+          15,
+          9
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 12,
+        "seed": 922480326,
+        "seats": [
+          24,
+          5,
+          1,
+          3,
+          2,
+          13
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 13,
+        "seed": 1936384549,
+        "seats": [
+          14,
+          15,
+          20,
+          10,
+          6,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 14,
+        "seed": 2950288772,
+        "seats": [
+          20,
+          16,
+          4,
+          14,
+          6,
+          23
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 15,
+        "seed": 3964192995,
+        "seats": [
+          23,
+          3,
+          18,
+          11,
+          13,
+          20
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 16,
+        "seed": 683129922,
+        "seats": [
+          19,
+          7,
+          6,
+          18,
+          8,
+          10
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 17,
+        "seed": 1697034145,
+        "seats": [
+          17,
+          5,
+          1,
+          4,
+          24,
+          16
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 18,
+        "seed": 2710938368,
+        "seats": [
+          21,
+          12,
+          19,
+          2,
+          9,
+          15
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 19,
+        "seed": 3724842591,
+        "seats": [
+          18,
+          7,
+          13,
+          17,
+          19,
+          8
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 20,
+        "seed": 443779518,
+        "seats": [
+          13,
+          7,
+          3,
+          23,
+          8,
+          11
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 21,
+        "seed": 1457683741,
+        "seats": [
+          4,
+          16,
+          1,
+          5,
+          6,
+          22
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 22,
+        "seed": 2471587964,
+        "seats": [
+          22,
+          4,
+          24,
+          21,
+          5,
+          6
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 23,
+        "seed": 3485492187,
+        "seats": [
+          1,
+          5,
+          2,
+          4,
+          3,
+          24
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 24,
+        "seed": 204429114,
+        "seats": [
+          7,
+          1,
+          8,
+          2,
+          4,
+          3
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left"
+        ]
+      }
+    ]
+  },
+  "Aynı saatte, haftaya": {
+    "stars": 64,
+    "path": [
+      {
+        "id": 1,
+        "seed": 2654435761,
+        "seats": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 2,
+        "seed": 3668339984,
+        "seats": [
+          2,
+          6,
+          8,
+          1,
+          7,
+          9
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 3,
+        "seed": 387276911,
+        "seats": [
+          5,
+          1,
+          4,
+          18,
+          7,
+          17
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 4,
+        "seed": 1401181134,
+        "seats": [
+          8,
+          2,
+          7,
+          9,
+          3,
+          12
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 5,
+        "seed": 2415085357,
+        "seats": [
+          9,
+          7,
+          6,
+          8,
+          18,
+          11
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 6,
+        "seed": 3428989580,
+        "seats": [
+          3,
+          1,
+          12,
+          13,
+          2,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 7,
+        "seed": 147926507,
+        "seats": [
+          16,
+          3,
+          17,
+          5,
+          12,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 8,
+        "seed": 1161830730,
+        "seats": [
+          12,
+          13,
+          16,
+          11,
+          3,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 9,
+        "seed": 2175734953,
+        "seats": [
+          11,
+          18,
+          8,
+          21,
+          7,
+          19
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 10,
+        "seed": 3189639176,
+        "seats": [
+          15,
+          21,
+          10,
+          6,
+          20,
+          23
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 11,
+        "seed": 4203543399,
+        "seats": [
+          10,
+          1,
+          14,
+          2,
+          15,
+          9
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 12,
+        "seed": 922480326,
+        "seats": [
+          24,
+          5,
+          1,
+          3,
+          2,
+          13
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 13,
+        "seed": 1936384549,
+        "seats": [
+          14,
+          15,
+          20,
+          10,
+          6,
+          22
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 14,
+        "seed": 2950288772,
+        "seats": [
+          20,
+          16,
+          4,
+          14,
+          6,
+          23
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 15,
+        "seed": 3964192995,
+        "seats": [
+          23,
+          3,
+          18,
+          11,
+          13,
+          20
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 16,
+        "seed": 683129922,
+        "seats": [
+          19,
+          7,
+          6,
+          18,
+          8,
+          10
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 17,
+        "seed": 1697034145,
+        "seats": [
+          17,
+          5,
+          1,
+          4,
+          24,
+          16
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 18,
+        "seed": 2710938368,
+        "seats": [
+          21,
+          12,
+          19,
+          2,
+          9,
+          15
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 19,
+        "seed": 3724842591,
+        "seats": [
+          18,
+          7,
+          13,
+          17,
+          19,
+          8
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 20,
+        "seed": 443779518,
+        "seats": [
+          13,
+          7,
+          3,
+          23,
+          8,
+          11
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "right",
+          "right",
+          "left",
+          "right",
+          "left"
+        ]
+      },
+      {
+        "id": 21,
+        "seed": 1457683741,
+        "seats": [
+          4,
+          16,
+          1,
+          5,
+          6,
+          22
+        ],
+        "picks": [
+          "right",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "right"
+        ]
+      },
+      {
+        "id": 22,
+        "seed": 2471587964,
+        "seats": [
+          22,
+          4,
+          24,
+          21,
+          5,
+          6
+        ],
+        "picks": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": 23,
+        "seed": 3485492187,
+        "seats": [
+          1,
+          5,
+          2,
+          4,
+          3,
+          24
+        ],
+        "picks": [
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      {
+        "id": 24,
+        "seed": 204429114,
+        "seats": [
+          7,
+          1,
+          8,
+          2,
+          4,
+          3
+        ],
+        "picks": [
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "left"
+        ]
+      }
+    ]
+  }
+}

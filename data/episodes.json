@@ -1,0 +1,938 @@
+[
+  {
+    "id": 1,
+    "title": "Altı kişilik memleket",
+    "intro": "Bir taşınma, bütün evin geleceğini değiştirebilir. Bizim apartmana da eski bir televizyon geldi.",
+    "cast": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "focus": 6,
+    "tag": "aile",
+    "quote": "Bu televizyonu kim bıraktı bilmiyorum. Üstünde “Çarşamba akşamları beraber izleyin” yazıyor. Fişi takayım mı?",
+    "left": {
+      "label": "Ustaya göster",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Bora itiraz etmek için bekliyor.",
+      "echo": "Usta ilk hangi kanalı sordu biliyor musun? Hangisinde aile daha az bağırıyor diye sordu."
+    },
+    "right": {
+      "label": "Hemen tak, katkı payı al",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Bora kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Televizyondan ilk gün toplanan parayla iki paket pil aldık. İkisi de kumandaya olmadı."
+    },
+    "outro": "Televizyon çalıştı. Arkasında solmuş bir yazlık sinema bileti var.",
+    "tv": 1,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/1-bolum"
+  },
+  {
+    "id": 2,
+    "title": "Hesabı istemeden",
+    "intro": "Keyif için çıkılan yemekte para konuşulunca bütün nezaket dağılıyor.",
+    "cast": [
+      2,
+      1,
+      7,
+      8,
+      6,
+      9
+    ],
+    "focus": 2,
+    "tag": "para",
+    "quote": "Kızımla baş başa bir akşam geçirelim dedim. Çantasından üç kira ilanı çıkardı. Biz nasıl bir lokantadayız?",
+    "left": {
+      "label": "Yemeği kulüp ödesin",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Meral itiraz etmek için bekliyor.",
+      "echo": "Birlikte yemek yemedik sanıyordum. Birlikte ev tuttuk sayılır."
+    },
+    "right": {
+      "label": "Rakamları masaya koy",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Meral kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Ekin babasının bütçesini de satır satır çıkarmış. Aile şirketi olduk."
+    },
+    "outro": "Sadi mutfak defterinin arasında ikinci bir bilet buldu.",
+    "tv": 9,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/9-bolum"
+  },
+  {
+    "id": 3,
+    "title": "Mumları kim söndürdü?",
+    "intro": "Doğum günü hediyesiyle gönül almak kolay, kime özür borçlu olduğunu bulmak zor.",
+    "cast": [
+      5,
+      17,
+      1,
+      7,
+      4,
+      18
+    ],
+    "focus": 5,
+    "tag": "itibar",
+    "quote": "Ablamla doğum günümüz iki gün arayla. Altmış yıldır ikinci gün yenmiş pasta üflüyorum.",
+    "left": {
+      "label": "İkinci pastayı al",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Sibel itiraz etmek için bekliyor.",
+      "echo": "Üstünde adım olan bir şey görmek için altmış yedi sene bekledim."
+    },
+    "right": {
+      "label": "Kutlamayı tek güne indir",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Sibel kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "İki doğum günü bir mum. Enflasyona yenildim."
+    },
+    "outro": "Biletin koltuk numarası, ortak odadaki sandalyenin altında da yazılı.",
+    "tv": 14,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/14-bolum"
+  },
+  {
+    "id": 4,
+    "title": "Önüne bak enişte",
+    "intro": "Kalabalık bir davette bir bakış yakalanıyor. O sırada masanın öbür ucunda ikinci bir mesele başlıyor.",
+    "cast": [
+      8,
+      7,
+      9,
+      3,
+      12,
+      2
+    ],
+    "focus": 8,
+    "tag": "ask",
+    "quote": "Düğün videosunda eski karıma bakmışım. Yahu saat duvarda, kadın saatin önünde.",
+    "left": {
+      "label": "Videoyu yeniden kestir",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Jale itiraz etmek için bekliyor.",
+      "echo": "Saati kestik. Bahane de gitti."
+    },
+    "right": {
+      "label": "Yavaş çekimde izle",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Jale kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Ağır çekimde daha da suçlu çıktım."
+    },
+    "outro": "Görüntünün köşesinde eski sinemanın ışıklı tabelası görünüyor.",
+    "tv": 20,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/20-bolum/2356"
+  },
+  {
+    "id": 5,
+    "title": "Kimden geldi bu para?",
+    "intro": "Ailede el değiştiren bir parayı öğrenmek, tutarından daha ağır gelebilir.",
+    "cast": [
+      9,
+      18,
+      8,
+      7,
+      11,
+      6
+    ],
+    "focus": 9,
+    "tag": "para",
+    "quote": "Kasaya isimsiz bir zarf girmiş. Üstünde sadece “Benim payımı o bilmesin” yazıyor.",
+    "left": {
+      "label": "Zarfı emanete al",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Tarık itiraz etmek için bekliyor.",
+      "echo": "Burs parasını harcamadım. Zarfı ütüleyip sakladım."
+    },
+    "right": {
+      "label": "Göndereni bul",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Tarık kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Doruk’un parası olduğunu bilsem ilk çayı ben almazdım."
+    },
+    "outro": "Doruk odayı gündüzleri ders çalışmak için istiyor. Başkan depoya çevirecekmiş.",
+    "tv": 23,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/23-bolum/2404"
+  },
+  {
+    "id": 6,
+    "title": "Ses kaydı 00.07",
+    "intro": "İki kişi sırrı öğrenince üçüncüye anlatmak görev mi oluyor?",
+    "cast": [
+      3,
+      13,
+      23,
+      2,
+      1,
+      12
+    ],
+    "focus": 3,
+    "tag": "sir",
+    "quote": "Babamın kapısının önünde “ona söylemeyin” diye bir kayıt aldım. Devamı yok. Kim o?",
+    "left": {
+      "label": "Kaydı özelde dinle",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Zuhal itiraz etmek için bekliyor.",
+      "echo": "Özel dinleme tamam. Üç kişi hariç kimse duymadı."
+    },
+    "right": {
+      "label": "Hoparlörü aç",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Zuhal kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Sokağın sesi temiz geldi. Bizim sır biraz cızırtılı."
+    },
+    "outro": "Yedi saniyenin sonunda eski bir projektör sesi duyuluyor.",
+    "tv": 31,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/31-bolum/2412"
+  },
+  {
+    "id": 7,
+    "title": "Gidenin minderi",
+    "intro": "Birinin evden ayrılması öbürünün haberini gölgede bırakıyor.",
+    "cast": [
+      16,
+      3,
+      17,
+      5,
+      22,
+      12
+    ],
+    "focus": 16,
+    "tag": "aile",
+    "quote": "Kurye işini bırakıp başka şehre gideceğim. Gruba yazdım. Biri “gelirken buz al” dedi.",
+    "left": {
+      "label": "Veda sofrası kur",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Murat itiraz etmek için bekliyor.",
+      "echo": "Uğurlama yemeğine ilk defa ben sipariş verdim."
+    },
+    "right": {
+      "label": "Rotayı ortak işe çevir",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Murat kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Şehir değiştirdim, teslimat adresi yine bu oda."
+    },
+    "outro": "Deniz yola çıktı. Minderi boş kaldı.",
+    "tv": 37,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/37-bolum/3039"
+  },
+  {
+    "id": 8,
+    "title": "Üçüncü kişinin sesi",
+    "intro": "Bir yüzleşme, orada bulunmayan birinin özel hayatına uzanıyor.",
+    "cast": [
+      12,
+      16,
+      3,
+      11,
+      13,
+      23
+    ],
+    "focus": 12,
+    "tag": "sir",
+    "quote": "Belgeselde sesini gizlediğim komşuyu herkes çay karıştırmasından tanımış. Bu filmi ne yapıyoruz?",
+    "left": {
+      "label": "Sesi yeniden işle",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Deniz itiraz etmek için bekliyor.",
+      "echo": "Yeni sesim bana da yabancı geldi. İlk kez kendimi sonuna kadar dinledim."
+    },
+    "right": {
+      "label": "Tanıyanları konuştur",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Deniz kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Altı kişi beni sesimden değil peçete katlayışımdan tanımış."
+    },
+    "outro": "Kaydın arkasındaki seste biri yıllar önce bu odada film izlediklerini anlatıyor.",
+    "tv": 42,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/42-bolum/3147"
+  },
+  {
+    "id": 9,
+    "title": "Emanet bakiye",
+    "intro": "Para darlığı insanı başkasının hesabına el uzatmaya itebilir.",
+    "cast": [
+      11,
+      21,
+      18,
+      19,
+      7,
+      8
+    ],
+    "focus": 11,
+    "tag": "para",
+    "quote": "Kulübün parasıyla aldığım ışık videosu patladı. Faturayı kime kesiyorum?",
+    "left": {
+      "label": "Ücreti fondan karşıla",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan İpek itiraz etmek için bekliyor.",
+      "echo": "O ışıkta herkesin ne sakladığını gördük. Kapatıyorum."
+    },
+    "right": {
+      "label": "Reklam gelirini iste",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "İpek kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Reklam payıyla iki yumurta aldık. Birini ajans götürdü."
+    },
+    "outro": "Ekran küçücük, odayı isteyenlerin listesi uzuyor.",
+    "tv": 45,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/45-bolum/3171"
+  },
+  {
+    "id": 10,
+    "title": "Eşit bölünmeyen börek",
+    "intro": "İlgi kimine göre teselli, kimine göre açık kayırma.",
+    "cast": [
+      15,
+      10,
+      6,
+      21,
+      23,
+      20
+    ],
+    "focus": 15,
+    "tag": "aile",
+    "quote": "Yeni gelen komşuya en güzel yer ayrılıyor. Eskiler ayakkabılıkta ayakta izliyor.",
+    "left": {
+      "label": "İki tabure daha al",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Muammer itiraz etmek için bekliyor.",
+      "echo": "İki yeni tabureden birine eski başkanın ceketi oturdu."
+    },
+    "right": {
+      "label": "Yerleri kurayla dağıt",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Muammer kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Kura kâğıtları geçen seneki seçimden. İsimler aynı çıktı."
+    },
+    "outro": "Yönetim odanın anahtarlarını geri istedi.",
+    "tv": 61,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/61-bolum/3365"
+  },
+  {
+    "id": 11,
+    "title": "Bahisler kapandı",
+    "intro": "Küçük görülen bir bahis, güven meselesine dönüşüyor.",
+    "cast": [
+      10,
+      14,
+      9,
+      15,
+      2,
+      1
+    ],
+    "focus": 10,
+    "tag": "para",
+    "quote": "Bu hafta ilk kim ağlar diye para toplamışlar. Kasada üç yüz, masada tek peçete var.",
+    "left": {
+      "label": "Parayı iade et",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Vedat itiraz etmek için bekliyor.",
+      "echo": "İade zarfına kendi adımı yazarken elim titredi."
+    },
+    "right": {
+      "label": "Açığı kapatmakta kullan",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Vedat kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Açık kapandı fakat herkes üstüme kaldı."
+    },
+    "outro": "Karar defterinin içinden bir sinema programı çıktı.",
+    "tv": 64,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/64-bolum/3397"
+  },
+  {
+    "id": 12,
+    "title": "Ziyaret saati",
+    "intro": "Görülen bir şeyi uzaktaki bir yakına anlatmanın doğru zamanı var mı?",
+    "cast": [
+      24,
+      5,
+      1,
+      2,
+      3,
+      13
+    ],
+    "focus": 24,
+    "tag": "itibar",
+    "quote": "Eski sinemanın yerine depo yapacaklarını duydum. Bir kişi hâlâ yeniden açılacağına inanıyor. Kim söyler?",
+    "left": {
+      "label": "Yüz yüze görüş",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Şükran itiraz etmek için bekliyor.",
+      "echo": "Bir kere de ben o kapının önünde bekledim."
+    },
+    "right": {
+      "label": "Toplantıda açıkla",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Şükran kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Mahalle duydu. Şimdi sinemayı bilmeyenler bile ne zaman açılacağını soruyor."
+    },
+    "outro": "Rauf ilk çarşamba televizyonu kapıya kendisinin bıraktığını itiraf etti.",
+    "tv": 80,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/80-bolum/3566"
+  },
+  {
+    "id": 13,
+    "title": "İş yemeğinin altı",
+    "intro": "Bir iş buluşması iki rakibi yüz yüze getiriyor. Hesabı kimin ödediği de önemli.",
+    "cast": [
+      14,
+      10,
+      20,
+      15,
+      6,
+      22
+    ],
+    "focus": 14,
+    "tag": "is",
+    "quote": "Odayı depoya çevirme teklifini ben de verdim. Bana rakip olanın matkabı hâlâ bende.",
+    "left": {
+      "label": "İki ustaya da avans ver",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Orhan itiraz etmek için bekliyor.",
+      "echo": "İki avansla ortak bir işe başladık."
+    },
+    "right": {
+      "label": "Teklifleri aç",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Orhan kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Orhan’ın ucuz teklifini kabul ettim. Şimdi benden matkap kirası alıyor."
+    },
+    "outro": "Oda için iki teklif var. İkisi de bizi dışarıda bırakıyor.",
+    "tv": 86,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/86-bolum/3680"
+  },
+  {
+    "id": 14,
+    "title": "Kadro tamam",
+    "intro": "Uzun bir aradan sonra herkes aynı sofrada. Bir fotoğraf bu anı saklayabilir mi?",
+    "cast": [
+      20,
+      14,
+      23,
+      16,
+      4,
+      6
+    ],
+    "focus": 20,
+    "tag": "aile",
+    "quote": "Deniz şehre döndü. Altımız da buradayız. Şu anı çekelim de bir daha kimseyi kırpmayalım.",
+    "left": {
+      "label": "Altı baskı yaptır",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan İnci itiraz etmek için bekliyor.",
+      "echo": "Baskıları altı ayrı eve astık. Herkes aynı yere bakıyor."
+    },
+    "right": {
+      "label": "Fotoğrafı sergide sat",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "İnci kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Fotoğrafın ikinci alıcısı, geçen haftaki tartışmayı çeken adam çıktı."
+    },
+    "outro": "Resim deftere girdi. Birinin eksikliğini yıllar sonra bile belli edecek.",
+    "tv": 91,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/91-bolum/3740"
+  },
+  {
+    "id": 15,
+    "title": "Bu yüzü tanıyorum",
+    "intro": "Dizide bir oyuncu değişiyor. İzleyici kulübünde kimse kaldığı yerden devam edemiyor.",
+    "cast": [
+      23,
+      13,
+      3,
+      11,
+      18,
+      20
+    ],
+    "focus": 23,
+    "tag": "itibar",
+    "quote": "Odaya girip çıkan çocuk, “Bir şey mi kaçırdım?” dedi. Çocuğa kimi nasıl tarif edeyim?",
+    "left": {
+      "label": "Başından tekrar aç",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Pelin itiraz etmek için bekliyor.",
+      "echo": "Sahneyi bir daha açtım. Bu kez herkes birbirinin yüzünü inceliyor."
+    },
+    "right": {
+      "label": "Eskiyle yeniyi oylat",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Pelin kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Sandık kapandı. Yine ilk tanıdığımıza oy verdik."
+    },
+    "outro": "Yeni sunucu kendini tanıtırken ekran yine karardı.",
+    "tv": 96,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/96-bolum/3792"
+  },
+  {
+    "id": 16,
+    "title": "İki müjde bir tabak",
+    "intro": "Aynı yemeğe iki kutlama sığdırmaya çalışırken bir kuşku ağır basıyor.",
+    "cast": [
+      19,
+      18,
+      7,
+      8,
+      10,
+      6
+    ],
+    "focus": 19,
+    "tag": "aile",
+    "quote": "Kahvem büyüyor, İpek de yeni iş almış. Tek pasta söyledim. Üstüne hangi haberi yazalım?",
+    "left": {
+      "label": "İkinci pasta söyle",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Tayfun itiraz etmek için bekliyor.",
+      "echo": "İkinci pastayı kesmeden ilkini kimseye göstermedim."
+    },
+    "right": {
+      "label": "Büyük haberi seç",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Tayfun kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Büyük haber seçildi. Küçük haber kahveye küstü."
+    },
+    "outro": "Belgin kulübe geçici olarak kahvenin arka odasını önerdi.",
+    "tv": 100,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/100-bolum/3828"
+  },
+  {
+    "id": 17,
+    "title": "Anahtar teslim",
+    "intro": "Bir evi satmak hem kutlama hem veda olabilir. Ortak oda için de son teklif geldi.",
+    "cast": [
+      17,
+      5,
+      24,
+      1,
+      4,
+      16
+    ],
+    "focus": 17,
+    "tag": "aile",
+    "quote": "Depo işi onaylanırsa yarın bu perde inecek. Benim buradaki son işim ne olsun?",
+    "left": {
+      "label": "Perdeyi korumaya al",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Rauf itiraz etmek için bekliyor.",
+      "echo": "Perdeyi katladık. Kat izleri bile bildiğin sokak haritası."
+    },
+    "right": {
+      "label": "Kumaşı parçalara sat",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Rauf kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Mahallenin her evinde artık aynı perdeden küçücük bir parça var."
+    },
+    "outro": "Oda boşalıyor. Hatıralar her yere sığmıyor.",
+    "tv": 102,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/102-bolum/3845"
+  },
+  {
+    "id": 18,
+    "title": "Eve ilk geliş",
+    "intro": "Bir davet, ev sahibinin neyi saklamaya çalıştığını ele verebilir.",
+    "cast": [
+      21,
+      15,
+      19,
+      12,
+      2,
+      9
+    ],
+    "focus": 21,
+    "tag": "itibar",
+    "quote": "Ortak odanın yerine örnek depo açmışlar. Kimseye görünmeden gezdim. İlk rafı bizim fincanlar tutuyor.",
+    "left": {
+      "label": "Fotoğrafı sahiplerine göster",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Nermin itiraz etmek için bekliyor.",
+      "echo": "Herkes fincanda kendi izini buldu."
+    },
+    "right": {
+      "label": "Gazeteye bas",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Nermin kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Haber çıkınca depocu kahveyi nerede içtiğimizi sordu."
+    },
+    "outro": "Mahalle gazetesi odayı geri almak için imza topluyor.",
+    "tv": 110,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/110-bolum/3926"
+  },
+  {
+    "id": 19,
+    "title": "Kimden duydun?",
+    "intro": "Bir haberi üçüncü kişiden duymak evden çıkıp gitmeye yetebilir.",
+    "cast": [
+      18,
+      13,
+      17,
+      7,
+      8,
+      19
+    ],
+    "focus": 18,
+    "tag": "sir",
+    "quote": "Belgin’in kahvesine taşınacakmışız. Bir kişi bana sormadı. Benim hazırladığım taşıma afişinden öğrendim.",
+    "left": {
+      "label": "Toplantıya davet et",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Belgin itiraz etmek için bekliyor.",
+      "echo": "Bir sandalye de bana çektiler. İlk kez afişi dışarıdan gördüm."
+    },
+    "right": {
+      "label": "Sözleşmeyi göster",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Belgin kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Kendi imzamı tanıyamadım. Adam yerine koyup okuttuğunuz iyi oldu."
+    },
+    "outro": "Kahve doldu ama kimse evdeki gibi ayakkabısını çıkaramıyor.",
+    "tv": 115,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/115-bolum/3977"
+  },
+  {
+    "id": 20,
+    "title": "Öcün nakaratı",
+    "intro": "İntikam almak, eski bir ilişkiyi yeniden gündeme getiriyor.",
+    "cast": [
+      13,
+      3,
+      23,
+      7,
+      8,
+      11
+    ],
+    "focus": 13,
+    "tag": "ask",
+    "quote": "Eski sevgilim beni engelledi. Ben de şarkımı üst kattaki komşusuna öğrettim. İkinci kıta fazla mı?",
+    "left": {
+      "label": "Prova odası ayarla",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Ekin itiraz etmek için bekliyor.",
+      "echo": "İkinci kıtayı kısalttım. Davulcu da o kadar kötü çalmıyormuş."
+    },
+    "right": {
+      "label": "Nakaratı hep birlikte söyle",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Ekin kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "İlk defa beni dinledi. On iki kişi destek vokal yaptı gerçi."
+    },
+    "outro": "Ses mahalleye yayıldı. İlk defa komşular da nakarata katılıyor.",
+    "tv": 137,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/137-bolum/5706"
+  },
+  {
+    "id": 21,
+    "title": "Bir şey söylemeyeceğim",
+    "intro": "Güven sarsılınca susmak da bir cevap oluyor.",
+    "cast": [
+      4,
+      5,
+      16,
+      22,
+      6,
+      1
+    ],
+    "focus": 4,
+    "tag": "ask",
+    "quote": "Tarık abi yemek dağıtmaya kaldı. Oğlu iki haftadır onunla konuşmuyor. Bir de ben mi karışayım?",
+    "left": {
+      "label": "Bir akşamlık yardımcı tut",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Doruk itiraz etmek için bekliyor.",
+      "echo": "Çayı masaya ilk kez biri bana koydu. Küçük kıyamet."
+    },
+    "right": {
+      "label": "Mesai çizelgesini aç",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Doruk kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "O çizelgeye bakınca sofrada ne kadar az oturduğumuzu gördüm."
+    },
+    "outro": "Mesai çizelgesinin arkasında yüzlerce imza var.",
+    "tv": 152,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/152-bolum/6765"
+  },
+  {
+    "id": 22,
+    "title": "Ben yaptım dersem",
+    "intro": "Başkasının sorumluluğunu üstlenmek kimin hayatını kolaylaştırır?",
+    "cast": [
+      22,
+      6,
+      4,
+      21,
+      5,
+      24
+    ],
+    "focus": 22,
+    "tag": "sir",
+    "quote": "Ortak odayı izinsiz açtım diye imza vereceğim. Babamın işine dokunmasınlar. Anahtar zaten herkeste.",
+    "left": {
+      "label": "Hukuk desteği bul",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Gaye itiraz etmek için bekliyor.",
+      "echo": "Dilekçeyi çekmedim. Sadece tek başıma vermedim."
+    },
+    "right": {
+      "label": "Anahtarı olanları say",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Gaye kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Herkeste anahtar varmış. Kimse sorumluluğu açmayı düşünmemiş."
+    },
+    "outro": "Odanın son kararı haftaya. Tarık’a gece vardiyası çıktı.",
+    "tv": 159,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/159-bolum/7168"
+  },
+  {
+    "id": 23,
+    "title": "Bir kişi eksik",
+    "intro": "Yıldönümü sofrasında herkes eksik olan sandalyeye bakıyor.",
+    "cast": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      24
+    ],
+    "focus": 1,
+    "tag": "aile",
+    "quote": "Kulübün yıldönümü. Tarık gece vardiyasında. Şu fotoğrafı eline verip “çok eğlendik” mi diyeceğiz?",
+    "left": {
+      "label": "Vardiyaya yemek gönder",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Sadi itiraz etmek için bekliyor.",
+      "echo": "Tarık boş kapları geri yolladı. Her birinin içinde katlanmış bir peçete var."
+    },
+    "right": {
+      "label": "Töreni canlı yayınla",
+      "delta": [
+        7,
+        -2,
+        8
+      ],
+      "reply": "Sadi kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Kapıya telefonu dayadık. Apartmanın yarısı aynı anda kadraja girmeye çalıştı."
+    },
+    "outro": "Yönetim anahtarı iade etti. Üstünde altı kişinin parmak izi var.",
+    "tv": 173,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/173-bolum"
+  },
+  {
+    "id": 24,
+    "title": "Son jenerik",
+    "intro": "Dizi bitiyor. Bir arada geçen bunca akşamdan geriye nasıl bir isim kalır?",
+    "cast": [
+      7,
+      1,
+      2,
+      3,
+      4,
+      8
+    ],
+    "focus": 7,
+    "tag": "itibar",
+    "quote": "Depo kararını geri çektiler. Odaya isim bulacakmışız. Onca kavgadan sonra birbirimize ne diyoruz?",
+    "left": {
+      "label": "Mahallenin adını ver",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Sözü duyan Ozan itiraz etmek için bekliyor.",
+      "echo": "Sokak adını tabelaya sığdırmak için son harfi Ozan tuttu."
+    },
+    "right": {
+      "label": "İsim hakkını sat",
+      "delta": [
+        6,
+        6,
+        -2
+      ],
+      "reply": "Ozan kumandayı bıraktı. Bir şey söyleyecek.",
+      "echo": "Sponsor tabelayı astı. Üstündeki ilk harfi mahalle ışığıyla kapattı."
+    },
+    "outro": "Son bölüm bitti. Televizyon karardı. Kimse yerinden kalkmadı.",
+    "tv": 174,
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/174-bolum"
+  }
+]

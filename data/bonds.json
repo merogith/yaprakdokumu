@@ -1,0 +1,398 @@
+[
+  {
+    "a": 1,
+    "b": 2,
+    "value": 2,
+    "why": "Ev sahibinin elektrik payı konusunda aylardır anlaşamıyorlar."
+  },
+  {
+    "a": 1,
+    "b": 3,
+    "value": 1,
+    "why": "Ekin ilk toplantının sesini izinsiz kaydetti."
+  },
+  {
+    "a": 1,
+    "b": 4,
+    "value": -1,
+    "why": "Meral yeğeni için mutfağı her hafta açık tutar."
+  },
+  {
+    "a": 1,
+    "b": 5,
+    "value": -2,
+    "why": "Kız kardeşler birbirine kızsa da kimseye ezdirmez."
+  },
+  {
+    "a": 1,
+    "b": 6,
+    "value": 1,
+    "why": "Tarık kapıya takılan her ilanı önceden onaylatmak istiyor."
+  },
+  {
+    "a": 2,
+    "b": 3,
+    "value": 2,
+    "why": "Kızının kazancını kuruşuna kadar öğrenmek ister."
+  },
+  {
+    "a": 2,
+    "b": 4,
+    "value": -1,
+    "why": "Hesap defterini birlikte kapatırlar."
+  },
+  {
+    "a": 2,
+    "b": 5,
+    "value": 1,
+    "why": "İki sinema bileti hâlâ borç hanesinde."
+  },
+  {
+    "a": 2,
+    "b": 6,
+    "value": -1,
+    "why": "Tarık’ın fazla mesaisini tek yazan Sadi oldu."
+  },
+  {
+    "a": 3,
+    "b": 4,
+    "value": -2,
+    "why": "Birlikte yemek yayını yaptılar."
+  },
+  {
+    "a": 4,
+    "b": 5,
+    "value": 1,
+    "why": "Bora sinema biletinden çorba kuponu yaptı."
+  },
+  {
+    "a": 4,
+    "b": 6,
+    "value": 2,
+    "why": "Gece çayını kimin dağıtacağı sürekli tartışılır."
+  },
+  {
+    "a": 5,
+    "b": 6,
+    "value": -1,
+    "why": "Her çarşamba birlikte sandalye taşırlar."
+  },
+  {
+    "a": 1,
+    "b": 7,
+    "value": -1,
+    "why": "Boşanmadan sonra ilk yedek anahtarı Meral verdi."
+  },
+  {
+    "a": 2,
+    "b": 8,
+    "value": 1,
+    "why": "İlanda görünen pencereyi yatak odası diye saydı."
+  },
+  {
+    "a": 7,
+    "b": 8,
+    "value": 2,
+    "why": "Eski eşler aynı üyelik hesabını bölüşemedi."
+  },
+  {
+    "a": 7,
+    "b": 9,
+    "value": -2,
+    "why": "Dava boyunca her sabah beraber kahve içtiler."
+  },
+  {
+    "a": 8,
+    "b": 9,
+    "value": 2,
+    "why": "Arabulucunun eski eşini tuttuğundan emin."
+  },
+  {
+    "a": 6,
+    "b": 7,
+    "value": -1,
+    "why": "Merdiven sahanlığı için birlikte dilekçe verdiler."
+  },
+  {
+    "a": 5,
+    "b": 17,
+    "value": -2,
+    "why": "Yazlık sinemanın eski mesai arkadaşları."
+  },
+  {
+    "a": 5,
+    "b": 18,
+    "value": 2,
+    "why": "Gişe önüne sponsor afişi astı."
+  },
+  {
+    "a": 7,
+    "b": 17,
+    "value": -1,
+    "why": "İpek’in ilk evinin perdesini Sibel dikti."
+  },
+  {
+    "a": 3,
+    "b": 8,
+    "value": 1,
+    "why": "Podcast hesabına emlak ilanı düştü."
+  },
+  {
+    "a": 8,
+    "b": 12,
+    "value": -1,
+    "why": "Kameralarını birbirlerine ödünç verirler."
+  },
+  {
+    "a": 2,
+    "b": 12,
+    "value": 1,
+    "why": "Kayıt masrafını kasaya yazamadılar."
+  },
+  {
+    "a": 9,
+    "b": 18,
+    "value": 1,
+    "why": "Etkinlik sözleşmesinde küçük yazılar yüzünden gerildiler."
+  },
+  {
+    "a": 11,
+    "b": 18,
+    "value": -1,
+    "why": "Birbirlerinin ilk müşterisi."
+  },
+  {
+    "a": 7,
+    "b": 11,
+    "value": 2,
+    "why": "İzin almadan ayrılık videosu paylaştı."
+  },
+  {
+    "a": 3,
+    "b": 13,
+    "value": 1,
+    "why": "Koro kaydının üstüne reklam girdi."
+  },
+  {
+    "a": 3,
+    "b": 23,
+    "value": -2,
+    "why": "Geceleri birlikte ses düzenlerler."
+  },
+  {
+    "a": 12,
+    "b": 13,
+    "value": -1,
+    "why": "Belgeselin açılışını birlikte kaydettiler."
+  },
+  {
+    "a": 13,
+    "b": 23,
+    "value": 1,
+    "why": "Prova sesi yüzünden mikrofon iki kez kapandı."
+  },
+  {
+    "a": 5,
+    "b": 16,
+    "value": 1,
+    "why": "Bilet kutusunu yanlış adrese götürdü."
+  },
+  {
+    "a": 16,
+    "b": 22,
+    "value": -1,
+    "why": "Vize haftasında birlikte sabahladılar."
+  },
+  {
+    "a": 11,
+    "b": 12,
+    "value": 2,
+    "why": "Yatay ve dikey çekim kavgası."
+  },
+  {
+    "a": 11,
+    "b": 23,
+    "value": 1,
+    "why": "Yaka mikrofonunu teslim etmeyi unuttu."
+  },
+  {
+    "a": 12,
+    "b": 23,
+    "value": -1,
+    "why": "Röportajların sesini birlikte temizlerler."
+  },
+  {
+    "a": 11,
+    "b": 21,
+    "value": 2,
+    "why": "Haberi ilk verme yarışı hiç bitmez."
+  },
+  {
+    "a": 18,
+    "b": 19,
+    "value": 1,
+    "why": "Kahve menüsüne sponsor bedeli eklendi."
+  },
+  {
+    "a": 7,
+    "b": 19,
+    "value": -1,
+    "why": "Sessiz izleme gecesini ilk onlar düşündü."
+  },
+  {
+    "a": 10,
+    "b": 15,
+    "value": 2,
+    "why": "Depo ve ortak oda için iki ayrı dilekçe topladılar."
+  },
+  {
+    "a": 15,
+    "b": 21,
+    "value": -2,
+    "why": "Mahalle bültenini beraber dağıttılar."
+  },
+  {
+    "a": 6,
+    "b": 15,
+    "value": 1,
+    "why": "Bina görevlerini mesai dışında da istiyor."
+  },
+  {
+    "a": 20,
+    "b": 23,
+    "value": -2,
+    "why": "Çatıya ilk ses kablosunu beraber çektiler."
+  },
+  {
+    "a": 10,
+    "b": 14,
+    "value": 2,
+    "why": "Sandalyelerin faturasına itiraz etti."
+  },
+  {
+    "a": 2,
+    "b": 10,
+    "value": 2,
+    "why": "Karar defteriyle hesap defteri çelişiyor."
+  },
+  {
+    "a": 9,
+    "b": 10,
+    "value": -1,
+    "why": "Toplantı tutanaklarını beraber hazırlarlar."
+  },
+  {
+    "a": 1,
+    "b": 24,
+    "value": 1,
+    "why": "İlk anahtarın kime ait olduğunu ikisi de başka anlatır."
+  },
+  {
+    "a": 2,
+    "b": 24,
+    "value": 2,
+    "why": "Eski bilet koçanının geliri kayıp."
+  },
+  {
+    "a": 13,
+    "b": 24,
+    "value": -2,
+    "why": "Yazlık sinemanın kapanışında son şarkıyı beraber seçtiler."
+  },
+  {
+    "a": 14,
+    "b": 20,
+    "value": 2,
+    "why": "Matkabı geri istemek zorunda kaldı."
+  },
+  {
+    "a": 6,
+    "b": 22,
+    "value": -2,
+    "why": "Baba oğul birbirlerine karşılıksız vardiya bırakırlar."
+  },
+  {
+    "a": 14,
+    "b": 15,
+    "value": 1,
+    "why": "Sökülen tahtaları sokakta bıraktı."
+  },
+  {
+    "a": 4,
+    "b": 20,
+    "value": 1,
+    "why": "Çay kazanı çalışınca görüntü gidiyor."
+  },
+  {
+    "a": 4,
+    "b": 16,
+    "value": -1,
+    "why": "Öğle yemeklerini beraber çıkarıyorlar."
+  },
+  {
+    "a": 6,
+    "b": 19,
+    "value": 2,
+    "why": "Kulüp kahveye taşınırsa iş yükü kime kalacak?"
+  },
+  {
+    "a": 10,
+    "b": 19,
+    "value": -1,
+    "why": "Kahvenin kirasını ikisi birlikte görüştü."
+  },
+  {
+    "a": 5,
+    "b": 24,
+    "value": -1,
+    "why": "Yazlık sinemada yıllarca aynı vardiyadaydılar."
+  },
+  {
+    "a": 12,
+    "b": 21,
+    "value": -1,
+    "why": "İlk yerel belgeseli birlikte hazırladılar."
+  },
+  {
+    "a": 9,
+    "b": 21,
+    "value": 1,
+    "why": "Kayıt dışı sözün tanımı konusunda anlaşamazlar."
+  },
+  {
+    "a": 13,
+    "b": 18,
+    "value": 2,
+    "why": "Şarkının ortasında reklam girdi."
+  },
+  {
+    "a": 17,
+    "b": 18,
+    "value": 1,
+    "why": "Perde kumaşına sponsor baskısı yaptırdı."
+  },
+  {
+    "a": 7,
+    "b": 13,
+    "value": -1,
+    "why": "Şarkıların metinlerini birlikte çevirirler."
+  },
+  {
+    "a": 4,
+    "b": 22,
+    "value": -2,
+    "why": "Ders arasında mutfağı Doruk devralır."
+  },
+  {
+    "a": 21,
+    "b": 22,
+    "value": 1,
+    "why": "İzinsiz manşet yüzünden güveni sarsıldı."
+  },
+  {
+    "a": 4,
+    "b": 24,
+    "value": -1,
+    "why": "Eski lokantanın anahtarını Rauf saklamış."
+  }
+]

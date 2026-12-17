@@ -1,0 +1,842 @@
+[
+  {
+    "id": "r01",
+    "episode": 1,
+    "owner": 4,
+    "against": 6,
+    "tag": "aile",
+    "title": "Altı kişilik ekran",
+    "opening": {
+      "left": "Usta ekranı ölçmüş. Altı kişi için küçük, dedikodu için yeterliymiş.",
+      "right": "Para ödedik de bölüm başlayınca neden herkes kendi ailesini anlatıyor?"
+    },
+    "left": {
+      "label": "Bora’ya ilk sırayı ver",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Bir kere de çorba soğumadan oturdum. İnsan neye sevineceğini şaşırıyor.",
+      "relationship": -1,
+      "recall": "Tarık bu kez bana tabak ayırmış. Cam kenarında ve hâlâ sıcak."
+    },
+    "right": {
+      "label": "İlk sıraya zam yap",
+      "delta": [
+        7,
+        -1,
+        9
+      ],
+      "reply": "Tarık abi fiyatı yazmış. Görüntü HD, ilişkiler hâlâ tüplü.",
+      "relationship": 1,
+      "recall": "En ön sırayı yine satıyorlar. Ben tencerenin kapağından izliyorum."
+    },
+    "returnAt": 14
+  },
+  {
+    "id": "r02",
+    "episode": 2,
+    "owner": 1,
+    "against": 2,
+    "tag": "para",
+    "title": "Kefil kim?",
+    "opening": {
+      "left": "Sadi, fonu açtım. Çocuk yuva kuracaksa biz biraz az çekirdek yeriz.",
+      "right": "Sadi, kızın ayrı eve çıksın diye altı kişi mali müşavir olduk."
+    },
+    "left": {
+      "label": "Kefil bulmasına yardım et",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Ekin bana bir anahtar verdi. Habersiz girersem kilidi değiştirecekmiş. İlerleme var.",
+      "relationship": -1,
+      "recall": "Yedek anahtar hâlâ bende. Eve girmedim, bunu özellikle not et."
+    },
+    "right": {
+      "label": "Evin odasını kirala",
+      "delta": [
+        6,
+        7,
+        -1
+      ],
+      "reply": "İlk kiracı babası çıktı. Adam kendi evinde depozito verdi.",
+      "relationship": 1,
+      "recall": "Sadi oğlan kiraya da makbuz kesmiş. Kendine."
+    },
+    "returnAt": 6
+  },
+  {
+    "id": "r03",
+    "episode": 3,
+    "owner": 17,
+    "against": 5,
+    "tag": "itibar",
+    "title": "Pastanın kenarı",
+    "opening": {
+      "left": "İki pastayı da görüyorum ama birinin üstünde “İyi ki doğdunuz diğerleri” yazıyor.",
+      "right": "Şükran, yine tek pasta mı? Senin mumlar buzdolabında reşit oldu."
+    },
+    "left": {
+      "label": "İsimleri tek tek yaz",
+      "delta": [
+        5,
+        0,
+        7
+      ],
+      "reply": "Şu kadar küçük bir pastaya iki insanın da adı sığabiliyormuş.",
+      "relationship": 1,
+      "recall": "Öbür sene isimlerin yerini değiştireceğiz. Abla olmak sıra beklememekmiş meğer."
+    },
+    "right": {
+      "label": "Ortadaki dilimi sat",
+      "delta": [
+        -4,
+        1,
+        -7
+      ],
+      "reply": "Çocuklar dilimi aldı. Biz yine pastanın kenarında kaldık.",
+      "relationship": -1,
+      "recall": "Dilim satıldı. Kutuyu hatıra diye sakladım."
+    },
+    "returnAt": 7
+  },
+  {
+    "id": "r04",
+    "episode": 4,
+    "owner": 9,
+    "against": 8,
+    "tag": "ask",
+    "title": "Saat kaçtı?",
+    "opening": {
+      "left": "Kestirdiğin yerde iki dakikalık siyah ekran var Ozan. O kadar mı baktın?",
+      "right": "Yavaş çekimde saat görünmüyor Ozan. Bir de duvar saati koluna mı takılıydı?"
+    },
+    "left": {
+      "label": "İpek’e söz ver",
+      "delta": [
+        5,
+        -1,
+        7
+      ],
+      "reply": "İpek önce güldü. Sonra kendi düğününde saate kaç kez baktığını söyledi.",
+      "relationship": 1,
+      "recall": "İpek’in ilk defa sözünü kesmeden dinledik. İki dakikada çözüldü."
+    },
+    "right": {
+      "label": "Bakışları oylat",
+      "delta": [
+        -4,
+        -6,
+        2
+      ],
+      "reply": "Altı kişiden yedisi baktı diyor. Ozan da iki kere saymış.",
+      "relationship": -1,
+      "recall": "Ozan hâlâ oyları sayıyor. Mahkeme o kadar uzun sürmedi."
+    },
+    "returnAt": 5
+  },
+  {
+    "id": "r05",
+    "episode": 5,
+    "owner": 6,
+    "against": 9,
+    "tag": "para",
+    "title": "İlk burs",
+    "opening": {
+      "left": "Jale, kasaya koyduğun zarfı oğlum arıyor. İlk bursundan çay parası ayırmış.",
+      "right": "Doruk’un adı duyulmuş. Çocuk “Baba bir kere de ben ısmarlayayım” dedi."
+    },
+    "left": {
+      "label": "Baba oğla çay söyle",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Yemin ediyorum çayın tadı değişti. Şekeri unutmuşuz, bu sefer söylemedim.",
+      "relationship": -1,
+      "recall": "Babamla çay içtim cümlesini çocuk ilk kez bu kadar keyifle söyledi."
+    },
+    "right": {
+      "label": "Bağış listesini as",
+      "delta": [
+        6,
+        -2,
+        9
+      ],
+      "reply": "Oğlumun adı benim üstümde. Listeyi ters asmışlar diye evde iki saat konuştum.",
+      "relationship": 1,
+      "recall": "Bağış defterinde yerim değişti. Evde hâlâ babayım."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r06",
+    "episode": 6,
+    "owner": 13,
+    "against": 3,
+    "tag": "sir",
+    "title": "Kayıt bende",
+    "opening": {
+      "left": "Kulaklığı taktın da Ekin, öbür ucu bende kaldı.",
+      "right": "Duyduk kızım. Gerisini de üst kattaki elektrik süpürgesinden dinledik."
+    },
+    "left": {
+      "label": "Ekin’e açıklama fırsatı ver",
+      "delta": [
+        -4,
+        1,
+        -6
+      ],
+      "reply": "Sürpriz bir oda hazırlıyorlarmış. Bak ilk defa bir sır bizi sevindirdi.",
+      "relationship": -1,
+      "recall": "Ekin bir kayıt daha yaptı. İlk kez önce izin istedi."
+    },
+    "right": {
+      "label": "Kaydı bölüm sonuna ekle",
+      "delta": [
+        6,
+        8,
+        0
+      ],
+      "reply": "Koro provasında artık yedi saniye herkes susuyor. Sonrası kıyamet.",
+      "relationship": 1,
+      "recall": "Yedi saniye sessizlik satmaya başladım. Kulüp topluca abone oldu."
+    },
+    "returnAt": 8
+  },
+  {
+    "id": "r07",
+    "episode": 7,
+    "owner": 12,
+    "against": 16,
+    "tag": "aile",
+    "title": "Veda çekimi",
+    "opening": {
+      "left": "Deniz, sofrada boş yer bulamadım. Seni uğurlamaya gelenler seni ayakta bırakmış.",
+      "right": "Gidişini nakliye işine kim çevirdi? Bagajında kulübün on iki minderi var."
+    },
+    "left": {
+      "label": "Vedayı tekrar çek",
+      "delta": [
+        8,
+        -1,
+        10
+      ],
+      "reply": "Kamerayı kapattım. Bu kez gerçekten sarıldık.",
+      "relationship": 1,
+      "recall": "Geri geldin. Bu kez kamerayı eve bıraktım."
+    },
+    "right": {
+      "label": "Yolculuğa sponsor bul",
+      "delta": [
+        -5,
+        2,
+        -7
+      ],
+      "reply": "Kamyonun arkasında ağlıyoruz. Sağ altta turşu reklamı dönüyor.",
+      "relationship": -1,
+      "recall": "Sponsor hâlâ minderleri soruyor. Otur, görünmesinler."
+    },
+    "returnAt": 8
+  },
+  {
+    "id": "r08",
+    "episode": 8,
+    "owner": 16,
+    "against": 12,
+    "tag": "sir",
+    "title": "Zil sesi",
+    "opening": {
+      "left": "Murat abi sesimi robot yapmışsın ama bisiklet zili hâlâ benimki.",
+      "right": "İsmimi ilk bilen annem. Çocukken de kaşığı böyle tutarmışım."
+    },
+    "left": {
+      "label": "İzin kâğıdını bekle",
+      "delta": [
+        6,
+        7,
+        -1
+      ],
+      "reply": "Annem de imza atacakmış. Çay kaşığının faturası ondaymış.",
+      "relationship": -1,
+      "recall": "İmza alana kadar kaşıkla işim bitti. Çatal kullanıyorum."
+    },
+    "right": {
+      "label": "Geliri Deniz’le bölüş",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "İlk telifimle bir zil aldım. Sessiz.",
+      "relationship": 1,
+      "recall": "Film afişinde zilimden sonra benim adım yazıyor."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r09",
+    "episode": 9,
+    "owner": 7,
+    "against": 11,
+    "tag": "para",
+    "title": "Işığın bedeli",
+    "opening": {
+      "left": "Pelin, ışığı fon aldıysa benim göz altlarımın da oy hakkı olmalı.",
+      "right": "Parayı istediniz. Şimdi iki bin kişi bizim kahve fincanlarına link soruyor."
+    },
+    "left": {
+      "label": "İpek’in görüntüsünü çıkar",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Kırışıklıklarımı komisyonla sattırmayacağım. Ben onlara kırk yıl verdim.",
+      "relationship": -1,
+      "recall": "Ben kadrajdan çıktım da sesim hâlâ masada Pelin."
+    },
+    "right": {
+      "label": "Yüzleri marka yap",
+      "delta": [
+        6,
+        0,
+        8
+      ],
+      "reply": "Reklamı gördüm. Kızgınlığımın altında “sepete ekle” yazıyor.",
+      "relationship": 1,
+      "recall": "O ışığın altına yine oturmam. Bana kendi yüzümü taksitle sattınız."
+    },
+    "returnAt": 20
+  },
+  {
+    "id": "r10",
+    "episode": 10,
+    "owner": 10,
+    "against": 15,
+    "tag": "aile",
+    "title": "Balkon başkanı",
+    "opening": {
+      "left": "Nermin, bir tabure de bana mı? Başkanlığın altındaki dört ayağı saymayı bıraktınız.",
+      "right": "Kurada bana balkon çıkmış. Bina yöneticisi gökyüzünden mi izleyecek?"
+    },
+    "left": {
+      "label": "Muammer’i içeri çağır",
+      "delta": [
+        -4,
+        -6,
+        2
+      ],
+      "reply": "Sıcak çay içtim. İtirazımın yarısını geri çekiyorum.",
+      "relationship": -1,
+      "recall": "Bakın bu sefer kendim geldim. Kapıda da bekletmediniz."
+    },
+    "right": {
+      "label": "Başkan koltuğunu kaldır",
+      "delta": [
+        7,
+        -1,
+        9
+      ],
+      "reply": "İlk defa seçilmeden oturdum. İnsan kendini hafif hissediyor.",
+      "relationship": 1,
+      "recall": "Ayakta oy kullanmayı öğrendim. Yönetimi hâlâ hazmedemiyorum."
+    },
+    "returnAt": 11
+  },
+  {
+    "id": "r11",
+    "episode": 11,
+    "owner": 14,
+    "against": 10,
+    "tag": "para",
+    "title": "Başkanın kuponu",
+    "opening": {
+      "left": "Muammer, iadeler tamam da kendi kuponun niye masanın altında?",
+      "right": "Öyle bir kasa ki hepimiz kaybettik, yönetim kazandı."
+    },
+    "left": {
+      "label": "Kuponu konuşmadan yırt",
+      "delta": [
+        8,
+        -2,
+        10
+      ],
+      "reply": "En büyük bahsi başkan oynamış. Üstüne bir bardak su içtik.",
+      "relationship": 1,
+      "recall": "Başkanın kuponunu sakladım. Bir gün hepimize lazım olur."
+    },
+    "right": {
+      "label": "Başkanı da hesaba kat",
+      "delta": [
+        -5,
+        2,
+        -8
+      ],
+      "reply": "Önce başkan ağladı. Onu yazan tek kişi de kendisi.",
+      "relationship": -1,
+      "recall": "Senin gözlerin dolar dolmaz kasa çaldı başkan."
+    },
+    "returnAt": 13
+  },
+  {
+    "id": "r12",
+    "episode": 12,
+    "owner": 5,
+    "against": 24,
+    "tag": "itibar",
+    "title": "Son seans",
+    "opening": {
+      "left": "Rauf, kapıya kadar gelip niye sustun? Elindeki eski biletlerden anladım.",
+      "right": "Herkes bana dönüp baktı. Sinema kapalı ama seyirci tam kadro."
+    },
+    "left": {
+      "label": "Makiniste bir gece ver",
+      "delta": [
+        5,
+        0,
+        7
+      ],
+      "reply": "Perdeyi yıkadık. Koca mahallenin sigara kokusu çıktı.",
+      "relationship": 1,
+      "recall": "Rauf, o gece perdeyi bırakmadın. Hâlâ cebinden beyaz ipler çıkıyor."
+    },
+    "right": {
+      "label": "Koltukları açık artır",
+      "delta": [
+        -4,
+        1,
+        -7
+      ],
+      "reply": "On dört numarayı aldım. Ablamla yıllardır ilk defa aynı sıradayız.",
+      "relationship": -1,
+      "recall": "Biletim yok ama koltuğum var. Kapıya yazdım adını."
+    },
+    "returnAt": 17
+  },
+  {
+    "id": "r13",
+    "episode": 13,
+    "owner": 20,
+    "against": 14,
+    "tag": "is",
+    "title": "Tek matkap",
+    "opening": {
+      "left": "Vedat, iki avans aldık ama tek matkap. Mesaiyi ortak mı böleceğiz?",
+      "right": "Benim teklif ucuz. Çünkü Vedat’ın bana borcunu düşmüşüm."
+    },
+    "left": {
+      "label": "Ortak iş yaz",
+      "delta": [
+        -5,
+        1,
+        -8
+      ],
+      "reply": "İlk ortak işimiz televizyona raf. İkinci işimiz birbirimizin ayağını kaydırmamak.",
+      "relationship": -1,
+      "recall": "Rafı birlikte tuttuk. Bir işimizi de birbirimizin üstüne yıkmadık."
+    },
+    "right": {
+      "label": "Borcu deftere geçir",
+      "delta": [
+        6,
+        -1,
+        8
+      ],
+      "reply": "Defter kalınlaştı, raf tekrar çöktü.",
+      "relationship": 1,
+      "recall": "Raf düştü, hesap defteri düştü, borç hâlâ ayakta."
+    },
+    "returnAt": 14
+  },
+  {
+    "id": "r14",
+    "episode": 14,
+    "owner": 23,
+    "against": 20,
+    "tag": "aile",
+    "title": "Fotoğrafta kim yok?",
+    "opening": {
+      "left": "Orhan abi altı baskı geldi de fotoğrafı çekenin yeri neresi?",
+      "right": "Satılan ilk fotoğrafın arkasına “bir kişi daha vardı” yazdım."
+    },
+    "left": {
+      "label": "Zamanlayıcı kur",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Kendimizi de sığdırdık. Bir dahaki sefer kim eksikse adıyla ararız.",
+      "relationship": -1,
+      "recall": "Zamanlayıcıyı sakladım. Bir gün kapıda bekleyeni de alırız kareye."
+    },
+    "right": {
+      "label": "Fotoğrafçıyı kadrajdan çıkar",
+      "delta": [
+        7,
+        -2,
+        9
+      ],
+      "reply": "Herkes çok güzel çıkmış. Benim de gölgem fena değil.",
+      "relationship": 1,
+      "recall": "Bak, yine fotoğrafı benim çekmemi istiyorlar. Biriniz yerimi tutsun."
+    },
+    "returnAt": 15
+  },
+  {
+    "id": "r15",
+    "episode": 15,
+    "owner": 11,
+    "against": 23,
+    "tag": "itibar",
+    "title": "Eski mi yeni mi?",
+    "opening": {
+      "left": "İnci, geri sardın ama bizim videoda da sunucu değişmiş. İlk ben vardım.",
+      "right": "Ankette eski sunucuyu ben yazdım. Yeni sunucu da benim. Saçımı topladım."
+    },
+    "left": {
+      "label": "İki versiyonu göster",
+      "delta": [
+        8,
+        0,
+        10
+      ],
+      "reply": "İkisinde de beni seçtiler. İlk kez miras kavgasız bölündü.",
+      "relationship": 1,
+      "recall": "İki versiyonun da altına aynı yorum düşmüş. “Bunun annesi kim?”"
+    },
+    "right": {
+      "label": "Yorumları ekrana ver",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Annem eskiye oy vermiş. Annemi engelledim.",
+      "relationship": -1,
+      "recall": "Annem engeli delmiş. Bu kez babamın hesabından eskiye oy veriyor."
+    },
+    "returnAt": 20
+  },
+  {
+    "id": "r16",
+    "episode": 16,
+    "owner": 18,
+    "against": 19,
+    "tag": "aile",
+    "title": "Bir kutlama daha",
+    "opening": {
+      "left": "Belgin, benim açılış organizasyonuna bütçe yok dedin. Bu krema üçüncü katı çıktı.",
+      "right": "Büyük haberi seçtik. Pastaya yalnızca “Tebrik” sığdı."
+    },
+    "left": {
+      "label": "Kutlamaları sıraya koy",
+      "delta": [
+        5,
+        -1,
+        7
+      ],
+      "reply": "Birine kahve, öbürüne iş. İkisini de sabaha kadar kutlayacak işsiz ben kaldım.",
+      "relationship": -1,
+      "recall": "Sırayla konuşunca pasta herkese yetti. Bu da böyle bir mucize."
+    },
+    "right": {
+      "label": "Tek konuşmacı seç",
+      "delta": [
+        -4,
+        -6,
+        2
+      ],
+      "reply": "Mikrofonu tutan ilk defa pastayı da götürdü.",
+      "relationship": 1,
+      "recall": "Tek mikrofonlu düzende beni yalnızca pastayla susturabilirsiniz."
+    },
+    "returnAt": 19
+  },
+  {
+    "id": "r17",
+    "episode": 17,
+    "owner": 24,
+    "against": 17,
+    "tag": "aile",
+    "title": "İlk makara",
+    "opening": {
+      "left": "Sibel, o perdenin arkasında bir kutu buldum. Benim el yazım ama tarihi hatırlamıyorum.",
+      "right": "Herkes bir parça aldı. Benimkine eski yazlık sinemanın adı denk geldi."
+    },
+    "left": {
+      "label": "Makara kutusunu aç",
+      "delta": [
+        -5,
+        2,
+        -8
+      ],
+      "reply": "Kutuda mahalledeki ilk gösterimin filmi var. Başında üç dakika herkes sandalye taşıyor.",
+      "relationship": -1,
+      "recall": "İlk kareyi büyütünce arkada gençliğimi buldum."
+    },
+    "right": {
+      "label": "Kumaşın fiyatını sor",
+      "delta": [
+        6,
+        -2,
+        8
+      ],
+      "reply": "Fiyatı yokmuş. İlk kez bir malın değerini doğru biçtiler.",
+      "relationship": 1,
+      "recall": "Bunca yıl ilk kez bir insan benden para istemeden perdeyi açtı."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r18",
+    "episode": 18,
+    "owner": 15,
+    "against": 21,
+    "tag": "itibar",
+    "title": "Manşetlik fincan",
+    "opening": {
+      "left": "Gaye, fotoğrafı görünce kendi fincanımı tanıdım. Üstünde hâlâ rujum var.",
+      "right": "Manşetteki fincan yüzünden herkes bana kireç çözücü öneriyor."
+    },
+    "left": {
+      "label": "Sahiplere söz ver",
+      "delta": [
+        -4,
+        1,
+        -7
+      ],
+      "reply": "Fincanların hepsi geri geldi. Birinin içinde de itiraz dilekçesi vardı.",
+      "relationship": -1,
+      "recall": "Dilekçede bir fincan izi var. Bizim mühür bu artık."
+    },
+    "right": {
+      "label": "Yönetimden cevap iste",
+      "delta": [
+        6,
+        8,
+        0
+      ],
+      "reply": "Yönetim “sehven” demiş. Bizim odanın yeni adı Sehven.",
+      "relationship": 1,
+      "recall": "Sehven yazan kâğıdı çerçevelettik. Yarın kapıya asarız."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r19",
+    "episode": 19,
+    "owner": 19,
+    "against": 18,
+    "tag": "sir",
+    "title": "Küçük yazı",
+    "opening": {
+      "left": "Tayfun, kahvede yer var. Baş köşeye de afişi asarız.",
+      "right": "Taşınma sözleşmesinin arkasında senin imzan var. Önünü okumamışsın."
+    },
+    "left": {
+      "label": "İkisine ortak görev ver",
+      "delta": [
+        8,
+        -1,
+        10
+      ],
+      "reply": "İki kişilik masa bulduk. İlk defa fiyat konuşmadan oturduk.",
+      "relationship": -1,
+      "recall": "Tayfun masayı bulmuş. Ben kahveyi getirdim. Hesabı bu sefer sormadı."
+    },
+    "right": {
+      "label": "İsimleri afişten çıkar",
+      "delta": [
+        -5,
+        1,
+        -8
+      ],
+      "reply": "Afişte bir tek “bekleriz” kaldı. Kimin kimi beklediği meçhul.",
+      "relationship": 1,
+      "recall": "Adımızı afişten kazıdık. Yağmur yağınca yine çıkıyor."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r20",
+    "episode": 20,
+    "owner": 3,
+    "against": 13,
+    "tag": "ask",
+    "title": "Nakaratın sahibi",
+    "opening": {
+      "left": "Zuhal abla, odayı tuttuk ama eski sevgilin burada davul çalıyor.",
+      "right": "Hep birlikte söyledik. Adam mesaj atmış, “Şu pes giren kim?” diyor."
+    },
+    "left": {
+      "label": "İkisini konuştur",
+      "delta": [
+        5,
+        -2,
+        7
+      ],
+      "reply": "Konuşunca şarkı iki dakika kısaldı. Bir de o anlatsa single çıkacak.",
+      "relationship": -1,
+      "recall": "Şarkıyı söylemedik ama sonunu ikimiz de öğrendik."
+    },
+    "right": {
+      "label": "Remiksi satışa çıkar",
+      "delta": [
+        -4,
+        3,
+        -8
+      ],
+      "reply": "İlk telif payını adam aldı. Bu aşkın içinden muhasebe çıktı.",
+      "relationship": 1,
+      "recall": "Remiksin adı eski sevgili, geliri yeni sevgiliye gidiyor."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r21",
+    "episode": 21,
+    "owner": 22,
+    "against": 4,
+    "tag": "ask",
+    "title": "Gönüllü mesai",
+    "opening": {
+      "left": "Bora abi, adamı çalıştırmamak için tuttuğunuz kişiye çay da babam götürdü.",
+      "right": "Çizelgede babamın adını aradım. “Gönüllü” diye bir sütun varmış."
+    },
+    "left": {
+      "label": "Tarık’a izin ver",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Babam yanımda oturunca iki saat konuşmadık. Bu defa iyi geldi.",
+      "relationship": -1,
+      "recall": "Babam o gün dizi bitene kadar kalkmadı. Sonraki hafta da yanına geliyorum."
+    },
+    "right": {
+      "label": "Mesai ücretini oylat",
+      "delta": [
+        6,
+        0,
+        8
+      ],
+      "reply": "Çay dağıtan kişi ayağa kalkıp ilk kez kendi maaşına oy verdi.",
+      "relationship": 1,
+      "recall": "Fazla mesaiyi ilk kez defterde gördüm. Bir gün kasada da görürüz."
+    },
+    "returnAt": 22
+  },
+  {
+    "id": "r22",
+    "episode": 22,
+    "owner": 21,
+    "against": 22,
+    "tag": "sir",
+    "title": "Anahtar kimde?",
+    "opening": {
+      "left": "Doruk, dilekçenin altına tek ad yazdın. Altı kişinin anısını tek sütuna mı sığdıracağız?",
+      "right": "Kapının önünde kırk kişi var. Böyle giderse kilit tanık kürsüsüne çıkacak."
+    },
+    "left": {
+      "label": "Hep birlikte imzala",
+      "delta": [
+        -5,
+        1,
+        -8
+      ],
+      "reply": "Altına adını ilk yazan babası oldu. Kalemi bırakmadı, oğlunun yanına oturdu.",
+      "relationship": -1,
+      "recall": "Kalem son kişiye geldiğinde kâğıttan çok el sıkışılmıştı."
+    },
+    "right": {
+      "label": "Haberi Doruk’la aç",
+      "delta": [
+        8,
+        9,
+        -2
+      ],
+      "reply": "Gazetede fotoğrafı kocaman. Çocuk bu sabah derse arka kapıdan girmiş.",
+      "relationship": 1,
+      "recall": "Bir daha birinin adını bu kadar büyük yazmadan önce iki kez soracağım."
+    },
+    "returnAt": null
+  },
+  {
+    "id": "r23",
+    "episode": 23,
+    "owner": 2,
+    "against": 1,
+    "tag": "aile",
+    "title": "Katlar arası",
+    "opening": {
+      "left": "Meral, yemek gitti. Tarık geri gönderdiği kaplara hepimizin adını yazmış.",
+      "right": "Meral, yayında bütün apartman el sallıyor. Tarık ekrana girebilmek için dışarı çıktı."
+    },
+    "left": {
+      "label": "Hep beraber aşağı in",
+      "delta": [
+        8,
+        -2,
+        10
+      ],
+      "reply": "Asansöre altı kişi sığmadık. İki tur yaptık, buna değdi.",
+      "relationship": -1,
+      "recall": "Meral, dün iki kat indik ama ilk kez aynı yere vardık."
+    },
+    "right": {
+      "label": "Yayını salonda bitir",
+      "delta": [
+        -6,
+        1,
+        -9
+      ],
+      "reply": "Fotoğraf güzel. Tam ortasında yine koskoca bir boşluk var.",
+      "relationship": 1,
+      "recall": "Fotoğrafta herkes gülümsüyor. Eksik olanı saymazsan tabii."
+    },
+    "returnAt": 24
+  },
+  {
+    "id": "r24",
+    "episode": 24,
+    "owner": 8,
+    "against": 7,
+    "tag": "itibar",
+    "title": "Ayrı koltuklar",
+    "opening": {
+      "left": "İpek, bizim sokak adı tabelaya sığmadı. Son harfi tutmaya geldim.",
+      "right": "İpek, sponsor ayrıldığımızı bilmiyor. İki kişilik koltuk göndermiş."
+    },
+    "left": {
+      "label": "İki ayrı sandalye getir",
+      "delta": [
+        5,
+        0,
+        7
+      ],
+      "reply": "İlk defa aramızda bir koltuk mesafe var da aynı yere bakıyoruz.",
+      "relationship": -1,
+      "recall": "Koltukları ayırdık. İki insanı yan yana tutmanın en iyi yolu bazen bu."
+    },
+    "right": {
+      "label": "Birlikte oturun",
+      "delta": [
+        -4,
+        1,
+        -6
+      ],
+      "reply": "Dokuz yıl evlilikte paylaşamadığımız sessizliği iki dakikalık jenerik verdi.",
+      "relationship": 1,
+      "recall": "Jenerik bitti. Kimse televizyonu çıkarıp götürmek istemiyor."
+    },
+    "returnAt": null
+  }
+]
