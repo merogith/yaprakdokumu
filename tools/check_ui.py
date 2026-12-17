@@ -21,7 +21,7 @@ else:
  url='http://127.0.0.1:%s/yaprakdokumu/'%srv.server_port
 def monitor(page,errors):
  page.on('pageerror',lambda e: errors.append(str(e)))
- page.on('console',lambda msg: errors.append(msg.text) if msg.type=='error' else None)
+ page.on('console',lambda msg: errors.append((msg.location['url'],msg.text)) if msg.type=='error' else None)
  page.on('response',lambda res: errors.append((res.status,res.url)) if res.status>=400 else None)
 
 def assets(p):
@@ -74,8 +74,12 @@ with sync_playwright() as pw:
   monitor(p,errors)
   if width==390:
    assets(p)
-   p.goto(url+'app.webmanifest')
-   p.evaluate("""async ()=>{await caches.open('merogith-yaprakdokumu-eski');await caches.open('diger-uygulama')}""")
+   # Eski önbellekleri ilk belge yüklenirken, servis çalışanı kurulmadan önce aç.
+   p.add_init_script("""if(!sessionStorage.getItem('seeded')){
+    sessionStorage.setItem('seeded','1');
+    caches.open('merogith-yaprakdokumu-eski');
+    caches.open('diger-uygulama');
+   }""")
   assert p.goto(url).status==200
   p.wait_for_function('!!navigator.serviceWorker.controller')
   if width==390:installed(p)
@@ -103,8 +107,8 @@ with sync_playwright() as pw:
   assert '2. akşama' in p.locator('nav').inner_text()
   click();p.reload()
   assert 'Hesabı istemeden' in p.locator('article').inner_text()
-  print(width,'çevrimdışı, kayıt, ileri sarma, 2. akşam geçti')
   assert not errors,errors
+  print(width,'çevrimdışı, kayıt, ileri sarma, 2. akşam geçti')
   p.close()
  p=b.new_page(viewport={'width':320,'height':640},is_mobile=True,has_touch=True)
  errors=[]
