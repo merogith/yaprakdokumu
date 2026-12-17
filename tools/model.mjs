@@ -1,5 +1,10 @@
 // Saf denge modeli. Tarayıcı bağımlılığı, saat, gizli rastgelelik ve dosya erişimi yok.
-export function model({characters, episodes, personal, common, rules, bonds, retorts}) {
+export function model({characters, episodes, personal, common, rules, bonds, retorts},version=rules.version) {
+ const legacy=version===3;
+ if(!legacy&&version!==rules.version)throw Error('Bilinmeyen kural sürümü');
+ const acts=legacy?rules.acts.map((a,i)=>({...a,bonus:rules.legacyBonus[i]})):rules.acts;
+ const trustPerBond=legacy?0:rules.trustPerBond;
+ const maxReaction=legacy?9:rules.maxReaction;
  const people = Object.fromEntries(characters.map(p=>[p.id,p]));
  const key=(a,b)=>a<b?a+'-'+b:b+'-'+a;
  const entries=Object.fromEntries(bonds.map(row=>[key(row.a,row.b),row.value]));
@@ -13,14 +18,15 @@ export function model({characters, episodes, personal, common, rules, bonds, ret
  const skipCost=s=>[-10-(s.counts[draw(s).speaker]?5:0),-6,0];
  const clamp=(n,max=100)=>Math.min(max,Math.max(0,n));
  const add=(a,b)=>a.map((v,i)=>v+b[i]);
- const act=e=>rules.acts[Math.floor((e.id-1)/6)];
+ const act=e=>acts[Math.floor((e.id-1)/6)];
  function begin(e,seats,carry=[0,0,0],seed=1,history=[],ledger={},memory=[]) {
    if(seats.length!==6 || new Set(seats).size!==6 || e.cast.some(id=>!seats.includes(id))) throw Error('Geçersiz masa');
    const pairHeat=seats.reduce((s,id,i)=>s+bond(id,seats[(i+1)%6],ledger),0);
    const gap=Math.abs(seats.indexOf(e.focus)-seats.indexOf(disputes[e.id].owner));
    const interruptAt=gap===1||gap===5?2:3;
-   return {e,skipped:false,ledger:{...ledger},memory:[...memory],interruptAt,pairHeat,lastTag:null,seats:[...seats],seed:seed>>>0,history:[...history],counts:{},last:null,turn:0,
-     stats:add(add(act(e).start,carry),[2*pairHeat,0,0]).map(x=>clamp(x)),status:'open'};
+   const relief=legacy?0:rules.openingRelief[e.id]??0;
+   return {e,skipped:false,ledger:{...ledger},memory:[...memory],interruptAt,pairHeat,relief,lastTag:null,seats:[...seats],seed:seed>>>0,history:[...history],counts:{},last:null,turn:0,
+     stats:add(add(act(e).start,carry),[2*pairHeat-relief,0,0]).map(x=>clamp(x)),status:'open'};
  }
  function weights(s) {
    const silent=s.seats.filter(id=>!s.counts[id]).length;
@@ -75,12 +81,13 @@ export function model({characters, episodes, personal, common, rules, bonds, ret
      return {id,d,base,social,extra,value};
    });
    const raw=rows.reduce((n,r)=>n+r.value,0);
-   return {rows,raw,delta:[act(s.e).heat+clamp(raw+6,15)-6,p.trait==='tanik'&&tag==='sir'?3:0,p.trait==='hesap'&&tag==='para'?3:0]};
+   return {rows,raw,delta:[act(s.e).heat+clamp(raw+6,maxReaction+6)-6,p.trait==='tanik'&&tag==='sir'?3:0,p.trait==='hesap'&&tag==='para'?3:0]};
  }
  function play(s,side) {
    if(!['left','right'].includes(side)&&!(side==='skip'&&canSkip(s)))throw Error('Geçersiz seçim');
    const {speaker,card,seed}=draw(s), r=reaction(s,speaker,card.tag);
-   const change=side==='skip'?skipCost(s):add(add(card[side].delta,r.delta),s.turn===0?photoCost(s):[0,0,0]), stats=add(s.stats,change).map(x=>clamp(x)), turn=s.turn+1;
+   const extra=s.turn===0?photoCost(s):[0,-trustPerBond*(card[side]?.relationship??0),0];
+   const change=side==='skip'?skipCost(s):add(add(card[side].delta,r.delta),extra), stats=add(s.stats,change).map(x=>clamp(x)), turn=s.turn+1;
    const status=stats[0]>=100?'fight':stats[1]<=0?'walk':stats[2]<=0?'broke':turn===rules.turns?'won':'open';
    const carry=s.turn?s.carry:(card[side].delta[0]<0?[-5,0,0]:[3,card[side].delta[1]>3?5:0,card[side].delta[2]>3?5:0]);
    let ledger=s.ledger,memory=s.memory;
@@ -104,5 +111,5 @@ export function model({characters, episodes, personal, common, rules, bonds, ret
    const sum=Object.entries(ledger).reduce((a,[k,v])=>a+v-(entries[k]??0),0);
    return total>=56&&sum<=-4?'Perde yeniden açılıyor':total>=42&&sum<8?'Aynı saatte, haftaya':'Sessiz grup';
  }
- return {begin,weights,draw,reaction,play,people,act,bond,stars,advance,finale,revisit,pair,canSkip,skipCost,groupShot,photoCost};
+ return {version,trustPerBond,begin,weights,draw,reaction,play,people,act,bond,stars,advance,finale,revisit,pair,canSkip,skipCost,groupShot,photoCost};
 }

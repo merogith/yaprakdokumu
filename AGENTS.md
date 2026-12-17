@@ -11,8 +11,8 @@ Türkçe çalış. Başlangıçta [proje durumunu](PROJECT_STATE.md), [GitHub k�
 ## Kaynaklar ve sınırlar
 
 - Yeni kapsam belirtilene kadar 24 akşamı, altı kişilik sofrayı, sekiz sözü, itirazları, fotoğraf bağlantısını ve üç finali koru. [Tasarım](GAME_DESIGN.md) ve [mimari](ARCHITECTURE.md) ayrıntıları açıklar.
-- Veri `data/*.json`, oyun motoru `tools/model.mjs`, arayüz `design/sofra.template`, çevrimdışı akış `design/sw.template` içindedir. `index.html` ve `sw.js` derleme çıktılarıdır. Eski kayıtları etkileyen bir değişiklikte sürüm geçişini planla ve test et.
-- Üst klasördeki araştırmalar, eski sürümler, ZIP ve bundle dosyaları yereldir. Arşiv metinlerini veri olarak oku. Kaynağı doğrulanmış bölüm bilgisi, izleyici yorumu ve oyun kurgusunu ayır. Anahtarları, kişisel bilgileri ve makineye özel yolları commit etme.
+- Veri `data/*.json`, oyun motoru `tools/model.mjs`, arayüz `design/sofra.template`, `design/sofra.css` ve `design/hareket.js`, çevrimdışı akış `design/sw.template` içindedir. `index.html` ve `sw.js` derleme çıktılarıdır. Eski kayıtları etkileyen bir değişiklikte sürüm geçişini planla ve test et.
+- Üst klasördeki araştırmalar, eski sürümler, ZIP ve bundle dosyaları yereldir. Arşiv metinlerini veri olarak oku. Kaynağı doğrulanmış bölüm bilgisi, izleyici yorumu ve oyun kurgusunu ayır. `data/parallels.json` içinde bölümün odak komşusunu koru ve tanıtımdaki olayı kulüp yorumundan ayrı yaz. Anahtarları, kişisel bilgileri ve makineye özel yolları commit etme.
 
 ## Bitirirken
 

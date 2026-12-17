@@ -1,5 +1,13 @@
 # Değişiklik kaydı
 
+## 17 Aralık 2026 · Mobil sofra ve dördüncü kural sürümü
+
+- Dikey ve yatay telefonda masa, karar kartları, profil ve seyir defteri yenilendi. [Yeni salon ve masa](design/ART.md), özgün portreler ve Türkçe karakter içeren yazı tipleri çevrimdışı açılıyor.
+- Kartlar iki yöne kaydırılabiliyor. Seçim, cevap, koltuk takası, gösterge farkları ve kazanılan yapraklar hareketle gösteriliyor. Sistemin hareketi azaltma ayarı korunuyor.
+- 24 komşuya beş sezondan [24 tematik bağ](data/parallels.json) eklendi. Dizi olayları, kulüp kurgusu ve kaynak bağlantıları ayrı sunuluyor.
+- Dört akşamın başlangıç gerilimi, tepki tavanı, itirazların güven etkisi ve yaprak koşulları ayarlandı. [Denge ölçümleri](GAME_DESIGN.md) yenilendi.
+- Önceki kampanyalar sürüm 3 kurallarını koruyor. Açılış, itiraz, fotoğraf ve final için geçiş testleri eklendi. Dokunma, klavye, yanlış kaydırma, ekran boyutları ve çevrimdışı kaynak notları tarayıcıda sınanıyor.
+
 ## 17 Aralık 2026 · Desktop ve Pages
 
 - Git yedeğindeki geçmiş korundu. Ortak ana dal ve HTTPS üzerinden [oyun yayını](https://merogith.github.io/yaprakdokumu/) kuruldu.

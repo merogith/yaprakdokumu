@@ -6,10 +6,11 @@ Tarayıcıdaki tek oyunculu oyun için sunucu, hesap veya npm paketi gerekmez. N
 
 | Dosya | Sorumluluk |
 | --- | --- |
-| [tools/load.mjs](tools/load.mjs) | Yedi JSON dosyasını okur ve modeli oluşturur. |
+| [tools/load.mjs](tools/load.mjs) | Sekiz JSON dosyasını okur ve modeli oluşturur. |
 | [tools/model.mjs](tools/model.mjs) | Durum geçişlerini, söz sırasını, masa tepkisini, hafızayı ve finali hesaplar. |
-| [design/sofra.template](design/sofra.template) | Yerleşim, stiller, kartlar, diyaloglar ve tarayıcı kaydı. |
-| [tools/preview.mjs](tools/preview.mjs) | Veri, model ve dört WebP portre dosyasını tek HTML içinde birleştirir. Servis çalışanını da üretir. |
+| [design/sofra.template](design/sofra.template) | Yerleşim, kartlar, diyaloglar ve tarayıcı kaydı. |
+| [sofra.css](design/sofra.css) ve [hareket.js](design/hareket.js) | Telefon, yatay ekran ve masaüstü düzenleri. Kartı sürükleme, koltuk takası, göstergeler ve hareketi azaltma tercihi. |
+| [tools/preview.mjs](tools/preview.mjs) | Veri, model, arayüz, dört portre grubu, [mekân, simgeler, WOFF2 dosyaları ve lisansları](design/ART.md) tek HTML içinde birleştirir. Servis çalışanını da üretir. |
 | [design/sw.template](design/sw.template) | Kurulum, önbellek temizliği ve ağ kesintisindeki yanıtlar. |
 | [tools/output.mjs](tools/output.mjs) | Normal çalıştırmada çıktı yazar. `--check` ile değişiklik yapmadan baytların güncel olduğunu denetler. |
 | [tools/sync.mjs](tools/sync.mjs) | Git geçmişini, hesabı ve hedefi kontrol eder. Eşitleme ve Pages ayarlarını yönetir. |
@@ -23,10 +24,11 @@ Tarayıcıdaki tek oyunculu oyun için sunucu, hesap veya npm paketi gerekmez. N
 | --- | --- |
 | [characters](data/characters.json) | `id` 1–24, `name`, `age`, `role`, `bio`, `portrait`, `motive`, `aside`, `signature`. `talk`, `temper`, `tact`, `insistence` 1–5. Konular `likes`, `hates` ve `trigger`. Özellik `trait`, etiketi `traitName`. |
 | [episodes](data/episodes.json) | `id` akşam sırası, `tv` dizi bölümü. `cast` altı ayrı kişi içerir. `focus` ilk konuşmacı, `intro` hazırlık, `outro` kapanış, `source` bölüm adresidir. Açılış seçeneğinde ek olarak `echo` vardır. |
+| [parallels](data/parallels.json) | `tv` ve `focus` ile aynı akşama bağlanır. `season`, `character`, `theme`, `event` ve `parallel` alanları içerir. `event` dizi notudur. `parallel` kulübün kurgusudur. |
 | [personal](data/personal.json) ve [common](data/common.json) | Kartta `id`, `tag`, `title`, `quote`, `left` ve `right` bulunur. Kişisel kartta `owner` gerekir. Her seçenekte `label`, `reply` ve sırasıyla gerilim, güven, kasa değişimlerini veren üç tam sayılı `delta` dizisi vardır. |
 | [retorts](data/retorts.json) | `episode`, `owner`, `against`, `opening.left/right`, `returnAt`. Seçenekte ayrıca `relationship` ve `recall` bulunur. Sonraki karşılaşma yoksa `returnAt` boş değerdir. |
 | [bonds](data/bonds.json) | Sırasız `a` ve `b` çifti, başlangıç `value` değeri ve `why` açıklaması. Kayıtsız çiftin başlangıcı sıfırdır. |
-| [rules](data/rules.json) | `turns`, `acts`, `tags`, `traits`, `insistenceRate` ve `relationCap`. Kural sürümü ile tarayıcı kayıt anahtarının sürümü ayrıdır. |
+| [rules](data/rules.json) | `turns`, `acts`, `tags`, `traits`, `insistenceRate`, `relationCap`, `openingRelief`, `maxReaction`, `trustPerBond` ve eski eşikler için `legacyBonus`. Kural sürümü ile tarayıcı kayıt anahtarının sürümü ayrıdır. |
 
 Kimlikler portre konumunu, açılış sırasını ve eski kayıtların anlamını belirler. Dizileri yeniden sıralamadan önce eski kararların aynı sonucu verdiğini denetle.
 
@@ -34,7 +36,9 @@ Kimlikler portre konumunu, açılış sırasını ve eski kayıtların anlamın�
 
 `begin` masayı kurar. `draw` yarı rastgele seçimi, `play` kararın yeni durumunu döndürür. Aynı masa, başlangıç sayısı ve kararlar aynı sonucu üretir. `advance` başarılı akşamdan sonraki akşama etkileri, kart geçmişini, ilişki değişikliklerini ve hatıraları taşır. Ekran sırası `seat → card → reply → card/end` biçimindedir.
 
-`localStorage` anahtarı `carsamba.kulup.1` altında önceki başarılı akşamlar için `journal`, güncel `seats`, `picks` ve `phase` saklanır. Göstergeler, yapraklar ve ilişkiler kararlar yeniden oynatılarak kurulur. Geçersiz veri önce `carsamba.kulup.1.backup.<zaman>` anahtarına kopyalanır. Kopyalama başarısız olursa o sekmede kayıt yazımı kapanır. Kayıt biçimi veya karar anlamları değişecekse geçiş kodu ve eski kayıtla test ekle.
+`model(data, version)` varsayılan olarak sürüm 4 kullanır. `version` alanı olmayan kayıt, ilk akşamın koltuk seçimini geçmişse sürüm 3 ile oynatılır. Bu sürümde eski yaprak eşikleri, +9 tepki tavanı ve eski güven hesabı korunur. Yeni kampanyaya geçildiğinde model güncellenir. [Eski kayıt örneği](tools/fixtures/v3.json), ilk sürümün otomatik final yolundan üretilmiştir.
+
+`localStorage` anahtarı `carsamba.kulup.1` altında önceki başarılı akşamlar için `journal`, kural sürümü `version`, güncel `seats`, `picks` ve `phase` saklanır. Göstergeler, yapraklar ve ilişkiler kararlar yeniden oynatılarak kurulur. Geçersiz veri önce `carsamba.kulup.1.backup.<zaman>` anahtarına kopyalanır. Kopyalama başarısız olursa o sekmede kayıt yazımı kapanır. Kayıt biçimi veya karar anlamları değişecekse geçiş kodu ve eski kayıtla test ekle.
 
 ## Çevrimdışı çalışma
 

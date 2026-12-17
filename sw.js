@@ -1,5 +1,5 @@
 const prefix='merogith-yaprakdokumu-';
-const cacheName=prefix+'48778e496edae9ca';
+const cacheName=prefix+'77a475a984d81396';
 const assets=['./','./index.html','./app.webmanifest','./simge192.png','./simge512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(
  assets.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'}))

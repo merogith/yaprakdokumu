@@ -4,8 +4,8 @@
 | --- | --- | --- |
 | 1 | Android Chrome ve iPhone Safari’de gerçek cihaz testi | Ana ekran simgesinden uçak modunda açılır. Bir karar, uygulama kapatılıp açıldıktan sonra aynı ekrana döner. |
 | 2 | İlk akşamı yeni oyuncularla deneme | Yardımsız koltuk takası, itiraz sırasının anlaşılması ve ilk gece sonucu için gözlem notları tutulur. |
-| 3 | Erişilebilirlik kontrolü | Klavye odağı, ekran okuyucuyla kart duyurusu, yüksek metin boyutu ve tek elle erişim denenir. |
-| 4 | Eski kayıt örnekleriyle geçiş testi | Geçerli bir önceki sürümün açılış, itiraz, fotoğraf ve final kayıtları aynı sonucu verir. |
-| 5 | Kodu sadeleştirme | Arayüzdeki sabit tur ve akşam sayıları, tetikleyici yüzdesi ve itiraz sırası modelden okunur. Aynı kayıtların tur ve seçenekleri değişmez. |
+| 3 | Erişilebilirlik kontrolü | Ekran okuyucuyla kart duyurusu, yüksek metin boyutu ve tek elle erişim gerçek cihazda denenir. |
+| 4 | Zorluk eğrisini oyuncularla doğrulama | Özellikle 13. ve 19. akşamlarda ilk deneme, tekrar sayısı ve kullanılan kumanda tercihleri gözlenir. |
+| 5 | Tasarım kitabının yeni baskısı | İlk sürümün PDF dosyası korunur. Yeni baskıda değişen yaprak koşulları, mobil ekranlar ve eşleşmeler yer alır. |
 
 Önce [proje durumunu](PROJECT_STATE.md) ve açık Git değişikliklerini kontrol et. Tamamlanan işleri [değişiklik kaydına](CHANGELOG.md) taşı.

@@ -2,6 +2,14 @@ import {data,game as g} from './load.mjs';
 import assert from 'node:assert/strict';
 import {output} from './output.mjs';
 const {episodes:E,characters:P,bonds:B,rules:R,common:C,personal:H,retorts:X}=data;
+const parallels=data.parallels;
+assert.equal(parallels?.length,24,'24 bölümün dizi bağı eksiksiz olmalı');
+assert.equal(R.version,4);assert.equal(R.trustPerBond,2);assert.equal(R.maxReaction,8);
+assert.deepEqual(new Set(parallels.map(p=>p.season)),new Set([1,2,3,4,5]));
+for(const e of E){
+ const note=parallels.find(p=>p.tv===e.tv);
+ assert(note&&note.focus===e.focus&&note.event&&note.theme&&note.character&&note.parallel.includes(g.people[e.focus].name),'Eksik bölüm bağı '+e.id);
+}
 const unique=a=>new Set(a).size===a.length, tags=Object.keys(R.tags);
 assert.equal(P.length,24);assert.equal(E.length,24);assert.equal(C.length,72);assert.equal(H.length,72);assert.equal(X.length,24);
 assert(unique(E.map(e=>e.focus)));assert(unique(X.map(x=>x.owner)));assert(unique(B.map(b=>[b.a,b.b].sort().join(','))));
@@ -36,6 +44,8 @@ E.forEach((e,i)=>{
     for(const z of ['left','right']){
       let r=g.play(t,z);assert.equal(r.memory.length,1);assert.equal(r.memory[0].after,g.bond(x.owner,e.focus)+x[z].relationship);assert.deepEqual(t.ledger,{});
       assert.equal(g.bond(x.owner,e.focus,r.ledger),r.memory[0].after);
+      const trust=t.stats[1]+x[z].delta[1]+g.reaction(t,x.owner,x.tag).delta[1]-2*x[z].relationship;
+      assert.equal(r.stats[1],Math.max(0,Math.min(100,trust)));
     }
   }
  }
@@ -82,6 +92,10 @@ for(const m of remembered)assert.deepEqual(m,samples.find(s=>s.memory.id===m.id)
 console.log(P.length,'konuşmacı,',B.length,'bağ,',ids.length,'kart,',ids.length*2,'karar,',remembered.length,'geri dönüş');
 const totals=R.acts.map((_,j)=>Object.fromEntries(['random','low','high','smart','three'].map(k=>[k,Number((rows.slice(j*6,j*6+6).reduce((a,b)=>a+b[k],0)*100/(6*N)).toFixed(1))])));
 console.log({totals,ends,retries,recalls});
+assert(rows[18].random>=Math.ceil(N*.40),'19. akşamdaki ani zorluk artışını incele');
+assert(totals[3].random>58&&totals[3].random<75,'Son perde dengesi');
+assert(totals.every((v,i)=>v.low>v.high&&(!i||v.random<totals[i-1].random)));
+assert(ends['Aynı saatte, haftaya']>=N*.35&&ends['Sessiz grup']>=N*.20);
 for (const [k,v] of Object.entries({samples,report:{N,totals,rows,ends,retries,recalls}}))output(new URL('../docs/'+k+'.json',import.meta.url),JSON.stringify(v,null,2));
 // Final koşullarına salt puan dengelemenin ötesinde ulaşılabilir mi?
 const proofs={};

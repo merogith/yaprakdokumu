@@ -63,13 +63,22 @@ def installed(p):
   }))
  }""")
  assert sizes==[[192,192],[512,512]]+[[900,600]]*4,sizes
+ assert p.evaluate("""async()=>{
+  await document.fonts.ready
+  const art=await Promise.all(['.salon','.wood'].map(async sel=>{
+   const img=new Image()
+   img.src=getComputedStyle(document.querySelector(sel)).backgroundImage.slice(5,-2)
+   await img.decode();return img.naturalWidth>1000
+  }))
+  return art.every(Boolean)&&['Fraunces','Nunito'].every(f=>[...document.fonts].some(t=>t.family===f&&t.status==='loaded'))
+ }""")
  print('Dört portre görseli, simgeler ve sürüme özel önbellek doğrulandı.',caches[0])
 
 with sync_playwright() as pw:
  chromium=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium') or shutil.which('chromium-browser')
  b=pw.chromium.launch(executable_path=chromium)
- for width,height in [(390,844),(1280,820),(320,620)]:
-  p=b.new_page(viewport={'width':width,'height':height})
+ for width,height in [(390,844),(1280,820),(320,620),(375,667),(844,390)]:
+  p=b.new_page(viewport={'width':width,'height':height},is_mobile=width!=1280,has_touch=width!=1280)
   errors=[];p.set_default_timeout(30000 if args.live else 8000)
   monitor(p,errors)
   if width==390:
@@ -82,23 +91,69 @@ with sync_playwright() as pw:
    }""")
   assert p.goto(url).status==200
   p.wait_for_function('!!navigator.serviceWorker.controller')
+  assert p.locator('.episode').count()==1,'Masanın bölüm bağı eksik'
   if width==390:installed(p)
   assert len(p.locator('.seat').all())==6
   assert '3. sözde' in p.locator('article').inner_text()
+  assert p.evaluate('document.documentElement.scrollWidth')==width
+  def visible_controls():
+   p.wait_for_function('document.getAnimations().length===0')
+   p.evaluate('window.scrollTo(0,0)')
+   assert p.evaluate("""()=> {
+    const rect=sel=>document.querySelector(sel).getBoundingClientRect();
+    return rect('nav').bottom<=innerHeight+1&&[...document.querySelectorAll('.seat .face')].every(x=>x.offsetWidth>=48)
+     &&rect('.row .seat:nth-child(2)').bottom+2<=rect('.episode strong').top
+     &&rect('.row:last-child .seat:nth-child(2)').top>=rect('.episode span').bottom+2
+   }"""),(width,p.evaluate('phase'),'Karar ya da bölüm bilgisi tam görünmüyor')
+  visible_controls()
+  p.locator('.episode').click()
+  assert 'Ali Rıza' not in p.locator('dialog').inner_text()
+  p.locator('dialog summary').click()
+  assert 'Ali Rıza' in p.locator('dialog').inner_text() and 'Tarık' in p.locator('dialog').inner_text()
+  p.locator('dialog button').click()
   if args.screenshots and width==1280:p.screenshot(path='docs/masa.png',full_page=True)
   p.locator('.seat').nth(3).click()
   p.locator('.seat').nth(4).click()
   assert '2. sözde' in p.locator('article').inner_text()
-  p.locator('article button').click();assert 'Tarık' in p.locator('dialog').inner_text();p.locator('dialog button').click()
+  p.locator('article button').click();assert 'Tarık' in p.locator('dialog').inner_text()
+  p.locator('dialog summary').click();assert 'Ali Rıza' in p.locator('dialog').inner_text();p.locator('dialog button').click()
   p.locator('header button').first.click();assert 'Kanal D' in p.locator('dialog').inner_text();p.locator('dialog button').click()
+  visible_controls()
   if args.screenshots and width==390:p.screenshot(path='docs/telefon.png',full_page=True)
   def click(i=0):p.locator('nav button').nth(i).click()
-  click();click();click()
+  if width==320:p.emulate_media(reduced_motion='reduce')
+  p.evaluate("""document.addEventListener('click',()=>window.moved=document.querySelector('article').getAnimations().length>0,{once:true})""")
+  if width in [1280,320]:p.locator('nav button').press('Enter')
+  else:p.locator('nav button').tap()
+  moved=p.evaluate('window.moved')
+  assert moved==(width!=320)
+  visible_controls()
+  if width in [1280,320]:assert p.evaluate('document.activeElement===document.querySelector("nav button")')
+  if width==390:
+   box=p.locator('article').bounding_box()
+   x,y=box['x']+box['width']/2,box['y']+box['height']/2
+   for dx,dy in [(35,0),(75,100)]:
+    p.mouse.move(x,y);p.mouse.down();p.mouse.move(x+dx,y+dy,steps=6);p.mouse.up()
+    assert p.evaluate('picks')==[],'Kısa veya dikey hareket seçim yaptı'
+   p.mouse.move(x,y);p.mouse.down();p.mouse.move(x-110,y,steps=6);p.mouse.up()
+   assert p.evaluate('picks')==['left']
+  else:click()
+  click()
   p.context.set_offline(True);p.reload()
   assert 'Usta ekranı' in p.locator('article').inner_text()
-  if args.screenshots and width==390:p.screenshot(path='docs/itiraz.png',full_page=True)
+  if args.screenshots and width==390:
+   p.evaluate('document.fonts.ready')
+   p.screenshot(path='docs/itiraz.png',full_page=True)
   assert p.evaluate('document.documentElement.scrollWidth')==width
-  click();click()
+  if width==390:
+   box=p.locator('article').bounding_box()
+   x,y=box['x']+box['width']/2,box['y']+box['height']/2
+   p.mouse.move(x,y);p.mouse.down();p.mouse.move(x+105,y,steps=6)
+   assert p.locator('nav .picked').count()==1
+   p.mouse.up()
+   assert p.evaluate('picks')==['left','right']
+  else:click()
+  click()
   p.locator('.remote').click()
   assert 'İleri sardın' in p.locator('article').inner_text()
   p.reload();click()
@@ -121,21 +176,31 @@ with sync_playwright() as pw:
  def tap(sel,i=0):p.locator(sel).nth(i).dispatch_event('click')
  def check():
   assert p.evaluate('document.documentElement.scrollWidth')==320
+  assert p.evaluate("phase!=='card'||document.querySelector('nav').getBoundingClientRect().bottom<=innerHeight+1")
  for week in plan['path']:
   if week['id'] in [14,23,24]:p.reload()
   for i,val in enumerate(week['seats']):
    order=p.evaluate('seats')
    if order[i]!=val:tap('.seat',order.index(val));tap('.seat',i)
   assert p.evaluate('seats')==week['seats']
+  if week['id']==14:
+   assert p.locator('.revisit').is_visible()
+   tap('.revisit');assert p.locator('dialog .rem').count()==2
+   tap('dialog button')
   if week['id']==23:
    assert 'fotoğrafı' in p.locator('article').inner_text()
   check();tap('nav button')
   for k in week['picks']:
    check();tap('nav button',int(k=='right'));check();tap('nav button')
   assert 'YAPRAK' in p.locator('article').inner_text()
+  assert p.locator('.awards .earned').count()==p.evaluate('g.stars(s)')
   if week['id']!=24:tap('nav button')
  assert 'Perde yeniden açılıyor' in p.locator('article').inner_text()
  tap('header button');assert p.locator('.entry').count()==24
+ assert p.locator('.entry details').count()==24
+ assert p.locator('.entry details').first.locator('summary').inner_text()
+ p.locator('.entry summary').first.click()
+ assert 'temiz bir isim' in p.locator('dialog').inner_text()
  assert p.locator('.entry .rem').count()==24
  assert p.locator('dialog a').count()==24
  tap('dialog button');assert not errors,errors

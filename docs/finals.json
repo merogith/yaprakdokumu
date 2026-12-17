@@ -281,11 +281,11 @@
           "right",
           "left",
           "left",
+          "right",
           "left",
-          "left",
-          "left",
-          "left",
-          "right"
+          "right",
+          "right",
+          "left"
         ]
       },
       {
@@ -414,10 +414,10 @@
           "left",
           "left",
           "left",
-          "right",
-          "right",
           "left",
-          "left"
+          "left",
+          "left",
+          "right"
         ]
       },
       {
@@ -438,8 +438,8 @@
           "right",
           "right",
           "left",
-          "left",
-          "left"
+          "right",
+          "right"
         ]
       },
       {
@@ -527,13 +527,13 @@
           "left",
           "left",
           "left",
-          "right"
+          "left"
         ]
       }
     ]
   },
   "Sessiz grup": {
-    "stars": 64,
+    "stars": 62,
     "path": [
       {
         "id": 1,
@@ -684,8 +684,8 @@
           "left",
           "left",
           "right",
-          "left",
           "right",
+          "left",
           "right"
         ]
       },
@@ -814,11 +814,11 @@
           "right",
           "left",
           "left",
-          "left",
+          "right",
           "left",
           "right",
           "right",
-          "right"
+          "left"
         ]
       },
       {
@@ -944,11 +944,11 @@
         ],
         "picks": [
           "right",
-          "left",
+          "right",
+          "right",
+          "right",
           "right",
           "left",
-          "left",
-          "right",
           "left",
           "left"
         ]
@@ -969,8 +969,8 @@
           "left",
           "left",
           "right",
-          "right",
           "left",
+          "right",
           "right",
           "left"
         ]
@@ -1057,16 +1057,16 @@
           "left",
           "left",
           "left",
-          "left",
-          "left",
           "right",
+          "left",
+          "left",
           "left"
         ]
       }
     ]
   },
   "Aynı saatte, haftaya": {
-    "stars": 64,
+    "stars": 61,
     "path": [
       {
         "id": 1,
@@ -1148,8 +1148,8 @@
         "picks": [
           "right",
           "right",
-          "left",
-          "left",
+          "right",
+          "right",
           "left",
           "left",
           "right",
@@ -1217,8 +1217,8 @@
           "left",
           "left",
           "right",
-          "left",
           "right",
+          "left",
           "right"
         ]
       },
@@ -1347,11 +1347,11 @@
           "right",
           "left",
           "left",
-          "left",
+          "right",
           "left",
           "right",
           "right",
-          "right"
+          "left"
         ]
       },
       {
@@ -1477,13 +1477,13 @@
         ],
         "picks": [
           "right",
-          "left",
-          "left",
+          "right",
+          "right",
+          "right",
           "right",
           "left",
           "left",
-          "left",
-          "right"
+          "left"
         ]
       },
       {
@@ -1502,8 +1502,8 @@
           "left",
           "left",
           "right",
-          "right",
           "left",
+          "right",
           "right",
           "left"
         ]
@@ -1590,9 +1590,9 @@
           "left",
           "left",
           "left",
-          "left",
-          "left",
           "right",
+          "left",
+          "left",
           "left"
         ]
       }

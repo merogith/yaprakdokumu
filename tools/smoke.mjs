@@ -23,6 +23,32 @@ for(const sample of samples){
 assert.equal(e.id,1);assert.equal(total,0);
 `,context);console.log('Takas, itiraz, geri alma ve 24 akşamın tamamı doğru.');
 const proofs=JSON.parse(fs.readFileSync(new URL('../docs/finals.json',import.meta.url)));
+{
+ const key='carsamba.kulup.1',raw=fs.readFileSync(new URL('./fixtures/v3.json',import.meta.url),'utf8');
+ const store=new Map([[key,raw]]),v3=JSON.parse(raw);
+ const localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
+ // İlk sürümde aynı kayıt kesitleri yeniden oynatılarak alınan gösterge ve yaprak değerleri.
+ for(const [week,n,phase,stats,leaves] of [
+  [1,0,'card',[6,52,48],0],[14,2,'reply',[47,48,52],38],
+  [23,0,'seat',[31,47,38],61],[23,1,'reply',[45,42,46],61]
+ ]){
+  const {seats,picks}=v3.journal[week-1];
+  store.set(key,JSON.stringify({journal:v3.journal.slice(0,week-1),seats,picks:picks.slice(0,n),phase}));
+  const page=vm.createContext({document,navigator:{},localStorage});
+  vm.runInContext(js,page);
+  const replay=vm.runInContext('JSON.stringify([e.id,phase,g.version,s.stats,total])',page);
+  assert.deepEqual(JSON.parse(replay),[week,phase,3,stats,leaves]);
+ }
+ store.set(key,raw);
+ const cx=vm.createContext({document,navigator:{},localStorage,assert});
+ vm.runInContext(js,cx);
+ vm.runInContext("assert.equal(phase,'end');assert.equal(total+g.stars(s),66);assert($('article').innerHTML.includes('Perde yeniden açılıyor'))",cx);
+ assert.equal(JSON.parse(store.get(key)).version,3);
+ vm.runInContext("advance()",cx);
+ assert.equal(JSON.parse(store.get(key)).version,4);
+ assert.equal(store.size,1);
+ console.log('Eski açılış, itiraz, fotoğraf ve 66 yapraklı final korundu. Yeni kampanya güncel kurallarla açıldı.');
+}
 for(const full of [false,true]){
  const key='carsamba.kulup.1',raw='{"journal":[',store=new Map([[key,raw]]);
  const localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>{

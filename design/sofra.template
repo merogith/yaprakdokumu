@@ -1,58 +1,45 @@
-<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Çarşamba Sofrası · Yaprak Dökümü izleme kulübü</title>
-<meta name="theme-color" content="#301b1e"><link rel="manifest" href="./app.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="./simge192.png"><link rel="apple-touch-icon" href="./simge192.png"><style>
-*{box-sizing:border-box} :root{--ink:#361834;--gold:#ffca74;--paper:#fff1d2;--red:#ff8370;--mint:#89e1c4}
-body{margin:0;color:var(--paper);font:15px Arial,sans-serif;background:radial-gradient(ellipse at 50% 30%,#7d293d88,transparent 58%),repeating-linear-gradient(90deg,#32132a,#32132a 18px,#38152f 18px,#38152f 36px);min-height:100svh}
-button{color:inherit;background:none;border:none;cursor:pointer;font:inherit;touch-action:manipulation;transition:transform .15s}button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid #fff;outline-offset:3px}button:hover{filter:brightness(1.09)}
-main{margin:auto;max-width:466px;padding:13px 15px 20px;text-align:center}header,section,.spread{display:flex;align-items:center;justify-content:space-between}
-header{margin-bottom:14px}h1,h2,p{margin:0}h1{font:bold italic 26px Georgia,serif;letter-spacing:-1px}h1:before{content:'✦';font-size:20px;margin-right:8px;color:var(--gold)}.meta{font-size:10px;font-weight:800;letter-spacing:1.55px;color:var(--gold)}header button{height:44px;padding:0 10px;font-weight:bold;letter-spacing:1px;color:var(--gold);font-size:12px}
-section{gap:14px;margin:0 5px}section div{flex:1;text-align:left;font-size:13px}section b{float:right;font-variant-numeric:tabular-nums}section i{display:block;height:7px;border-radius:20px;background:#1f0f24;overflow:hidden;margin-top:6px}section u{display:block;height:100%;border-radius:8px}
-.scene{height:clamp(246px,36svh,310px);position:relative;margin:15px auto 16px}.table{position:absolute;inset:15% 2%;background:repeating-linear-gradient(45deg,#ffffff06,#ffffff06 1px,transparent 1px,transparent 6px),radial-gradient(#217563,#10473f);box-shadow:0 0 0 4px #983f2e,0 0 0 6px #54212d,0 10px 0 5px #280f22,0 20px 20px #1a09188f;border:3px solid #ebac60;border-radius:40% / 49%;display:flex;align-items:center;justify-content:center;flex-direction:column}
-.table:before{content:'';position:absolute;inset:8px;border:1px dashed #e2bd7377;border-radius:inherit}.table strong{font:italic bold 19px Georgia,serif;position:relative}.table .meta{margin-top:5px}
-.row{position:absolute;display:flex;justify-content:space-between;width:100%;padding:0 7%}.row:last-child{bottom:0;flex-direction:row-reverse}.seat{padding:0;width:29%;position:relative;display:flex;flex-direction:column;align-items:center}.seat:not(:nth-child(2)){top:18px}.row:last-child .seat:not(:nth-child(2)){top:-18px}
-.face{display:block;width:min(100%,9.9svh,86px);aspect-ratio:1;border:3px solid #ffdfa3;border-radius:50%;background-size:300% 200%;background-origin:border-box;box-shadow:0 3px 0 2px var(--ink),0 6px 10px #170e1d88}
-.seat span{margin-top:-9px;color:var(--paper);background:var(--ink);border:1px solid #facc89a1;font-size:13px;font-weight:bold;border-radius:20px;padding:3px 11px;min-width:65px;white-space:nowrap;position:relative}
-.seat.hot .face{box-shadow:0 0 0 4px #ffae46,0 0 18px #ffb346bd}.hot span{background:var(--gold);color:var(--ink)}
-.seat em{position:absolute;top:3px;right:-5px;color:#351933;background:#ff9588;border-radius:50%;padding:5px 0;font:800 13px Arial;width:26px;border:1px solid #452036}.seat em.good{background:var(--mint)}
-article{color:var(--ink);background:var(--paper);position:relative;border-radius:17px;padding:17px 15px 13px;box-shadow:0 4px #bb693d,0 9px #2510248f;margin:6px 1px 14px;min-height:144px;isolation:isolate}
-article:before{content:'';position:absolute;inset:5px;border:1px solid #c492635e;pointer-events:none;border-radius:13px}
-article .meta{color:#963d39;margin:0 2px;letter-spacing:1.05px}h2{font:bold 23px Georgia,serif;line-height:1.08;margin:10px 0 6px}article p{font:19px/1.26 Georgia,serif;margin:10px auto 3px;max-width:375px}
-article small{font-size:13px;line-height:1.4;margin-top:8px;display:block;color:#713746}article button{text-decoration:underline;font:bold 13px Arial;color:#763248;padding:10px 6px 6px;min-height:40px}
-nav{display:flex;gap:10px}nav button{flex:1;background:var(--gold);padding:11px 6px;border-radius:13px;box-shadow:0 4px 0 #ac603b;color:var(--ink);font-weight:bold;font-size:16px;min-height:52px}nav button:nth-child(2){background:#95e0c3;box-shadow:0 4px 0 #448e7e}nav b{display:flex;align-items:center;justify-content:center;min-height:38px;line-height:1.16}nav small{display:block;font:700 12px Arial;margin-top:5px;line-height:1.4}
-footer{padding:16px 2px 0;color:#e2afaf;font-size:12px;line-height:1.4}dialog{border:none;background:var(--paper);color:var(--ink);border-radius:18px;width:min(90%,400px);font-size:16px;line-height:1.5}dialog::backdrop{background:#1b081eac}dialog button{font-weight:bold;background:var(--ink);color:var(--paper);width:100%;border-radius:10px;margin-top:12px;height:46px}
-@media(max-height:705px){main{padding-top:2px}.scene{margin:8px auto;height:220px}article p{font-size:17px}header{margin-bottom:6px}.face{width:63px}.seat span{font-size:12px}.table strong{font-size:16px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-
-nav small{display:flex;justify-content:space-evenly;gap:2px;margin:9px 0 2px;padding-top:7px;border-top:1px solid #35193330;font-size:11px}
-nav small span{display:grid;gap:2px}nav strong{font-size:15px}
-@media(max-width:365px){h1{font-size:21px}header button{font-size:10px;padding:0 2px}.table .meta{font-size:9px}.seat em{right:0}}
+<meta name="theme-color" content="#160f1c">
+<meta name="description" content="Altı komşu, sekiz söz, tek kumanda. Çarşamba Sofrası’nda 24 akşam boyunca izleme kulübünü bir arada tut.">
+<link rel="manifest" href="./app.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./simge192.png">
+<link rel="apple-touch-icon" href="./simge192.png">
+<style>
+STYLE
 PORTRAITS
-.rem{background:#ffde9a59;padding:7px;border-radius:8px;font-size:13px;line-height:1.35;margin:5px 0}
-.note{display:block;color:#ffdd9b;margin-top:8px}
-nav strong{font-size:14px}nav button{line-height:1.2}
-@media(min-width:940px){main{max-width:950px;display:grid;grid-template-columns:1fr 1fr;column-gap:35px;align-content:center;min-height:96svh}
-header{grid-column:1/3;border-bottom:1px solid #ffc96f60;padding-bottom:14px;margin-bottom:28px}h1{font-size:40px}
-section{grid-column:1;grid-row:2}.scene{grid-column:1;grid-row:3;min-height:310px;margin:27px 0;width:100%}.face{width:90px}
-main>div[aria-live]{grid-column:2;grid-row:2/4;align-self:center}article{padding:24px}article p{font-size:21px}footer{grid-column:1/3}}
-.remote{color:#ffe7af;border:1px solid #c29662;border-radius:20px;min-height:44px;padding:8px 18px;font-size:13px;font-weight:bold}
-.entry{text-align:left;margin:16px 0;border-top:1px solid #c49c64;padding-top:12px}.entry a{color:#1a6350;font-weight:bold;font-size:13px}
-body{background:radial-gradient(ellipse at 50% 30%,#97492b66,transparent 58%),repeating-linear-gradient(90deg,#2c181f,#2c181f 18px,#321c22 18px,#321c22 36px)}
-.table{border-radius:34% / 46%;background:repeating-linear-gradient(45deg,#ffffff06,#ffffff06 1px,transparent 1px,transparent 6px),radial-gradient(#386c55,#173a32)}
-.table strong{letter-spacing:.3px;font-size:20px}.table .meta{font-size:10px}
-h1:before{content:'❧';font-size:22px}header button{padding:0 6px;letter-spacing:0;font-size:13px}header div{display:flex}
-article .meta{font-size:10px;gap:6px;letter-spacing:1px;text-align:left}article .meta span+span{text-align:right}
-dialog{max-height:85svh}dialog button{position:sticky;bottom:0}
-@media(max-width:500px){header{flex-wrap:wrap;justify-content:center;margin:0 auto 10px}header h1{width:100%;font-size:28px}header button{min-height:34px;height:34px;padding:0 14px}.scene{height:clamp(228px,32svh,274px);margin:10px auto 16px}.face{width:min(100%,9.4svh,78px)}.table strong{font-size:17px}.table .meta{font-size:9px}article p{font-size:18px}}
-@media(max-width:340px){.table .meta{letter-spacing:.6px}.table strong{font-size:16px}.seat span{min-width:52px;padding:3px 6px}nav button{font-size:14px}nav small{font-size:10px}}
-</style>
-<main><header><h1>Çarşamba Sofrası</h1><div><button onclick="notebook()">Bölümler</button><button onclick="help()">Nasıl oynanır?</button></div></header>
-<section></section><div class="scene"></div><div aria-live="polite"><article></article><nav></nav></div><footer></footer></main>
-<dialog><div></div><button onclick="this.parentNode.close()">Sofraya dön</button></dialog>
+</style></head>
+<body>
+ICONS
+<div class="salon" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
+<main>
+ <header>
+  <div class="brand"><svg class="icon" aria-hidden="true"><use href="#leaf"/></svg><h1>Çarşamba Sofrası</h1></div>
+  <div class="controls">
+   <button onclick="notebook()" title="Seyir defteri" aria-label="Bölümler ve seyir defteri"><svg class="icon" aria-hidden="true"><use href="#book"/></svg></button>
+   <button onclick="help()" title="Nasıl oynanır?" aria-label="Nasıl oynanır?"><svg class="icon" aria-hidden="true"><use href="#help"/></svg></button>
+  </div>
+ </header>
+ <section aria-label="Masa göstergeleri"></section>
+ <div class="stage"><div class="scene"></div><div class="hint" aria-live="polite"></div></div>
+ <div class="deck">
+  <div class="stack"><article aria-live="polite" aria-atomic="true"></article></div>
+  <nav aria-label="Karar"></nav>
+  <div class="actions"></div>
+ </div>
+ <footer></footer>
+</main>
+<dialog aria-labelledby="modalHeading"><div></div><button class="confirm" onclick="this.parentNode.close()">Sofraya dön</button></dialog>
+<template id="font-licenses">LICENSES</template>
 <script>
 MODEL
-const data=DATA, g=model(data), P=g.people,T=data.rules.tags,$=x=>document.querySelector(x);
+const data=DATA, T=data.rules.tags,$=x=>document.querySelector(x);
+let g=model(data);
+const P=g.people;
 let e=data.episodes[0], seats,s,phase,sel,choice,prev,bank=null,total=0;
-const pad=n=>String(n).padStart(2,'0');
 const seed=()=> (2654435761+Math.imul(e.id-1,1013904223))>>>0;
 const endings={'Perde yeniden açılıyor':'Oda sabahları Doruk’un kütüphanesi, akşamları mahallenin sineması oldu. Tarık en ön sırada. Elinde tepsi yok.','Aynı saatte, haftaya':'Kulübün adı oylamada çıkmadı. Herkes aynı anda “Haftaya ne izliyoruz?” deyince tabela da belli oldu.','Sessiz grup':'Salon kaldı, grup sustu. Çarşamba olunca yirmi dört kişi birbirinden habersiz aynı kanalı açtı.'};
 const key='carsamba.kulup.1';
@@ -60,12 +47,12 @@ let journal=[],picks=[],warning='',saveBlocked=false;
 function stash(){
  if(saveBlocked)return 'Önceki kayıt korundu · Bu sekmede kayıt kapalı';
  try {
-  localStorage.setItem(key,JSON.stringify({journal,seats,picks,phase}));
+  localStorage.setItem(key,JSON.stringify({version:g.version,journal,seats,picks,phase}));
   return warning||'Bu tarayıcıya kaydedildi';
  }catch{return 'Kayıt kapalı · Bu sekmeyi açık tut'}
 }
 function restartGame(){
- journal=[];e=data.episodes[0];total=0;bank=null;warning='';reset()
+ g=model(data);journal=[];e=data.episodes[0];total=0;bank=null;warning='';reset()
 }
 function restore(){
  let raw;
@@ -74,6 +61,8 @@ function restore(){
   if(raw===null)return restartGame();
   const a=JSON.parse(raw);
   if(!Array.isArray(a.journal)||a.journal.length>23||!['seat','card','reply','end'].includes(a.phase))throw Error();
+  const entered=a.journal.length>0||a.phase!=='seat';
+  g=model(data,a.version??(entered?3:data.rules.version));
   for(const entry of [...a.journal,a]){
    if(!Array.isArray(entry.seats)||!Array.isArray(entry.picks)||entry.picks.length>8)throw Error();
    seats=entry.seats;picks=entry.picks;sel=null;
@@ -94,31 +83,77 @@ function restore(){
     warning='Eski kayıt açılamadı ve yedeklendi · Yeni oyun kaydedildi';
    }catch{saveBlocked=true}
   }else saveBlocked=true;
-  journal=[];bank=null;total=0;e=data.episodes[0];reset()
+  g=model(data);journal=[];bank=null;total=0;e=data.episodes[0];reset()
  }
 }
 
 function advance(){if(phase!=='end'||s.status!=='won')return;journal.push({seats,picks});total+=g.stars(s);bank=s;e=data.episodes[e.id];if(!e)return restartGame();reset()}
 
-const names=['Gerilim','Güven','Kasa'],colors=['var(--red)','var(--mint)','var(--gold)'];
+const names=['Gerilim','Güven','Kasa'];
 const fmt=x=>x>0?'+'+x:x<0?'−'+(-x):'0';
 const change=(v,w)=>v.map((x,i)=>x-w[i]?names[i]+' '+fmt(x-w[i]):'').filter(Boolean).join(' · ');
-function popup(html){$('dialog div').innerHTML=html;$('dialog').showModal()}
-function help(){popup('<h2>Çarşamba Sofrası</h2>Komşularla Yaprak Dökümü izliyorsun. 24 akşam boyunca ortak odayı ve arkadaşlıkları koru. Bu bağımsız hayran oyunundaki komşular ve konuşmalar özgündür.<br><br>İki kişiye sırayla dokunup yerlerini değiştir. Komşuların etkisi güçlü. Profillerden kimin kiminle didiştiğine bak.<br><br>Gerilim 100 olursa kavga çıkar. Güven ya da kasa 0 olursa masa dağılır. Sekiz kartı atlat. Ek yapraklar için gerilimi en çok '+g.act(e).bonus[0]+', güven ve kasayı en az '+g.act(e).bonus[1]+' tut. Her akşam bir kişi, yan yana oturuyorsa ikinci, uzaktaysa üçüncü sözde itiraz eder. Sürtüşme puanı arttıkça bu ikiliyi yan yana oturtmak zorlaşır. İtirazdan sonra kumandayla bir konuşmayı atlayabilirsin. Gerilim 10, ikinci kez konuşanda 15 azalır. Güven 6 düşer. Her gece bir hakkın var.<br><br>Sonu biriktirdiğin yapraklar ve ilişkiler belirler. Tarayıcı izin veriyorsa kararlar bu cihazda saklanır.<br><br>Kartın altındaki sayılar masa tepkisi dahil net değişim. İki düğmeden birini seç. Portrede kırmızı gerilimi artırır, yeşil azaltır. Konuşmakta olan kişi altın çerçeveli.')}
+const icon=(name,cls='')=>'<svg class="icon '+cls+'" aria-hidden="true"><use href="#'+name+'"/></svg>';
+const face=id=>'<i aria-hidden="true" class="face pg'+(1+Math.floor((id-1)/6))+'" style="background-position:'+((id-1)%3*50)+'% '+((id-1)%6>2?100:0)+'%"></i>';
+const byEpisode=Object.fromEntries(data.parallels.map(n=>[n.tv,n]));
+const sourceLink=week=>'<a href="'+week.source+'" rel="noopener noreferrer" target="_blank">Kanal D · '+week.tv+'. bölüm ↗</a>';
+const sprig=()=>icon('sprig','sprig');
+function tie(week){
+ const n=byEpisode[week.tv];
+ return '<details><summary>Diziyle bağı gör · Sürpriz içerir</summary>'+
+  '<h3>Dizide · '+n.character+'</h3><p>'+n.event+'</p>'+
+  '<h3>Kulüpte · '+P[n.focus].name+'</h3><p>'+n.parallel+'</p></details>';
+}
+function popup(html){
+ const box=$('dialog');
+ $('dialog div').innerHTML=html.replace('<h2>','<h2 id="modalHeading">');
+ box.showModal();box.scrollTop=0;
+}
+function episodeNote(){
+ const n=byEpisode[e.tv];
+ popup('<span class="label">Yaprak Dökümü · '+n.season+'. sezon, '+n.tv+'. bölüm</span><h2>'+n.theme+'</h2>'+
+ '<p>'+e.id+'. akşamda sözü '+P[e.focus].name+' açıyor.</p>'+tie(e)+
+ '<small>Dizi notu Kanal D tanıtımına dayanır. Kulüp hikâyesi ve aradaki benzerlik oyuna ait.</small>'+sourceLink(e));
+}
+const memo=entry=>'<div class="rem"><b>'+P[entry.b].name+'</b> “'+entry.recall+'”</div>';
+function memories(){
+ const entries=g.revisit(s);
+ if(!entries.length)return '';
+ return '<div class="memories">'+entries.map(memo).join('')+'</div><button class="revisit" onclick="recallNote()">'+icon('book')+
+  entries.map(m=>P[m.b].name).join(', ')+' · Geçmiş sözler '+icon('next')+'</button>';
+}
+function recallNote(){
+ popup('<h2>Geçmiş sözler</h2>'+g.revisit(s).map(m=>'<h3>'+P[m.a].name+' × '+P[m.b].name+'</h3>'+memo(m)).join(''));
+}
+function help(){
+ const [heat,stock]=g.act(e).bonus;
+ popup('<h2>Nasıl oynanır?</h2>'+
+ '<p>24 çarşamba boyunca komşularla Yaprak Dökümü izliyorsun. Ortak odayı kaybetmeden son bölüme ulaş.</p>'+
+ '<h3>1. Masayı kur</h3>İki portreye dokunarak yerlerini değiştir. Sürtüşen komşuları ayırırsan gerilim düşer. İtirazcı, ilk konuşanın yanındaysa ikinci, uzaktaysa üçüncü sözde araya girer. Masanın ortasına dokunarak diziyle bağına bakabilirsin.'+
+ '<h3>2. Sekiz sözü tamamla</h3>Kartı istediğin seçeneğe doğru kaydır veya düğmeye dokun. Gösterilen farklara masa tepkisi dahildir. Konuşma sırasında portreler profilleri açar. İtirazdan sonra kumandayla bir sözü ileri sarabilirsin. Gerilim 10, ikinci kez konuşanda 15 azalır. Güven 6 düşer.'+
+ '<h3>3. Sofrayı koru</h3>Gerilim 100 olursa, güven veya kasa sıfıra düşerse aynı akşamı tekrar denersin. Bir başarı bir yaprak verir. Bu perdede gerilimi en çok '+heat+' tutarak bir, güven ve kasayı en az '+stock+' tutarak bir yaprak daha alabilirsin.'+
+ '<h3>Komşular unutmaz</h3>İtirazda aldığın karar sürtüşmeyi değiştirir. '+(g.trustPerBond?'Barıştırırsan güvene +2, sürtüşmeyi artırırsan −2 eklenir. ':'Bu kampanya eski kayıtla aynı kuralları kullanıyor. ')+'Kitap simgesi geçmiş kararları ve kaynakları açar. Yapraklar ve ilişkiler üç sondan birini belirler.'+
+ '<p><small>18+ · Bağımsız bir hayran oyunu. Komşular ve konuşmalar kurgudur. Kayıt bu tarayıcıda saklanır.</small></p>');
+}
 function profile(id){
- const p=P[id];
+ const p=P[id],week=data.episodes.find(w=>w.focus===id);
  const notes=data.bonds.filter(x=>x.a===id||x.b===id).map(x=>[x.a===id?x.b:x.a,x.why]);
  for(const m of s.memory){
-   if(m.a!==id&&m.b!==id)continue;
-   const other=id===m.a?m.b:m.a;
-   if(!notes.some(([n])=>n===other))notes.push([other,'Sofrada tartıştılar.']);
+  if(m.a!==id&&m.b!==id)continue;
+  const other=id===m.a?m.b:m.a;
+  if(!notes.some(([n])=>n===other))notes.push([other,'Sofrada tartıştılar.']);
  }
  const links=notes.map(([n,why])=>{
-   const memory=s.memory.filter(x=>(x.a===id&&x.b===n)||(x.a===n&&x.b===id)).at(-1);
-   const detail=memory?' Son karar • '+data.retorts.find(c=>c.id===memory.id)[memory.side].label+'.':'';
-   return '<b>'+P[n].name+' ('+fmt(g.bond(id,n,s.ledger))+')</b> '+why+detail
- }).join('<br>');
- popup('<h2>'+p.name+' · '+p.age+'</h2>'+p.role+'<br>'+p.bio+'<p><i>“'+p.aside+'”</i></p><b>'+p.traitName+'</b> · '+data.rules.traits[p.trait]+'<br>Söz '+p.talk+' · Öfke '+p.temper+' · İncelik '+p.tact+' · İnat '+p.insistence+'<br><b>'+p.signature+'</b> · Başkası '+T[p.trigger]+' konusunu açınca söz ağırlığı +%'+(12*p.insistence)+'.<br>'+p.motive+'<br>Sever ‣ '+p.likes.map(t=>T[t]).join(', ')+'<br>Sevmez ‣ '+p.hates.map(t=>T[t]).join(', ')+'<br><br><b>Özel konuları</b><br>'+data.personal.filter(c=>c.owner===id).map(c=>c.title).join(' · ')+'<br><br>'+links)
+  const memory=s.memory.filter(x=>(x.a===id&&x.b===n)||(x.a===n&&x.b===id)).at(-1);
+  const detail=memory?' Son karar • '+data.retorts.find(c=>c.id===memory.id)[memory.side].label+'.':'';
+  return '<p><b>'+P[n].name+' ('+fmt(g.bond(id,n,s.ledger))+')</b> '+why+detail+'</p>';
+ }).join('');
+ const stats=['Söz','Öfke','İncelik','İnat'].map((n,i)=>'<span>'+n+'<b>'+[p.talk,p.temper,p.tact,p.insistence][i]+'</b></span>').join('');
+ popup(face(id)+'<h2>'+p.name+' · '+p.age+'</h2><b>'+p.role+'</b>'+
+ '<div class="profileStats">'+stats+'</div><p>'+p.bio+'</p><p><i>“'+p.aside+'”</i></p>'+
+ '<span class="label">'+week.tv+'. bölüm · '+byEpisode[week.tv].theme+'</span>'+tie(week)+
+ '<h3>'+p.traitName+'</h3>'+data.rules.traits[p.trait]+'<p><b>'+p.signature+'</b> Başkası '+T[p.trigger]+' konusunu açınca söz ağırlığı %'+Math.round(data.rules.insistenceRate*p.insistence*100)+' artar.</p><p>'+p.motive+'</p>'+
+ '<b>Sever</b> · '+p.likes.map(t=>T[t]).join(', ')+'<br><b>Sevmez</b> · '+p.hates.map(t=>T[t]).join(', ')+
+ '<h3>Özel konuları</h3>'+data.personal.filter(c=>c.owner===id).map(c=>c.title).join(' · ')+'<h3>Komşuluk bağları</h3>'+links);
 }
 function reset(){picks=[];seats=[...e.cast];sel=null;phase='seat';render()}
 function seat(i){if(phase!=='seat')return profile(seats[i]);if(sel===null)sel=i;else{[seats[i],seats[sel]]=[seats[sel],seats[i]];sel=null}render()}
@@ -127,57 +162,105 @@ function choose(side){if(phase!=='card')return;picks.push(side);prev=s;choice=si
 function next(){phase=s.status==='open'?'card':'end';render()}
 function notebook(){
  const seen=data.episodes.slice(0,e.id).reverse().map(week=>{
- const current=week.id===e.id&&phase==='end'&&s.status==='won';
- const record=current?{seats,picks}:journal[week.id-1],duel=data.retorts[week.id-1];
- const moves=record?.picks;const reply=moves?.findIndex((a,i)=>i===((Math.abs(record.seats.indexOf(week.focus)-record.seats.indexOf(duel.owner))%4===1)?1:2));
- return '<div class="entry"><b>'+week.id+'. akşam · '+week.title+'</b><br>'+week.intro+
- (moves?'<div class="rem">Kararın · '+week[moves[0]].label+'<br>'+P[duel.owner].name+' · '+duel[moves[reply]].recall+'</div>':'')+
- '<a href="'+week.source+'" rel="noopener noreferrer" target="_blank">Kanal D · '+week.tv+'. bölüm ↗</a></div>'
+  const current=week.id===e.id&&phase==='end'&&s.status==='won';
+  const record=current?{seats,picks}:journal[week.id-1],duel=data.retorts[week.id-1];
+  const moves=record?.picks,reply=record?g.begin(week,record.seats).interruptAt-1:0;
+  const n=byEpisode[week.tv];
+  return '<div class="entry"><span class="label">'+n.season+'. sezon · '+week.tv+'. bölüm</span><h3>'+week.id+'. akşam · '+week.title+'</h3><p>'+week.intro+'</p>'+
+   (moves?'<div class="rem">Kararın · '+week[moves[0]].label+'<br>'+P[duel.owner].name+' · '+duel[moves[reply]].recall+'</div>':'')+
+   tie(week)+sourceLink(week)+'</div>';
  }).join('');
- popup('<h2>Seyir defteri</h2>Yaprak Dökümü izleme kulübü · 24 çarşamba<br><small>Masadakiler hayalî komşular. Tartışmalar kulübe ait. Bölüm bağlantıları ağ gerektirir ve hikâyeyi açık edebilir.</small>'+seen)
+ popup('<h2>Seyir defteri</h2><p>'+g.act(e).name+'</p><small>Bölüm notları Kanal D tanıtımlarına dayanır. Komşuların hikâyeleri ve benzerlikler kulübün kurgusudur. Kaynak bağlantıları internet gerektirir.</small>'+seen);
+}
+function meters(){
+ const palettes=[['flame','#fc8360','#e35037'],['heart','#78e5be','#23a695'],['coins','#ffd16b','#df882a']];
+ $('section').innerHTML=names.map((n,i)=>{
+  const v=s.stats[i],danger=i===0?v>=85:v<=12,[pic,hi,lo]=palettes[i];
+  return '<div class="meter'+(danger?' danger':'')+'" style="--bar:'+hi+';--lo:'+lo+'"><div>'+icon(pic)+n+'<b>'+v+'</b></div><i role="meter" aria-label="'+n+'" aria-valuenow="'+v+'" aria-valuemin="0" aria-valuemax="100"><u style="width:'+v+'%"></u></i></div>';
+ }).join('');
+}
+function table(speaker,deal,r){
+ const row=from=>'<div class="row">'+seats.slice(from,from+3).map((id,j)=>{
+  const i=j+from,v=r?.rows[i].value,hot=phase==='seat'?sel===i:id===speaker;
+  const show=v&&phase!=='seat'&&!(phase==='reply'&&choice==='skip');
+  return '<button class="seat '+(hot?'hot':'')+'" data-person="'+id+'" onclick="seat('+i+')" '+(phase==='seat'?'aria-pressed="'+hot+'"':'')+'>'+face(id)+'<span>'+P[id].name+'</span>'+(show?'<em class="'+(v<0?'good':'')+'">'+fmt(v)+'</em>':'')+'</button>';
+ }).join('')+'</div>';
+ const n=byEpisode[e.tv];
+ $('.scene').innerHTML='<div class="wood" aria-hidden="true"></div>'+
+  '<button class="episode" onclick="episodeNote()" aria-label="Yaprak Dökümü '+e.tv+'. bölüm ile bu akşamın bağı"><strong>Yaprak Dökümü</strong><span>'+n.season+'. sezon · '+e.tv+'. bölüm '+icon('next')+'</span></button>'+row(0)+row(3);
+ let hint;
+ if(phase==='seat')hint=icon('swap')+(sel===null?'Yer değiştirmek için iki komşuya dokun':P[seats[sel]].name+' seçildi. İkinci kişiye dokun.');
+ else if(phase==='end')hint=icon('leaf')+(s.status==='won'?g.act(e).name:'Yeniden denemek için masayı kur');
+ else{
+  const cur=deal.turn+1;
+  const tip=phase==='card'&&cur===1?'<span class="tip">'+icon('swap')+' Kartı kaydır</span>':'';
+  hint='<div class="progress"><b>'+cur+'. söz / '+data.rules.turns+'</b>'+Array.from({length:data.rules.turns},(_,i)=>'<i class="'+(i<cur-1?'past':i===cur-1?'now':'')+'"></i>').join('')+tip+'</div>';
+ }
+ $('.hint').innerHTML=hint;
 }
 function render(){
+ $('main').className=phase==='seat'?'seating':phase;
  if(phase==='seat')s=bank?g.advance(bank,seed(),seats):g.begin(e,seats,[0,0,0],seed());
  const deal=phase==='reply'?prev:phase==='end'?null:s;
  const {card,speaker}=deal?g.draw(deal):{};
  const r=deal?g.reaction(deal,speaker,card.tag):null;
- $('section').innerHTML=names.map((n,i)=>'<div><b style="color:'+colors[i]+'">'+s.stats[i]+'</b>'+n+'<i><u style="width:'+s.stats[i]+'%;background:'+colors[i]+'"></u></i></div>').join('');
- const row=from=>'<div class="row">'+seats.slice(from,from+3).map((id,j)=>{
-   const i=j+from,v=r?.rows[i].value,hot=phase==='seat'?sel===i:id===speaker;
-   return '<button class="seat '+(hot?'hot':'')+'" onclick="seat('+i+')"><i class="face pg'+(1+Math.floor((id-1)/6))+'" style="background-position:'+((id-1)%3*50)+'% '+((id-1)%6>2?100:0)+'%"></i><span>'+P[id].name+'</span>'+(v&&phase!=='seat'&&!(phase==='reply'&&choice==='skip')?'<em class="'+(v<0?'good':'')+'">'+fmt(v)+'</em>':'')+'</button>'
- }).join('')+'</div>';
- $('.scene').innerHTML='<div class="table"><strong>Yaprak Dökümü</strong><div class="meta">'+e.tv+'. BÖLÜM　·　'+(phase==='seat'?'HAZIRLIK':phase==='end'?'JENERİK':'SÖZ '+(deal.turn+1)+' / 8')+'</div></div>'+row(0)+row(3);
- let a='',b='',f='';
+ meters();table(speaker,deal,r);
+ let a='',b='',actions='';
  const x=g.pair(s),m=s.memory.at(-1),pairName=P[e.focus].name+' × '+P[x.owner].name;
- const memo=entry=>'<div class="rem"><b>'+P[entry.b].name+'</b>　“'+entry.recall+'”</div>';
- const title=(x,y)=>'<div class="spread meta"><span>'+x+'</span><span>'+y+'</span></div>';
+ const stamp='<span class="small-row">'+icon('moon')+e.id+'. akşam / '+data.episodes.length+'</span>';
+ const person=id=>'<button class="player" aria-label="'+P[id].name+' profili" onclick="profile('+id+')">'+face(id)+P[id].name+icon('next')+'</button>';
+ const title=(l,r)=>'<div class="spread">'+l+r+'</div>';
+ const note=txt=>'<div class="notice">'+icon('chat')+'<span>'+txt+'</span></div>';
+ const detail=txt=>'<div class="detail">'+txt+'</div>';
  if(phase==='seat'){
- const photograph=e.id===23?'<div class="rem"><b>91. bölümün fotoğrafı</b><br>'+(g.groupShot(s)?'Zamanlayıcıda herkes vardı. İlk seçimde −4 gerilim, +5 güven.':'Fotoğrafçı dışarıda kalmıştı. İlk seçimde +6 gerilim, −3 güven.')+'</div>':'';
- a=title(pad(e.id)+' / 24　·　ÇARŞAMBA','İLK SÖZ　'+P[speaker].name.toLocaleUpperCase('tr'))+'<h2>'+e.title+'</h2><p>'+e.intro+'</p>'+photograph+g.revisit(s).map(memo).join('')+'<div class="rem"><b>'+P[x.owner].name+'</b> '+s.interruptAt+'. sözde itiraz edecek. Sürtüşme '+fmt(g.bond(x.owner,e.focus,s.ledger))+'</div><small>'+(sel===null?'Yer değiştirmek için iki kişiye dokun.':P[seats[sel]].name+' seçildi. Şimdi ikinci kişiye dokun.')+'</small><button onclick="profile('+(sel===null?speaker:seats[sel])+')">'+P[sel===null?speaker:seats[sel]].name+' · Profili gör</button>';
- b='<button onclick="start()">Sofrayı kur　→</button>';f='Komşuluk etkisi　'+fmt(s.pairHeat*2)+' gerilim　·　İlk konu　'+T[card.tag];
+  const photo=e.id===23?'<div class="rem"><b>91. bölümün fotoğrafı</b><br>'+(g.groupShot(s)?'Zamanlayıcıda herkes vardı. İlk seçimde −4 gerilim, +5 güven.':'Fotoğrafçı dışarıda kalmıştı. İlk seçimde +6 gerilim, −3 güven.')+'</div>':'';
+  a=title(stamp,person(sel===null?speaker:seats[sel]))+
+   '<h2>'+e.title+'</h2><p>'+e.intro+'</p>'+photo+memories()+
+   note(sel===null?'<b>'+P[x.owner].name+'</b> '+s.interruptAt+'. sözde itiraz edecek.':'Komşuluk etkisi '+fmt(s.pairHeat*2)+' gerilim · Sürtüşme '+fmt(g.bond(x.owner,e.focus,s.ledger)));
+  b='<button onclick="start()">'+icon('play')+'Sofrayı kur</button>';
  }else if(phase==='card'){
- a=title(P[speaker].name.toLocaleUpperCase('tr')+'　/　'+T[card.tag].toLocaleUpperCase('tr'),card.title)+'<p>“'+card.quote+'”</p><small>Masa　'+fmt(r.delta[0])+' gerilim · Seçimlere dahil</small>';
- b=['left','right'].map(k=>{
-  const z=g.play(s,k);
-  return '<button onclick="choose(\''+k+'\')"><b>'+card[k].label+'</b>'+(card.against?'<div style="font-size:12px">Sürtüşme '+fmt(z.memory.at(-1).after-g.bond(x.owner,e.focus,s.ledger))+'</div>':'')+'<small>'+z.stats.map((v,i)=>'<span>'+names[i]+'<strong>'+fmt(v-s.stats[i])+'</strong></span>').join('')+'</small></button>'
- }).join('');
- f=card.against?'İtiraz　·　'+pairName+'　·　Sürtüşme '+fmt(g.bond(x.owner,e.focus,s.ledger)):(s.turn===0?'Bu kararı kulüp hatırlayacak.':'Portreden söz sahibini incele.');
- if(g.canSkip(s))f='<button class="remote" onclick="choose(\'skip\')">▶▶　İleri sar　·　'+change(g.play(s,'skip').stats,s.stats)+'</button>';
- if(card.id==='r14')f+='<div class="note">Bu fotoğraf 173. bölümdeki ilk kararın etkisini değiştirir.</div>';
+  a=title(person(speaker),'<span>'+(card.against?'İtiraz · ':'')+T[card.tag]+'</span>')+
+   '<h2>'+card.title+'</h2><p class="speech">“'+card.quote.replaceAll('“','‘').replaceAll('”','’')+'”</p>'+
+   (card.against?note(pairName+' · Sürtüşme '+fmt(g.bond(x.owner,e.focus,s.ledger))):
+    detail('Masa tepkisi '+fmt(r.delta[0])+' gerilim · Seçimlere dahil'));
+  if(card.id==='r14')a+=detail('Fotoğrafı 173. bölümde hatırlayacaksın.');
+  b=['left','right'].map(k=>{
+   const z=g.play(s,k);
+   const loss=!['open','won'].includes(z.status);
+   const effect=loss?'<span class="effect fatal">Bu seçim masayı dağıtır</span>':card.against?'<span class="effect">Sürtüşme '+fmt(z.memory.at(-1).after-g.bond(x.owner,e.focus,s.ledger))+'</span>':'';
+   return '<button class="choice" onclick="choose(\''+k+'\')"><b>'+card[k].label+'</b>'+effect+'<small>'+z.stats.map((v,i)=>'<span>'+names[i]+'<strong>'+fmt(v-s.stats[i])+'</strong></span>').join('')+'</small></button>';
+  }).join('');
+  if(g.canSkip(s)){
+   const skip=g.play(s,'skip');
+   actions='<button class="remote" onclick="choose(\'skip\')">'+icon('skip')+'İleri sar · '+change(skip.stats,s.stats)+(skip.status==='walk'?' · Masa dağılır':'')+'</button>';
+  }
  }else if(phase==='reply'){
- const cut=choice==='skip';
- const line=cut?'Beni de mi ileri sardın? Kumandanın pilini ben getirdim.':card[choice].reply;
- a=title(P[speaker].name,cut?'İleri sardın':card[choice].label)+'<p>'+(prev.turn===0?line:'“'+line+'”')+'</p><small>'+change(s.stats,prev.stats)+'</small>'+(card.against?'<div class="rem">'+pairName+'　'+fmt(m.before)+' → '+fmt(m.after)+'<br>'+(m.returnAt?m.returnAt+'. akşam bu laf geri gelecek.':'Bu karar final hesabına girdi.')+'</div>':'');
- b='<button onclick="next()">'+(s.status==='open'?'Sıradaki söz':'Geceyi kapat')+'　→</button>';
- if(!cut&&!card.against&&prev.turn>0)f='Söz hakkı　·　'+P[speaker].name+'　'+s.counts[speaker]+' / 2';
+  const cut=choice==='skip';
+  const line=cut?'Beni de mi ileri sardın? Kumandanın pilini ben getirdim.':card[choice].reply;
+  a=title(person(speaker),'<span>'+(cut?'İleri sardın':card[choice].label)+'</span>')+sprig()+
+   '<p class="speech">'+(prev.turn===0?line:'“'+line+'”')+'</p>'+detail(change(s.stats,prev.stats))+
+   (card.against?'<div class="rem">'+pairName+'　'+fmt(m.before)+' → '+fmt(m.after)+'<br>'+(m.returnAt?m.returnAt+'. akşam bu laf geri gelecek.':'Bu karar final hesabına girdi.')+'</div>':'');
+  b='<button onclick="next()">'+(s.status==='open'?'Sıradaki söz':'Geceyi kapat')+icon('next')+'</button>';
  }else{
- const win=s.status==='won',complete=win&&e.id===24,score=total+g.stars(s),ending=g.finale(score,s.ledger);
- a=title('AKŞAM '+pad(e.id),win?g.stars(s)+' / 3 YAPRAK':'MASA DAĞILDI')+'<h2>'+({won:complete?ending:'Bu çarşambayı da atlattık.',fight:'Sandalyeler devrildi.',walk:'Kimse sana inanmıyor.',broke:'Kasada fişten başka bir şey yok.'})[s.status]+'</h2><p>'+(win?e.outro:'İki komşuyu değiştirip tekrar dene.')+'</p>'+(win?'<small>'+P[e.focus].name+'　·　'+e[s.storySide].echo+'</small>':'')+(win&&!m.returnAt?memo(m):'')+(complete?'<p>'+endings[ending]+'</p>':'');
- b=win?'<button onclick="advance()">'+(complete?'Yeni kampanya':(e.id+1)+'. akşama geç')+'　→</button>':'<button onclick="reset()">Masayı yeniden kur</button>';
- f='Toplam '+score+' / 72 yaprak';
+  const win=s.status==='won',complete=win&&e.id===data.episodes.length,score=total+g.stars(s),ending=g.finale(score,s.ledger);
+  if(complete)$('main').className+=' finale';
+  const reason={won:complete?ending:'Bu çarşambayı da atlattık.',fight:'Sandalyeler devrildi.',walk:'Kimse sana inanmıyor.',broke:'Kasada fişten başka bir şey yok.'};
+  const retry={fight:'Sürtüşen komşuları ayır veya itirazdan sonra ileri sar.',walk:'Güven tükendi. İtirazlarda sürtüşmeyi azaltmayı dene.',broke:'Kasa boşaldı. İlk kararlarda masraftan kaçın.'};
+  const [cap,min]=g.act(e).bonus;
+  const awards='<span class="awards">'+[1,2,3].map(i=>icon('leaf',i<=g.stars(s)?'earned':'missed')).join('')+g.stars(s)+' / 3 YAPRAK</span>';
+  a=title(stamp,win?awards:'<span>Masa dağıldı</span>')+sprig()+
+   '<h2>'+reason[s.status]+'</h2><p>'+(win?e.outro:retry[s.status])+'</p>'+
+   (win?detail(P[e.focus].name+' · '+e[s.storySide].echo):'')+
+   (win&&!m.returnAt?memo(m):'')+(complete?'<p>'+endings[ending]+'</p>':'')+
+   (win?detail((s.stats[0]<=cap?'✓':'–')+' Gerilim ≤ '+cap+'　'+(Math.min(...s.stats.slice(1))>=min?'✓':'–')+' Güven ve kasa ≥ '+min):'');
+  b=win?'<button onclick="advance()">'+(complete?'Yeni kampanya':(e.id+1)+'. akşama geç')+icon('next')+'</button>':'<button onclick="reset()">Masayı yeniden kur</button>';
  }
- $('article').innerHTML=a;$('nav').innerHTML=b;$('footer').innerHTML=f+(phase==='seat'?'<span class="note">18+　·　İzleme kulübü　·　'+total+' yaprak</span>':'')+'<span class="note">'+stash()+'</span>';
+ $('article').innerHTML=a;$('nav').innerHTML=b;$('.actions').innerHTML=actions;
+ const saved=stash(),ok=saved==='Bu tarayıcıya kaydedildi';
+ $('footer').innerHTML='<span class="ledger">'+icon('leaf')+(total+(phase==='end'?g.stars(s):0))+' yaprak</span><span class="saved">'+(ok?icon('tick')+'Kaydedildi':saved)+'</span>'+(phase==='seat'?'<span>18+</span>':'');
+ animateTurn();
 }
+MOTION
 restore();
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{})
-</script></html>
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{console.warn('Çevrimdışı kurulum tamamlanamadı.')});
+</script></body></html>

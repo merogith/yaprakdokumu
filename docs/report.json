@@ -4,30 +4,30 @@
     {
       "random": 98.7,
       "low": 99.6,
-      "high": 89.7,
+      "high": 90.5,
       "smart": 100,
-      "three": 98.2
+      "three": 92.6
     },
     {
-      "random": 90.8,
+      "random": 90.9,
       "low": 98.3,
-      "high": 72.7,
+      "high": 73.4,
       "smart": 100,
-      "three": 86.8
+      "three": 80.7
     },
     {
-      "random": 81.8,
-      "low": 91.1,
-      "high": 58.5,
+      "random": 84,
+      "low": 93,
+      "high": 63.2,
       "smart": 100,
-      "three": 54
+      "three": 57.2
     },
     {
-      "random": 55.9,
-      "low": 82,
-      "high": 21.4,
+      "random": 62.6,
+      "low": 86.8,
+      "high": 24.2,
       "smart": 100,
-      "three": 41.5
+      "three": 41.1
     }
   ],
   "rows": [
@@ -43,9 +43,9 @@
       "id": 2,
       "random": 126,
       "low": 128,
-      "high": 102,
+      "high": 105,
       "smart": 128,
-      "three": 126
+      "three": 117
     },
     {
       "id": 3,
@@ -59,17 +59,17 @@
       "id": 4,
       "random": 125,
       "low": 128,
-      "high": 105,
+      "high": 107,
       "smart": 128,
-      "three": 124
+      "three": 117
     },
     {
       "id": 5,
       "random": 126,
       "low": 127,
-      "high": 114,
+      "high": 115,
       "smart": 128,
-      "three": 127
+      "three": 115
     },
     {
       "id": 6,
@@ -77,7 +77,7 @@
       "low": 128,
       "high": 127,
       "smart": 128,
-      "three": 121
+      "three": 106
     },
     {
       "id": 7,
@@ -85,23 +85,23 @@
       "low": 123,
       "high": 122,
       "smart": 128,
-      "three": 115
+      "three": 108
     },
     {
       "id": 8,
       "random": 121,
       "low": 126,
-      "high": 99,
+      "high": 100,
       "smart": 128,
-      "three": 107
+      "three": 101
     },
     {
       "id": 9,
-      "random": 106,
+      "random": 107,
       "low": 126,
-      "high": 54,
+      "high": 57,
       "smart": 128,
-      "three": 110
+      "three": 102
     },
     {
       "id": 10,
@@ -109,15 +109,15 @@
       "low": 128,
       "high": 124,
       "smart": 128,
-      "three": 121
+      "three": 114
     },
     {
       "id": 11,
       "random": 104,
       "low": 124,
-      "high": 58,
+      "high": 60,
       "smart": 128,
-      "three": 106
+      "three": 102
     },
     {
       "id": 12,
@@ -125,39 +125,39 @@
       "low": 128,
       "high": 101,
       "smart": 128,
-      "three": 108
+      "three": 93
     },
     {
       "id": 13,
-      "random": 81,
-      "low": 92,
-      "high": 48,
+      "random": 97,
+      "low": 105,
+      "high": 72,
       "smart": 128,
-      "three": 9
+      "three": 20
     },
     {
       "id": 14,
-      "random": 108,
-      "low": 117,
-      "high": 59,
+      "random": 107,
+      "low": 118,
+      "high": 64,
       "smart": 128,
       "three": 52
     },
     {
       "id": 15,
-      "random": 104,
+      "random": 105,
       "low": 123,
       "high": 73,
       "smart": 128,
-      "three": 93
+      "three": 95
     },
     {
       "id": 16,
-      "random": 94,
+      "random": 95,
       "low": 121,
-      "high": 42,
+      "high": 49,
       "smart": 128,
-      "three": 55
+      "three": 59
     },
     {
       "id": 17,
@@ -165,7 +165,7 @@
       "low": 121,
       "high": 115,
       "smart": 128,
-      "three": 115
+      "three": 120
     },
     {
       "id": 18,
@@ -173,60 +173,60 @@
       "low": 126,
       "high": 112,
       "smart": 128,
-      "three": 91
+      "three": 93
     },
     {
       "id": 19,
-      "random": 34,
-      "low": 54,
-      "high": 4,
+      "random": 62,
+      "low": 84,
+      "high": 13,
       "smart": 128,
-      "three": 5
+      "three": 31
     },
     {
       "id": 20,
-      "random": 64,
-      "low": 117,
-      "high": 5,
+      "random": 74,
+      "low": 121,
+      "high": 12,
       "smart": 128,
-      "three": 22
+      "three": 28
     },
     {
       "id": 21,
-      "random": 112,
-      "low": 119,
-      "high": 82,
+      "random": 111,
+      "low": 116,
+      "high": 80,
       "smart": 128,
-      "three": 125
+      "three": 119
     },
     {
       "id": 22,
-      "random": 101,
+      "random": 104,
       "low": 124,
-      "high": 54,
+      "high": 56,
       "smart": 128,
-      "three": 67
+      "three": 62
     },
     {
       "id": 23,
       "random": 67,
-      "low": 108,
+      "low": 110,
       "high": 16,
       "smart": 128,
-      "three": 60
+      "three": 45
     },
     {
       "id": 24,
-      "random": 51,
-      "low": 108,
-      "high": 3,
+      "random": 63,
+      "low": 112,
+      "high": 9,
       "smart": 128,
-      "three": 40
+      "three": 31
     }
   ],
   "ends": {
-    "Sessiz grup": 101,
-    "Aynı saatte, haftaya": 27
+    "Sessiz grup": 62,
+    "Aynı saatte, haftaya": 66
   },
   "retries": 0,
   "recalls": 16

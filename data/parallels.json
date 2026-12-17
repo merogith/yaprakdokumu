@@ -1,0 +1,218 @@
+[
+  {
+    "tv": 1,
+    "season": 1,
+    "focus": 6,
+    "character": "Ali Rıza",
+    "theme": "Evin yükü",
+    "event": "Ali Rıza kaymakamlıktan ayrılır. Aile İstanbul’a taşınınca evin onarımı ve çocukların eğitimi birikimlerini eritir.",
+    "parallel": "Tarık da evdekilere zaman ayırabilmek için çalışıyor. Apartmanın her bozulan eşyası onu Doruk’tan bir akşam daha çalıyor."
+  },
+  {
+    "tv": 9,
+    "season": 1,
+    "focus": 2,
+    "character": "Şevket",
+    "theme": "Hesap gelince",
+    "event": "Şevket babasını yemeğe çıkarır. Birlikte güzel bir akşam geçirme umudu lokantada söner.",
+    "parallel": "Sadi bu kez masanın baba tarafında. Ekin kira ilanlarını çıkarınca bir baba kız yemeği bütçe toplantısına dönüyor."
+  },
+  {
+    "tv": 14,
+    "season": 1,
+    "focus": 5,
+    "character": "Fikret",
+    "theme": "Doğum günü",
+    "event": "Fikret’in doğum gününde Ferhunde’nin sürprizi evi karıştırır. Şevket ailesinin yanında durur.",
+    "parallel": "Şükran için de pastanın üstündeki mumlar eski bir kırgınlığı aydınlatıyor. Meral’le iki gün arayla doğmuş olmanın hesabı hâlâ açık."
+  },
+  {
+    "tv": 20,
+    "season": 1,
+    "focus": 8,
+    "character": "Ferhunde",
+    "theme": "Yakalanan bakış",
+    "event": "Yaman’ın düğün yemeğinde Leyla ile Ceyda karşılaşır. Ferhunde, Şevket ile Sedef arasındaki yakınlığı fark eder.",
+    "parallel": "Ozan’ın düğün videosu da tek bir bakış yüzünden delile dönüşüyor. İpek’e mi baktı, arkasındaki saate mi?"
+  },
+  {
+    "tv": 23,
+    "season": 1,
+    "focus": 9,
+    "character": "Hayriye",
+    "theme": "Gizli yardım",
+    "event": "Hayriye’nin Leyla’dan para aldığını öğrenen Ali Rıza çok öfkelenir.",
+    "parallel": "Jale kasadaki imzasız zarfı açarken aynı ikilemle karşılaşıyor. Yardım edenin adını saklamak kimi korur?"
+  },
+  {
+    "tv": 31,
+    "season": 1,
+    "focus": 3,
+    "character": "Fikret",
+    "theme": "Sırrın tanığı",
+    "event": "Hayriye, Necla ile Oğuz’u birlikte görür. Fikret de Necla’nın anlattıklarını öğrenir ve konunun örtülmesini kabul etmez.",
+    "parallel": "Ekin’in elinde yedi saniyelik bir kayıt var. Gerisini bilmeden o sesi başkalarına dinletmek de bir karar."
+  },
+  {
+    "tv": 37,
+    "season": 1,
+    "focus": 16,
+    "character": "Necla",
+    "theme": "Boş kalan yer",
+    "event": "Necla eşyalarını toplarken Leyla’ya yakalanır. Fikret kardeşinin gidişini engelleyemez.",
+    "parallel": "Deniz taşınacağını söyleyince bir komşusu hâlâ buz istiyor. Birinin eksikliğini anlamak için minderinin boş kalması mı gerek?"
+  },
+  {
+    "tv": 42,
+    "season": 2,
+    "focus": 12,
+    "character": "Leyla",
+    "theme": "Başkasının sırrı",
+    "event": "Leyla, Oğuz ve Necla’yla yüzleşirken Ceyda’nın hamile olabileceğinden söz eder.",
+    "parallel": "Murat belgeselde bir komşunun sesini gizliyor. Çay kaşığının tıkırtısı bile onu ele verince anlatılan hikâyenin kime ait olduğu tartışılıyor."
+  },
+  {
+    "tv": 45,
+    "season": 2,
+    "focus": 11,
+    "character": "Şevket",
+    "theme": "Emanet para",
+    "event": "Maddi sıkıntı içindeki Şevket kendisine ait olmayan parayı kullanır.",
+    "parallel": "Pelin’in izlenme rekoru var ama ışığın faturasını kulüp ödüyor. Başarının masrafını kim üstlenecek?"
+  },
+  {
+    "tv": 61,
+    "season": 2,
+    "focus": 15,
+    "character": "Leyla",
+    "theme": "Sofradaki pay",
+    "event": "Leyla, anne ve babasının Necla’ya gösterdiği ilgiden dolayı kendini dışlanmış hisseder. İki kardeş tartışır.",
+    "parallel": "Nermin yeni gelenlere kapıyı açmak istiyor. En iyi koltuklar onlara ayrılınca yıllardır gelenler kendilerini misafir gibi hissediyor."
+  },
+  {
+    "tv": 64,
+    "season": 2,
+    "focus": 10,
+    "character": "Ali Rıza",
+    "theme": "Bahsin bedeli",
+    "event": "Ali Rıza, Şevket’i kumar oynarken yakalar. Baba oğul arasındaki konuşma sert bir tartışmaya dönüşür.",
+    "parallel": "Muammer’in sofrasında bahis kimin önce ağlayacağına açılmış. Toplanan para, başkanın kural koyma hakkını sınava sokuyor."
+  },
+  {
+    "tv": 80,
+    "season": 2,
+    "focus": 24,
+    "character": "Hayriye",
+    "theme": "Haberi kim verecek?",
+    "event": "Hayriye, Ferhunde’yi Levent’le görür. Şevket’e bunu nasıl anlatacakları aile için zor bir karardır.",
+    "parallel": "Rauf eski sinemanın yerine depo yapılacağını duydu. Perdenin açılacağına hâlâ inanan birine bunu söylemek onun payına düşüyor."
+  },
+  {
+    "tv": 86,
+    "season": 3,
+    "focus": 14,
+    "character": "Leyla",
+    "theme": "Beklenmedik karşılaşma",
+    "event": "Leyla hiç beklemediği bir anda Oğuz’la karşılaşır. Karşılaşma eski acılarını canlandırır.",
+    "parallel": "Vedat’ın oda için verdiği teklif, yıllardır aynı aletleri paylaştığı insanları karşısına çıkarıyor. Eski tanışıklık masada yeni bir yük."
+  },
+  {
+    "tv": 91,
+    "season": 3,
+    "focus": 20,
+    "character": "Ali Rıza",
+    "theme": "Tam kadro",
+    "event": "Şevket eve dönünce Ali Rıza bütün çocuklarını yeniden aynı sofrada toplar.",
+    "parallel": "Orhan da Deniz dönünce altı kişiyi tek kareye sığdırmak istiyor. Fotoğrafı kimin çekeceği 173. bölüm gecesinde tekrar önem kazanacak."
+  },
+  {
+    "tv": 96,
+    "season": 3,
+    "focus": 23,
+    "character": "Şevket",
+    "theme": "Aynı kişi, başka yüz",
+    "event": "Kanal D bu bölümde Şevket rolünü Hasan Küçükçetin’in devraldığını duyurur.",
+    "parallel": "İnci için tanıdık bir yüz değişince diziyi takip etmek zorlaşıyor. Odaya yeni girene değişen kişiyi nasıl anlatmalı?"
+  },
+  {
+    "tv": 100,
+    "season": 3,
+    "focus": 19,
+    "character": "Leyla",
+    "theme": "İki kutlama",
+    "event": "Cem’in tezkeresiyle Leyla ve Nazmi’nin nişan tarihi aynı yemeğin gündemindedir. Nazmi’nin kuşkuları sürer.",
+    "parallel": "Belgin kahvenin büyümesini, İpek de yeni işini kutlamak istiyor. Bir pastaya iki müjde sığsa da ikisine aynı ilgi düşmüyor."
+  },
+  {
+    "tv": 102,
+    "season": 3,
+    "focus": 17,
+    "character": "Ali Rıza",
+    "theme": "Eve veda",
+    "event": "Tekinler evin satışını dostlarıyla yemekte kutlar. Evden ayrılmanın hüznü de sofraya oturur.",
+    "parallel": "Sibel ortak odanın perdesini son kez indirebilir. El emeğiyle kurduğu bir sahneden ayrılırken yanında ne götüreceğini düşünüyor."
+  },
+  {
+    "tv": 110,
+    "season": 3,
+    "focus": 21,
+    "character": "Necla",
+    "theme": "Evin kapısı",
+    "event": "Ali Rıza ile Hayriye kızlarının doğum günü yemeğinde Necla’nın evini ilk kez görecekleri için heyecanlıdır.",
+    "parallel": "Gaye de değişmiş bir mekânın kapısından ilk kez giriyor. Örnek depoda kendi fincanlarını görünce haberin parçası oluyor."
+  },
+  {
+    "tv": 115,
+    "season": 3,
+    "focus": 18,
+    "character": "Ali Rıza",
+    "theme": "Elden ele haber",
+    "event": "Ali Rıza, Hayriye’nin Leyla’nın yanında kaldığını öğrenince öfkelenir ve evden ayrılır.",
+    "parallel": "Tayfun taşınmayı kendi hazırladığı afişten öğreniyor. Kararın kendisi kadar haberin kimden geldiği de canını yakıyor."
+  },
+  {
+    "tv": 137,
+    "season": 4,
+    "focus": 13,
+    "character": "Şevket",
+    "theme": "İntikam planı",
+    "event": "Leyla’nın Oğuz’a dönüşünde Ferhunde’nin etkisini öğrenen Şevket intikam planını başlatır.",
+    "parallel": "Zuhal’in intikamı üst komşunun ezberlediği nakarat. Birine duyurmak istediği şarkıyı sonunda bütün mahalle duyabilir."
+  },
+  {
+    "tv": 152,
+    "season": 4,
+    "focus": 4,
+    "character": "Fikret",
+    "theme": "Sessizliğin cevabı",
+    "event": "Fikret, Tahsin’in ihanetini öğrenince sessizliğe çekilir. Tahsin konuştukça ona ulaşmakta zorlanır.",
+    "parallel": "Bora, Doruk’un babasıyla konuşmadığını biliyor. Yemekleri dağıtırken ikisinin arasına girmek mi daha zor, sessiz kalmak mı?"
+  },
+  {
+    "tv": 159,
+    "season": 4,
+    "focus": 22,
+    "character": "Şevket",
+    "theme": "Suçu üstlenmek",
+    "event": "Şevket, Leyla’yı ve doğacak yeğenini düşünerek Oğuz’un suçunu üstlenir.",
+    "parallel": "Doruk babasının işini korumak için ortak odayı kendisinin açtığını söylemeye hazır. Başkasını kurtaracak bir imzanın yükü kime kalır?"
+  },
+  {
+    "tv": 173,
+    "season": 5,
+    "focus": 1,
+    "character": "Hayriye",
+    "theme": "Eksik sandalye",
+    "event": "Hayriye ve Ali Rıza’nın kırkıncı evlilik yıldönümünde aile buluşur. Sofrada Şevket eksiktir.",
+    "parallel": "Meral’in yıldönümü masasında Tarık’ın yeri boş. Orhan’ın 91. bölüm gecesinde çektirdiği fotoğraf, kadraja kimin girebildiğini hatırlatıyor."
+  },
+  {
+    "tv": 174,
+    "season": 5,
+    "focus": 7,
+    "character": "Ali Rıza",
+    "theme": "Geride kalan isim",
+    "event": "Final tanıtımı Ali Rıza’nın çocuklarına temiz bir isim bırakma arzusuna döner. Son sahnenin ayrıntısını açıklamaz.",
+    "parallel": "İpek ortak odaya konacak adı soruyor. Birlikte geçirilen yirmi dört akşamdan geriye kalacak sözü komşular seçecek."
+  }
+]
