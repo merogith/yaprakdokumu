@@ -10,3 +10,8 @@ __pycache__/
 *.zip
 .venv/
 Thumbs.db
+arsiv/
+_site/
+.runtime/
+*.pfx
+*.kdbx

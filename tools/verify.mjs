@@ -1,6 +1,6 @@
 import {data,game as g} from './load.mjs';
 import assert from 'node:assert/strict';
-import {writeFileSync} from 'node:fs';
+import {output} from './output.mjs';
 const {episodes:E,characters:P,bonds:B,rules:R,common:C,personal:H,retorts:X}=data;
 const unique=a=>new Set(a).size===a.length, tags=Object.keys(R.tags);
 assert.equal(P.length,24);assert.equal(E.length,24);assert.equal(C.length,72);assert.equal(H.length,72);assert.equal(X.length,24);
@@ -72,7 +72,7 @@ for(let i=0;i<N;i++){
 }
 const totals=R.acts.map((_,j)=>Object.fromEntries(['random','low','high','smart','three'].map(k=>[k,Number((rows.slice(j*6,j*6+6).reduce((a,b)=>a+b[k],0)*100/(6*N)).toFixed(1))])));
 console.log({totals,ends,retries,recalls});
-for (const [k,v] of Object.entries({samples,report:{N,totals,rows,ends,retries,recalls}}))writeFileSync(new URL('../docs/'+k+'.json',import.meta.url),JSON.stringify(v,null,2));
+for (const [k,v] of Object.entries({samples,report:{N,totals,rows,ends,retries,recalls}}))output(new URL('../docs/'+k+'.json',import.meta.url),JSON.stringify(v,null,2));
 // Final koşullarına salt puan dengelemenin ötesinde ulaşılabilir mi?
 const proofs={};
 for(const care of [10,0,-10,1,2,3,4,5,6,7,8,9,-1,-2,-3])for(let i=0;i<1;i++){
@@ -93,7 +93,7 @@ for(const care of [10,0,-10,1,2,3,4,5,6,7,8,9,-1,-2,-3])for(let i=0;i<1;i++){
  if(Object.keys(proofs).length===3)break;
 }
 assert.equal(Object.keys(proofs).length,3);console.log('Final yolları',Object.keys(proofs));
-writeFileSync(new URL('../docs/finals.json',import.meta.url),JSON.stringify(proofs,null,2));
+output(new URL('../docs/finals.json',import.meta.url),JSON.stringify(proofs,null,2));
 assert.equal(new Set(E.map(e=>e.tv)).size,24);
 for(const n of [9,20,86,91,100,102,173])assert(E.some(e=>e.tv===n));
 for(const e of E) {

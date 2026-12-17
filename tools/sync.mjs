@@ -1,6 +1,6 @@
 // Node 22+ · yalnız bu projenin GitHub hedefiyle çalışır.
 import {spawnSync} from 'node:child_process';
-import {existsSync, mkdtempSync, renameSync, rmSync} from 'node:fs';
+import {existsSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {dirname,join,resolve} from 'node:path';
 
@@ -47,8 +47,47 @@ function verifyLocal(){
  return b;
 }
 function clean(){
+ const dir=git('rev-parse','--absolute-git-dir');
  return git('status','--porcelain','--untracked-files=normal')==='' &&
- !['MERGE_HEAD','CHERRY_PICK_HEAD','REVERT_HEAD','rebase-merge','rebase-apply','BISECT_LOG'].some(k=>existsSync(resolve(root,git('rev-parse','--git-path',k))));
+ !['MERGE_HEAD','CHERRY_PICK_HEAD','REVERT_HEAD','rebase-merge','rebase-apply','BISECT_LOG','sequencer','index.lock'].some(k=>existsSync(join(dir,k)));
+}
+const lockPath=()=>join(git('rev-parse','--absolute-git-dir'),'sofra-watch.lock');
+function activeWatcher(path){
+ if(!existsSync(path))return null;
+ const info=JSON.parse(readFileSync(path,'utf8'));
+ check(Number.isSafeInteger(info.pid)&&info.pid>0,'İzleyici kilidini denetle: '+path);
+ try{process.kill(info.pid,0);return info}
+ catch(err){if(err.code==='ESRCH')return null;throw err}
+}
+function watcherStatus(stop){
+ const path=lockPath(),info=activeWatcher(path);
+ if(!info){console.log('Çalışan izleyici yok.');return}
+ console.log('İzleyici',info.branch,'PID',info.pid,'başlangıç',info.started);
+ if(stop){
+  writeFileSync(path+'.stop',String(info.pid));
+  console.log('İzleyici bir sonraki kontrolden önce duracak.');
+ }
+}
+function lockWatcher(branch){
+ const path=lockPath();
+ const owner=JSON.stringify({pid:process.pid,branch,started:new Date().toISOString()});
+ const acquire=()=>writeFileSync(path,owner,{flag:'wx'});
+ try{acquire()}catch(e){
+  if(e.code!=='EEXIST')throw e;
+  const active=activeWatcher(path);
+  check(!active,'Bu kopyada izleyici zaten açık. PID '+active?.pid);
+  rmSync(path);acquire();
+ }
+ process.on('exit',()=>{
+  if(existsSync(path)&&readFileSync(path,'utf8')===owner){
+   rmSync(path+'.stop',{force:true});rmSync(path);
+  }
+ });
+ process.once('SIGINT',()=>process.exit(0));
+ process.once('SIGTERM',()=>process.exit(0));
+ console.log('İzleyici başladı.',branch,'PID',process.pid);
+ return ()=>readFileSync(path,'utf8')===owner&&
+  !(existsSync(path+'.stop')&&readFileSync(path+'.stop','utf8')===String(process.pid));
 }
 function identity(){
  const who=gh('api','user','--jq','.login');
@@ -68,19 +107,30 @@ function checkRemote(create=false){
  return remote;
 }
 function test(){
- for(const file of ['verify','preview','smoke'])run(process.execPath,['tools/'+file+'.mjs']);
- check(clean(),'Test veya derleme dosyaları değiştirdi. git status ile inceleyip yeni commit oluştur.');
+ const head=git('rev-parse','HEAD');
+ for(const file of ['verify','preview','smoke'])run(process.execPath,['tools/'+file+'.mjs','--check']);
+ check(head===git('rev-parse','HEAD')&&clean(),'Test sırasında commit veya dosyalar değişti. git status ile incele.');
+ return head;
 }
 function push(branch,sha){
  check(verifyLocal()===branch&&git('rev-parse','HEAD')===sha&&clean(),'Test sırasında dal veya dosyalar değişti. Gönderim durdu.');
- net('push','--set-upstream','origin','refs/heads/'+branch+':refs/heads/'+branch);
- console.log('Gönderildi',branch,sha.slice(0,8));
+ const ref='refs/heads/'+branch;
+ net('push','origin',sha+':'+ref);
+ const published=net('ls-remote','--heads','origin',ref).split(/\s/)[0];
+ check(published===sha,'Gönderimden sonra uzak dal değişti. Yerel ve uzak geçmişi incele.');
+ git('branch','--set-upstream-to=origin/'+branch,branch);
+ console.log('Gönderildi ve doğrulandı',branch,sha);
 }
-function sync(branch,init=false){
+function sync(branch,tested=null){
+ const init=tested!==null;
  check(verifyLocal()===branch,'Çalışılan dal değişti. İzleme durdu.');
- if(!clean()){console.log('Yerel dosyalar değişmiş, işlem yapılmadı.');return}
  const remote='refs/remotes/origin/'+branch,head=git('rev-parse','HEAD');
+ check(!init||tested===head,'Kurulum sırasında commit değişti. Yeniden denetle.');
  const found=net('ls-remote','--heads','origin','refs/heads/'+branch);
+ if(!clean()){
+  if(found)net('fetch','--no-tags','origin','refs/heads/'+branch+':'+remote);
+  console.log('Yerel değişiklikler korunuyor. Birleştirme ve gönderim bekliyor.');return;
+ }
  if(!found){
   check(init,'Uzaktaki dal bulunamadı. Yeni dal için init kullan.');
   if(branch==='main')check(!net('ls-remote','--heads','origin'),'Uzakta farklı bir dal var. Önce geçmişi incele.');
@@ -88,7 +138,7 @@ function sync(branch,init=false){
    net('fetch','--no-tags','origin','refs/heads/main:refs/remotes/origin/main');
    git('merge-base','--is-ancestor','origin/main',head);
   }
-  test();return push(branch,head);
+  return push(branch,head);
  }
  if(found.split(/\s/)[0]===head){
   if(!run('git',['rev-parse','--verify',remote],true).ok||git('rev-parse',remote)!==head)net('fetch','--no-tags','origin','refs/heads/'+branch+':'+remote);
@@ -99,21 +149,38 @@ function sync(branch,init=false){
  const [ahead,behind]=git('rev-list','--left-right','--count',head+'...'+remote).split(/\s+/).map(Number);
  check(!ahead||!behind,'İki tarafta farklı commit var. Otomatik birleştirme yapılmadı. git log --oneline --graph --all ile incele.');
  check(verifyLocal()===branch&&clean()&&git('rev-parse','HEAD')===head,'Yerel çalışma değişti. Eşitleme durdu.');
- if(behind){git('merge','--ff-only',remote);console.log('Alındı',branch,git('rev-parse','--short','HEAD'))}
- if(ahead){test();push(branch,head)}
+ if(behind){git('merge','--ff-only','--no-overwrite-ignore',remote);console.log('Alındı',branch,git('rev-parse','--short','HEAD'))}
+ if(ahead){if(!init)test();push(branch,head)}
  if(init)git('branch','--set-upstream-to=origin/'+branch,branch);
 }
 async function main(){
- if(!['restore','init','sync','watch','pages','status'].includes(mode)){
-  console.log('node tools/sync.mjs restore | status | init | sync | watch | pages');return;
+ if(!['restore','init','sync','watch','stop','pages','status'].includes(mode)){
+  console.log('node tools/sync.mjs restore | status | init | sync | watch | stop | pages');return;
  }
  if(mode==='restore'||mode==='init')restore();
  const branch=verifyLocal();
- if(mode==='restore'||mode==='status'){console.log(url,git('status','-sb'));return}
+ if(mode==='restore'||mode==='status'||mode==='stop'){
+  console.log(url,git('status','-sb'));watcherStatus(mode==='stop');return;
+ }
+ if(mode==='watch'){
+  const running=lockWatcher(branch);
+  while(running()){
+   console.log(new Date().toISOString(),branch,'denetleniyor');
+   try{identity();checkRemote();sync(branch)}
+   catch(err){
+    if(!/could not resolve|failed to connect|error connecting|connection (reset|timed out|refused|was aborted)|couldn't connect|timeout|timed out|no such host|network is unreachable|TLS handshake|HTTP 50[0234]|EAI_AGAIN|ECONNRESET|ENETUNREACH/i.test(err.message))throw err;
+    console.warn('Geçici ağ sorunu. Commit’ler korunuyor.',err.message);
+   }
+   console.log('60 saniye sonra yeniden denetlenecek. Durdurmak için Ctrl+C.');
+   await new Promise(done=>setTimeout(done,60000));
+  }
+  console.log('İzleyici durdu.');return;
+ }
  identity();
+ let tested=null;
  if(mode==='init'){
   check(clean(),'Önce yerel değişiklikleri incele. Otomatik commit oluşturulmaz.');
-  test();
+  tested=test();
  }
  const remote=checkRemote(mode==='init');
  if(mode==='pages'){
@@ -124,17 +191,14 @@ async function main(){
   const site=run('gh',['api',api],true);
   if(!site.ok){
    check(/HTTP 404|Not Found/i.test(site.err+' '+site.out),site.err);
-   gh('api','--method','POST',api,'-f','source[branch]=main','-f','source[path]=/');
+   gh('api','--method','POST',api,'-f','build_type=workflow');
+   gh('workflow','run','pages.yml','--ref','main','--repo',repo);
   }
   const p=JSON.parse(gh('api',api));
-  check(p.source?.branch==='main'&&p.source?.path==='/','Var olan Pages ayarı farklı. Değiştirilmedi.');
-  console.log('GitHub Pages',p.html_url,p.status||'durum bekleniyor');return;
+  check(p.build_type==='workflow'&&p.html_url==='https://merogith.github.io/yaprakdokumu/','Var olan Pages ayarı farklı. Değiştirilmedi.');
+  check(p.https_enforced,'Pages HTTPS zorunluluğunu kontrol et.');
+  console.log('GitHub Pages',p.html_url,'Actions · HTTPS');return;
  }
- do{
-  sync(branch,mode==='init');
-  if(mode!=='watch')return;
-  console.log('60 saniye sonra yeniden denetlenecek. Durdurmak için Ctrl+C.');
-  await new Promise(done=>setTimeout(done,60000));
- }while(true);
+ sync(branch,tested);
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1});
