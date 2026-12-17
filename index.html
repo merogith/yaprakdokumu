@@ -1,6 +1,6 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Çarşamba Sofrası · Yaprak Dökümü izleme kulübü</title>
-<meta name="theme-color" content="#301b1e"><link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./simge192.png"><style>
+<meta name="theme-color" content="#301b1e"><link rel="manifest" href="./app.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="./simge192.png"><link rel="apple-touch-icon" href="./simge192.png"><style>
 *{box-sizing:border-box} :root{--ink:#361834;--gold:#ffca74;--paper:#fff1d2;--red:#ff8370;--mint:#89e1c4}
 body{margin:0;color:var(--paper);font:15px Arial,sans-serif;background:radial-gradient(ellipse at 50% 30%,#7d293d88,transparent 58%),repeating-linear-gradient(90deg,#32132a,#32132a 18px,#38152f 18px,#38152f 36px);min-height:100svh}
 button{color:inherit;background:none;border:none;cursor:pointer;font:inherit;touch-action:manipulation;transition:transform .15s}button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid #fff;outline-offset:3px}button:hover{filter:brightness(1.09)}
@@ -167,8 +167,9 @@ const pad=n=>String(n).padStart(2,'0');
 const seed=()=> (2654435761+Math.imul(e.id-1,1013904223))>>>0;
 const endings={'Perde yeniden açılıyor':'Oda sabahları Doruk’un kütüphanesi, akşamları mahallenin sineması oldu. Tarık en ön sırada. Elinde tepsi yok.','Aynı saatte, haftaya':'Kulübün adı oylamada çıkmadı. Herkes aynı anda “Haftaya ne izliyoruz?” deyince tabela da belli oldu.','Sessiz grup':'Salon kaldı, grup sustu. Çarşamba olunca yirmi dört kişi birbirinden habersiz aynı kanalı açtı.'};
 const key='carsamba.kulup.1';
-let journal=[],picks=[],warning='';
+let journal=[],picks=[],warning='',saveBlocked=false;
 function stash(){
+ if(saveBlocked)return 'Önceki kayıt korundu · Bu sekmede kayıt kapalı';
  try {
   localStorage.setItem(key,JSON.stringify({journal,seats,picks,phase}));
   return warning||'Bu tarayıcıya kaydedildi';
@@ -178,9 +179,11 @@ function restartGame(){
  journal=[];e=data.episodes[0];total=0;bank=null;warning='';reset()
 }
 function restore(){
+ let raw;
  try{
-  const a=JSON.parse(localStorage.getItem(key));
-  if(!a)return restartGame();
+  raw=localStorage.getItem(key);
+  if(raw===null)return restartGame();
+  const a=JSON.parse(raw);
   if(!Array.isArray(a.journal)||a.journal.length>23||!['seat','card','reply','end'].includes(a.phase))throw Error();
   for(const entry of [...a.journal,a]){
    if(!Array.isArray(entry.seats)||!Array.isArray(entry.picks)||entry.picks.length>8)throw Error();
@@ -196,7 +199,13 @@ function restore(){
   if((phase==='seat'&&s.turn)||(phase==='card'&&s.status!=='open')||(phase==='reply'&&!s.turn)||(phase==='end'&&s.status==='open'))throw Error();
   render()
  }catch{
-  journal=[];bank=null;total=0;e=data.episodes[0];warning='Kayıt açılamadı · Yeniden başladın';reset()
+  if(typeof raw==='string'){
+   try{
+    localStorage.setItem(key+'.backup.'+Date.now(),raw);
+    warning='Eski kayıt açılamadı ve yedeklendi · Yeni oyun kaydedildi';
+   }catch{saveBlocked=true}
+  }else saveBlocked=true;
+  journal=[];bank=null;total=0;e=data.episodes[0];reset()
  }
 }
 
@@ -229,7 +238,8 @@ function choose(side){if(phase!=='card')return;picks.push(side);prev=s;choice=si
 function next(){phase=s.status==='open'?'card':'end';render()}
 function notebook(){
  const seen=data.episodes.slice(0,e.id).reverse().map(week=>{
- const record=journal[week.id-1],duel=data.retorts[week.id-1];
+ const current=week.id===e.id&&phase==='end'&&s.status==='won';
+ const record=current?{seats,picks}:journal[week.id-1],duel=data.retorts[week.id-1];
  const moves=record?.picks;const reply=moves?.findIndex((a,i)=>i===((Math.abs(record.seats.indexOf(week.focus)-record.seats.indexOf(duel.owner))%4===1)?1:2));
  return '<div class="entry"><b>'+week.id+'. akşam · '+week.title+'</b><br>'+week.intro+
  (moves?'<div class="rem">Kararın · '+week[moves[0]].label+'<br>'+P[duel.owner].name+' · '+duel[moves[reply]].recall+'</div>':'')+

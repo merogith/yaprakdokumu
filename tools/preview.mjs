@@ -1,8 +1,14 @@
 import {data} from './load.mjs';
 import {readFileSync as read} from 'node:fs';
 import {output} from './output.mjs';
+import {createHash} from 'node:crypto';
 const path=p=>new URL('../'+p,import.meta.url);
 const template=read(path('design/sofra.template'),'utf8');
 const src=read(path('tools/model.mjs'),'utf8').replace('export function model','function model');
 const css=[1,2,3,4].map(n=>'.pg'+n+'{background-image:url(data:image/webp;base64,'+read(path('design/kadro'+n+'.webp')).toString('base64')+')}').join('\n');
-output(path('index.html'),template.replace('MODEL',()=>src).replace('DATA',()=>JSON.stringify(data).replaceAll('<','\\u003c')).replace('PORTRAITS',()=>css));
+const html=template.replace('MODEL',()=>src).replace('DATA',()=>JSON.stringify(data).replaceAll('<','\\u003c')).replace('PORTRAITS',()=>css);
+const worker=read(path('design/sw.template'),'utf8');
+const hash=createHash('sha256').update(html).update(worker);
+for(const file of ['app.webmanifest','simge192.png','simge512.png'])hash.update(read(path(file)));
+output(path('index.html'),html);
+output(path('sw.js'),worker.replace('BUILD_HASH',hash.digest('hex').slice(0,16)));

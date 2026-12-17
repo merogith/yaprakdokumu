@@ -69,10 +69,8 @@ if(process.env.SOFRA_TEST_REMOTE){
  }
  try{
   git(temp,'clone','-q','--no-hardlinks','--single-branch','--branch','main',repo,local);
-  for(const name of ['sync','preview','verify','output']){
-   const path='tools/'+name+'.mjs';
-   copyFileSync(join(repo,path),join(local,path));git(local,'add','--',path);
-  }
+  copyFileSync(join(repo,'tools','sync.mjs'),join(local,'tools','sync.mjs'));
+  git(local,'add','--','tools/sync.mjs');
   git(local,'commit','-qm','test','--allow-empty');
   git(temp,'clone','-q','--bare','--no-hardlinks',local,remote);
   git(local,'remote','set-url','origin',target);

@@ -5,7 +5,10 @@ const {episodes:E,characters:P,bonds:B,rules:R,common:C,personal:H,retorts:X}=da
 const unique=a=>new Set(a).size===a.length, tags=Object.keys(R.tags);
 assert.equal(P.length,24);assert.equal(E.length,24);assert.equal(C.length,72);assert.equal(H.length,72);assert.equal(X.length,24);
 assert(unique(E.map(e=>e.focus)));assert(unique(X.map(x=>x.owner)));assert(unique(B.map(b=>[b.a,b.b].sort().join(','))));
-assert(unique([...H,...C,...X].map(c=>c.id)));
+assert.equal(B.length,66);
+for(const b of B)assert(g.people[b.a]&&g.people[b.b]&&b.a!==b.b&&Number.isInteger(b.value)&&Math.abs(b.value)<=R.relationCap&&b.why);
+const ids=[...H,...C,...X].map(c=>c.id).concat(E.map(e=>'e'+e.id));
+assert(ids.every(id=>typeof id==='string'&&id.length>0)&&unique(ids));
 P.forEach((p,i)=>{
  assert.equal(p.id,i+1);assert(p.age>=18&&R.traits[p.trait]&&p.aside&&p.bio&&tags.includes(p.trigger)&&p.motive);
  assert([p.talk,p.temper,p.tact,p.insistence].every(n=>Number.isInteger(n)&&n>=1&&n<=5));
@@ -19,7 +22,7 @@ E.forEach((e,i)=>{
  assert(e.id===i+1&&e.cast.length===6&&unique(e.cast)&&e.cast.includes(e.focus)&&e.cast.every(id=>g.people[id])&&e.left.echo&&e.right.echo&&e.intro&&e.outro);
  assert(x.against===e.focus&&e.cast.includes(x.owner)&&x.owner!==e.focus&&x.episode===e.id);
  assert.equal(x.returnAt,E.find(z=>z.id>e.id&&z.cast.includes(x.owner)&&z.cast.includes(x.against))?.id??null);
- assert(x.left.relationship*x.right.relationship===-1&&x.left.recall&&x.right.recall);
+ assert(x.left.relationship*x.right.relationship===-1&&x.left.recall&&x.right.recall&&x.opening.left&&x.opening.right);
  assert.equal(tables[i].length,60);
  for (const a of tables[i]){
   const s=g.begin(e,a);
@@ -32,6 +35,7 @@ E.forEach((e,i)=>{
     assert.equal(d.speaker,x.owner);assert.equal(d.card.quote,x.opening[k]);
     for(const z of ['left','right']){
       let r=g.play(t,z);assert.equal(r.memory.length,1);assert.equal(r.memory[0].after,g.bond(x.owner,e.focus)+x[z].relationship);assert.deepEqual(t.ledger,{});
+      assert.equal(g.bond(x.owner,e.focus,r.ledger),r.memory[0].after);
     }
   }
  }
@@ -70,6 +74,12 @@ for(let i=0;i<N;i++){
  assert.equal(s.history.length,192);assert.equal(s.memory.length,24);
  const result=g.finale(stars,s.ledger);ends[result]=(ends[result]??0)+1;
 }
+const speeches=samples.flatMap(s=>s.log),remembered=samples.flatMap(s=>s.history);
+assert.deepEqual(new Set(speeches.map(t=>t.speaker)),new Set(P.map(p=>p.id)));
+assert(speeches.every(t=>ids.includes(t.card)));
+assert.equal(remembered.length,16);
+for(const m of remembered)assert.deepEqual(m,samples.find(s=>s.memory.id===m.id).memory);
+console.log(P.length,'konuşmacı,',B.length,'bağ,',ids.length,'kart,',ids.length*2,'karar,',remembered.length,'geri dönüş');
 const totals=R.acts.map((_,j)=>Object.fromEntries(['random','low','high','smart','three'].map(k=>[k,Number((rows.slice(j*6,j*6+6).reduce((a,b)=>a+b[k],0)*100/(6*N)).toFixed(1))])));
 console.log({totals,ends,retries,recalls});
 for (const [k,v] of Object.entries({samples,report:{N,totals,rows,ends,retries,recalls}}))output(new URL('../docs/'+k+'.json',import.meta.url),JSON.stringify(v,null,2));

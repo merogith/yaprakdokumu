@@ -23,6 +23,20 @@ for(const sample of samples){
 assert.equal(e.id,1);assert.equal(total,0);
 `,context);console.log('Takas, itiraz, geri alma ve 24 akşamın tamamı doğru.');
 const proofs=JSON.parse(fs.readFileSync(new URL('../docs/finals.json',import.meta.url)));
+for(const full of [false,true]){
+ const key='carsamba.kulup.1',raw='{"journal":[',store=new Map([[key,raw]]);
+ const localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>{
+  if(full&&k!==key)throw Error('Kota dolu');
+  store.set(k,v);
+ }};
+ const cx=vm.createContext({document,navigator:{},localStorage});
+ vm.runInContext(js,cx);
+ vm.runInContext("start();choose('left')",cx);
+ assert([...store.values()].includes(raw),'Açılamayan kayıt kayboldu');
+ if(full)assert.equal(store.get(key),raw);
+ else assert.equal(JSON.parse(store.get(key)).phase,'reply');
+}
+console.log('Bozuk kayıt ve dolu depolama durumlarında eski veri korundu.');
 for(const [ending,{stars,path}] of Object.entries(proofs)){
  const saved=new Map();
  const localStorage={getItem:k=>saved.get(k)??null,setItem:(k,v)=>saved.set(k,v)};
@@ -47,7 +61,9 @@ for(const [ending,{stars,path}] of Object.entries(proofs)){
  c.expected={ending,stars};
  vm.runInContext(`
    assert.equal(e.id,24);assert.equal(total+g.stars(s),expected.stars);
-   assert($('article').innerHTML.includes(expected.ending));advance()
+   assert($('article').innerHTML.includes(expected.ending));notebook();
+   assert.equal(($('dialog div').innerHTML.match(/Kararın ·/g)||[]).length,24,'Son akşamın kararı eksik');
+   advance()
  `,c);
  c=reload();
  vm.runInContext("assert.equal(e.id,1);assert.equal(total,0);assert.equal(journal.length,0)",c);
