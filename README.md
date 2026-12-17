@@ -10,6 +10,10 @@ Bu bağımsız hayran çalışması, 2006–2010 arasında yayımlanan Yaprak D�
 
 ## Oyna
 
+**[Çarşamba Sofrası’nı tarayıcıda oyna](https://merogith.github.io/yaprakdokumu/)** · [Kurallar ve finaller](GAME_DESIGN.md) · [Proje durumu](PROJECT_STATE.md)
+
+İlk açılışı internet bağlantısıyla yap. Kurulumdan sonra aynı tarayıcı ve cihazda çevrimdışı devam edebilirsin. Destekleyen tarayıcılarda yükleme seçeneğiyle veya iPhone’da Safari’nin Ana Ekrana Ekle menüsüyle oyunu uygulama olarak açabilirsin. Tarayıcı verilerini silmek yerel kaydı da siler.
+
 Dosyaları indirdiysen `index.html` dosyasını tarayıcıda aç. JS ve portreler içindedir. Cihazın dosya ön izlemesi betikleri desteklemiyorsa tarayıcıyla açmak gerekir. Yerel dosya kaydı tarayıcıya göre değişir. İnternet üzerinden kurulum için HTTPS gerekir.
 
 1. Bora ile Şükran’a dokunarak yerlerini değiştir. Tarık’a kimin hangi sırada itiraz edeceğini kontrol et. Profil düğmesinden tepkileri öğren.
@@ -35,25 +39,30 @@ Kanal D’nin 174 bölüm tanıtımını içeren araştırma dizininden seçilmi
 
 ## Geliştirme ve kontrol
 
-Node.js 24 ile kök dizinden çalıştır. Harici npm paketine ihtiyaç yoktur.
+Node.js 24 ile kök dizinden çalıştır. Harici npm paketine ihtiyaç yoktur. Arayüz kontrolü için Python 3.13 sanal ortamında bir defa `python -m pip install -r tools/requirements-ui.txt` ve `python -m playwright install --only-shell chromium` çalıştır.
 
 ```sh
 node tools/verify.mjs
 node tools/preview.mjs
 node tools/smoke.mjs
+python tools/check_ui.py
+node tools/check_sync.mjs
 ```
 
 - `data/` içindeki yedi JSON içerik ve denge verileridir. `tools/model.mjs` aynı girişte aynı sonucu verir. `design/sofra.template` arayüzü, `tools/preview.mjs` ise tek dosyalık dağıtımı üretir. Üretilen HTML’yi elle değiştirme.
 - `tools/check_ui.py` Python, Playwright ve Chromium ile yerel bir test sunucusu kullanır. GitHub Pages alt yolunu taklit eder, cihazı çevrimdışı yapar, kumandayı ve kayıt yüklemeyi dener. Bir tam kampanya boyunca yatay taşmayı ve kaynak menüsünü denetler. `tools/book.py` ReportLab, WebP okuyabilen Pillow ve Noto yazı tiplerini kullanır.
 - Kayıtlar `carsamba.kulup.1` anahtarı altında yalnız o tarayıcıda saklanır. Kaydedilen koltuklar ile kararlar yeniden oynatılır. Kararların anlamı değiştiğinde kayıt sürümünü yükselt. Son ekranda yeni kampanya seçilince kayıt sıfırlanır.
-- PWA, uygulama dosyalarını yeniden açılış için önbelleğe alır. Varlıkları değiştirirken `sw.js` içindeki önbellek sürümünü de artır. Haricî kaynak bağlantıları internet gerektirir.
+- PWA için `design/sw.template` dosyasını düzenle. `preview.mjs`, `index.html` ile `sw.js` dosyalarını ve içerik değiştikçe yeni önbellek sürümünü üretir. Haricî kaynak bağlantıları internet gerektirir.
+- `python tools/check_ui.py --screenshots` yalnız istenirse üç ekran görüntüsünü yeniler. Varsayılan test dosya yazmaz. `node tools/check_sync.mjs` geçici yerel Git kopyalarında ağ kesintisini, çift izleyiciyi, çakışmayı ve iki yönlü güncellemeyi sınar.
 
 ## GitHub Pages
 
-Depo adı `yaprakdokumu`. Yayın kaynağı olarak `main` dalının kökü seçildiğinde ek derleme gerekmez. Uygulama, manifest ve servis çalışanı göreli yollar kullanır. İlk başarılı çevrimiçi yüklemeden sonra destekleyen tarayıcıların kurulum seçeneği veya iPhone’da Safari’nin Ana Ekrana Ekle menüsü kullanılabilir. Gerçek telefon kurulumu ve canlı yayın ayrıca doğrulanmalıdır.
+[GitHub Actions](https://github.com/merogith/yaprakdokumu/actions/workflows/pages.yml) ana dalı derler ve testler geçince beş oyun dosyasını yayımlar. Canlı sürüm için `python tools/check_ui.py --live` çalıştır. Komut gerçek adresteki uygulamayı yerel kopyayla karşılaştırır ve 24 akşamı çevrimdışı oynar.
 
 ## Codex Desktop ve GitHub
 
 [Kurulum, eşitleme ve yayın](GITHUB.md) · [Proje notları](AGENTS.md)
+
+[Mimari ve veri yapıları](ARCHITECTURE.md) · [Değişiklikler](CHANGELOG.md) · [Yol haritası](ROADMAP.md) · [Açık işler](TODO.md)
 
 ZIP ile gelen projede `node tools/sync.mjs restore` Git geçmişini korur. `init` yayınlanabilir oyun deposunu kurar. `sync` bir seferlik eşitler. `watch` açık kaldığı sürece temiz çalışma ağacındaki commit’leri iki yönde denetler. `pages` ayrıca GitHub Pages yayınını ayarlar.

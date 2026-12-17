@@ -1,27 +1,64 @@
-# Desktop ve GitHub arasında çalışma
+# GitHub, eşitleme ve yayın
 
-Oyun, farklı makinelerde normal Git commit’leriyle ilerler. Araştırma ve eski tasarımlar bu klasörün dışındadır. Yalnız bu deponun dosyaları gönderilir. Özel erişim anahtarı veya .env kullanılması gerekmez.
+[Depo](https://github.com/merogith/yaprakdokumu) · [Oyun](https://merogith.github.io/yaprakdokumu/) · [Yayın geçmişi](https://github.com/merogith/yaprakdokumu/actions/workflows/pages.yml)
 
-## İlk bağlantı
+## Yeni bir geliştirme ortamı
 
-1. Git, Node.js 24 ve GitHub CLI hazır olmalı. `gh auth status` ile github.com üzerindeki etkin hesabın `merogith` olduğunu kontrol et. Oturum yoksa kendi bilgisayarında `gh auth login --hostname github.com --web --git-protocol https` ile giriş yap. Doğrulama bilgilerini sohbete veya dosyalara yazma.
-2. ZIP ile gelindiyse önce `node tools/sync.mjs restore` çalıştır. Zaten Git kopyasıysa bu komut durumu gösterir. Git klasörü yoksa komşu `../yaprakdokumu.bundle` içinden geçmişi kurtarır. Düzenlenmiş çalışma dosyalarına yazmaz. Bu yüzden ilk kurulumdan önce paket yapısını koru. Alternatif olarak paketin kökünden `git clone yaprakdokumu.bundle calisma` ile yeni bir dizine geç, orada `git remote set-url origin https://github.com/merogith/yaprakdokumu.git` uygula.
-3. `node tools/sync.mjs init` hesap adını ve proje geçmişini kontrol eder. Temiz dalda testleri çalıştırır. Hedef bulunmazsa GitHub CLI ile **herkese açık** `merogith/yaprakdokumu` deposunu oluşturur. Varsa görünürlüğünü değiştirmez. Boş depoya main’i gönderir. Var olan bağımsız geçmişte, yanlış kullanıcıda veya yetki hatasında durur. Yeni bir uzak dal da bu komutla açılabilir. Orijinal çalışma dışındaki dizinleri kapsamaz.
-4. `git rev-parse HEAD` çıktısıyla `gh api repos/merogith/yaprakdokumu/commits/main --jq .sha` değerini karşılaştır. Birbirine eşit olduklarında kod GitHub’dadır.
-5. Herkese açık oyunu yayımlamak için eşit ve temiz main üzerinde `node tools/sync.mjs pages` çalıştır. Bu adım GitHub Pages yönetim yetkisi ister. Mevcut başka bir yayın kaynağını değiştirmez. `gh api repos/merogith/yaprakdokumu/pages --jq "[.status,.html_url]"` ile durumu kontrol et. Yayın tamamlanınca sayfadaki oyun adını ve simgeleri doğrula. Pages etkinleşince ana dala gelen commit’ler yeniden yayımlanır.
+Git, GitHub CLI, Node.js 24 ve Python 3.13 kullan. Yalnızca oynamak için tarayıcı yeterlidir. Node tarafında npm paketi yoktur. Windows devir paketinde `Gelistir.cmd` doğru Node ve Python sürümlerini yalnız o terminale ekler.
 
-Bilgisayarda Git kimliği tanımlı değilse bu proje için `git config --local user.name merogith` ve `git config --local user.email 78686733+merogith@users.noreply.github.com` kullanılabilir. Kişisel e-postayı yayımlamamak için göndermeden önce commit’lerin yazar bilgilerini kontrol et.
+```sh
+git clone https://github.com/merogith/yaprakdokumu.git
+cd yaprakdokumu
+git status -sb
+git remote -v
+git log --oneline -10
+gh auth status
+gh api user --jq .login
+node --version
+python --version
+```
 
-## Birden çok ortam
+Hesap `merogith` olmalı. Oturum yoksa `gh auth login --hostname github.com --web --git-protocol https` ile tarayıcıda doğrula. Gizli bilgi paylaşma. Başka bir kimlikle gönderme yapma. Bu depo için yerel yazar bilgisi gerekirse GitHub’ın yayımlanmayan e-posta adresini kullan.
 
-- İlk gönderimden sonra ikinci bilgisayarda `git clone https://github.com/merogith/yaprakdokumu.git` ile çalış. Mevcut paket varsa onun içinde de `init` kullanılabilir. İki kopyanın ilk ortak commit’i `d210d2a`.
-- **Tek seferlik** eşitleme için temiz çalışma ağacında `node tools/sync.mjs sync` çalıştır. Görünür ve yazılabilir bir uzak dal gerekir. Sadece bir taraf ilerlediğinde gönderir veya alır.
-- **Sürekli** eşitleme için güvenilen bir depoda ayrı terminalden `node tools/sync.mjs watch` çalıştır. Bağlanan her bilgisayarda ayrı açılır. Çalıştığı sürece ilk kontrolden sonra her 60 saniyede kontrol eder. Temiz ağaçtaki yerel commit’ler testlerden sonra otomatik gönderilir. Uzak commit’ler yalnız hızlı ileri alma ile uygulanır. Çalışma dosyaları değişmişse bekler. Dal değişirse, yetki sorunu olursa, testler başarısız olursa ya da geçmişler ayrışırsa durur. `Ctrl+C` ile sonlandır. Bu işlem masaüstü oturumu açıkken çalışır. Bilgisayar kapandığında veya terminal sonlandığında yeniden başlatmak gerekir.
-- Bu yöntem commit edilmemiş dosyaları, editördeki anlık yazıyı, oyun kayıtlarını veya Codex sohbetini eşitlemez. `watch` açıksa o dalda oluşturulan tüm commit’ler gönderileceği için commit kapsamına dikkat et. Sohbet veya bulut görevi sona erdiğinde arka plan sürecinin açık kaldığını varsayma.
-- Aynı anda iki farklı iş yürütmek için güncel main’den `git switch -c codex/desktop-<konu>` ve diğer ortamda `git switch -c codex/cloud-<konu>` gibi ayrı dallar aç. İlk gönderim için değişiklikleri commit ettikten sonra `init` çalıştır. Sonra o dalda `sync` veya `watch` kullan. Her dal için GitHub’da pull request ile inceleme ve birleştirme yapılabilir. Bu araç pull request birleştirmez. GitHub web arayüzü, terminal ve Codex aynı uzak depoyu paylaşır.
+```sh
+git config --local user.name merogith
+git config --local user.email 78686733+merogith@users.noreply.github.com
+```
 
-## Bağlantı ve uyuşmazlıklar
+**Paketten kurtarma.** Çalışma dosyaları var ve `.git` eksikse bir üst klasördeki `yaprakdokumu.bundle` ile `node tools/sync.mjs restore` çalışır. Mevcut dosyaları değiştirmez. Elinde sadece bundle varsa önce `git clone -b main -o paket ./yaprakdokumu.bundle yaprakdokumu`, sonra oyun klasöründe `git remote add origin https://github.com/merogith/yaprakdokumu.git` ve `git branch --unset-upstream` kullan. Ortak ilk commit `d210d2a` olmalıdır. Bu kurtarma işlemi için tam geçmiş gerekir.
 
-GitHub bağlantısındaki 403, kullanılan entegrasyonun yetkisine bağlı olabilir. Kendi GitHub CLI oturumunda `gh api user --jq .login` ve `gh repo view merogith/yaprakdokumu` ile kontrol et. Hesapta erişim yoksa `init` buna rağmen içeriklerin üzerine yazmaz. Depo oluşturulmuş fakat boşsa kullanıcı tarafından seçilen GitHub entegrasyonunun erişimini de kontrol et.
+## Günlük komutlar
 
-Çakışmada `git status`, `git fetch origin` ve `git log --oneline --graph --all -20` ile iki tarafı karşılaştır. Farkları incelemeden force-push, hard reset veya otomatik birleştirme yapma. Yerel kayıtlarla uzaktaki kodu kaybetmemek için iki ayrı dalda karşılaştır.
+| Komut | Davranış |
+| --- | --- |
+| `node tools/sync.mjs status` | Git durumu, hedef ve bu kopyada çalışan izleyicinin işlem numarası. |
+| `node tools/sync.mjs init` | Hesabı, kökü, geçmişi, testleri ve hedefi denetler. Depo yoksa herkese açık oluşturur. Var olan deponun görünürlüğünü değiştirmez. Yeni dalın ilk gönderimini de yapar. |
+| `node tools/sync.mjs sync` | Tek kontrol yapar. Temiz dal yalnız gerideyse hızlı ileri alır, yalnız ilerideyse yerel testleri çalıştırıp sınanan SHA’yı gönderir ve uzak SHA’yı kontrol eder. |
+| `node tools/sync.mjs watch` | Ayrı terminalde hemen başlar. Her kontrolden 60 saniye sonra yenisini çalıştırır. Windows paketinde `Izle.cmd` aynı işi yapar. |
+| `node tools/sync.mjs stop` | Çalışan izleyicinin sonraki denetimden önce kapanmasını ister. Açık terminalde Ctrl+C ile de durdurabilirsin. |
+| `node tools/sync.mjs pages` | Temiz ve uzakla eşit `main` üzerinde test, Actions kaynağı, HTTPS ve site adresi kontrollerini yapar. Yayın yoksa kurar. Farklı bir ayarı değiştirmez. |
+
+İzleyici terminal kapanırsa durur. Bilgisayar açılınca kendiliğinden başlamaz. Yeni oturumda durumuna bak. Sürekli terminal kullanılamıyorsa başta ve her tamamlanan işin sonunda tek seferlik eşitleme yap. Kilit her çalışma kopyasının Git dizinindedir. Bu makinede başlatılan arka plan oturumunun kayıtları `.git/sofra-watch.log` ve `.git/sofra-watch.err` dosyalarındadır.
+
+**Paylaşılan birim commit’tir.** İzleyici dosya eklemez, commit oluşturmaz. Editörde kaydedilmemiş yazı, çalışma ağacındaki taslak, sohbet ve cihazdaki oyun kaydı paylaşılmaz. Dalda oluşturduğun tüm yerel commit’ler temiz ağaçta gönderilebilir. Gizli dosyaları ve araştırma arşivini dışarıda tut.
+
+## Ayrı işler ve sorun giderme
+
+- Ortak `main` güncelse `git switch -c codex/desktop-konu` ile bir dal aç. Diğer ortamda `codex/cloud-konu` veya `codex/feature-konu` kullan. İlk gönderim için `init`, sonrasında o dal için `sync` ya da `watch` çalıştır. İncelemeyi pull request üzerinden yap. İzlenen dal değişirse izleyici durur.
+- Yerel değişiklikler varken uzak dal alınabilir ama çalışma ağacına uygulanmaz. Geçici ağ hatasında izleyici yeniden dener. Tek seferlik komut hatayı bildirir. Yetki, test veya ayrışma hatasında nedeni incele.
+- Ayrışmada `git fetch origin`, `git status -sb` ve `git log --oneline --graph --all -20` ile iki tarafı karşılaştır. Geçmişleri ayrı dallarda koru. Force push, hard reset ve otomatik çakışma çözümü kullanma.
+- GitHub bir iş akışı değişikliğini yetki nedeniyle reddederse aynı hesaba ait yetkili Git bağlantısını kullan. CLI oturumunda gerekirse `gh auth refresh --hostname github.com --scopes workflow` ile tarayıcıdan doğrula. Genel Git ayarlarına erişim anahtarı yazma.
+
+## Yayını doğrulama
+
+[İş akışı](.github/workflows/pages.yml) ana dala gelen gönderimlerde ve pull request’lerde oyunu yeniden derler. Çıktı farkı, test hatası veya tarayıcı hatası yayını engeller. Ana dalda iki yerel Git kopyasıyla izleyici testi de çalışır. Yalnız başarılı ana dal işi `index.html`, `app.webmanifest`, `sw.js`, `simge192.png` ve `simge512.png` dosyalarını yayımlar. Gerekirse aynı işi `gh workflow run pages.yml --ref main` ile yeniden başlat.
+
+```sh
+git rev-parse HEAD
+gh api repos/merogith/yaprakdokumu/commits/main --jq .sha
+gh run list --workflow pages.yml --branch main --limit 3
+gh api repos/merogith/yaprakdokumu/pages --jq "[.build_type,.https_enforced,.html_url]"
+python tools/check_ui.py --live
+```
+
+İki SHA eşit olmalı. Doğru çalışmanın hem test hem yayın işi bittikten sonra canlı testi yap. Bu test gerçek adresteki dosyaları yerel sürümle karşılaştırır ve izole tarayıcıda bağlantıyı keserek oyunu sürdürür. Hata varsa `gh run view ÇALIŞMA_NUMARASI --log-failed` ile nedeni araştır.
