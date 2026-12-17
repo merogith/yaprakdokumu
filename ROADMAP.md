@@ -14,4 +14,4 @@ Sürüm 4 ölçümleri [oyun kurallarında](GAME_DESIGN.md) yer alır. Aynı ba�
 
 ## 4 · İçerik ve sunum
 
-Beş sezondan 24 bölümün bağlantısı profillere ve seyir defterine eklendi. Bir sonraki içerik çalışmasında karakter seslerini ve önceki kararlara yapılan göndermeleri değerlendir. Kart geçişlerinde azaltılmış hareket tercihini koru. Yeni görsel veya olay eklerken önce [oyun kurallarını](GAME_DESIGN.md), ardından kaynakları, kayıt geçişini ve tasarım kitabını gözden geçir.
+Beş sezonun 174 bölümü oynanabiliyor. 24 sofra akşamı ilgili bölümlere bağlandı. Oyuncu denemelerinde özel yolların anlaşılmasını, ana hikâye ile serbest oyunun ayrımını ve 38–39. bölüm geçişini gözlemle. Yeni içerik eklerken [oyun kurallarını](GAME_DESIGN.md), kaynakları, eski kayıtların geçişini ve tasarım kitabını gözden geçir.

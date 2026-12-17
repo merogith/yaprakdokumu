@@ -1,5 +1,7 @@
 # Çarşamba Sofrası · Görsel kaynaklar
 
+[Mevsimler](mevsimler.webp) 1536 × 1024 boyutunda özgün bir çizimdir. Yerleşik görsel üretim aracıyla bu oyun için oluşturuldu. İki sütun ve üç sıradaki altı sahne köşk, mektuplar, vapur, yüzükler, bavul ve Karadeniz kıyısını gösterir. Beş sezona ve oyun sonuna ait bu çizimler tek WebP dosyasından CSS ile gösterilir.
+
 [Salon](salon.webp) ve [masa](sofra.webp) bu oyun için yerleşik görsel üretim aracıyla ayrı ayrı üretildi. Arka plan, küçük ekranda ortadaki gece manzarasını koruyacak şekilde kırpılır. Şeffaf masa, portreler ve metin farklı katmanlardadır. Dört eski portre dosyası korunur. [Simgeler](simgeler.svg) SVG olarak çizildi. Oyun açılırken dışarıdan görsel veya yazı tipi indirilmez.
 
 ## Yazı tipleri

@@ -4,7 +4,7 @@ import {output} from './output.mjs';
 import {createHash} from 'node:crypto';
 const path=p=>new URL('../'+p,import.meta.url);
 const template=read(path('design/sofra.template'),'utf8');
-const src=read(path('tools/model.mjs'),'utf8').replace('export function model','function model');
+const src=['model','story'].map(name=>read(path('tools/'+name+'.mjs'),'utf8').replace('export function','function')).join('\n');
 const css=[1,2,3,4].map(n=>'.pg'+n+'{background-image:url(data:image/webp;base64,'+read(path('design/kadro'+n+'.webp')).toString('base64')+')}').join('\n');
 const file=p=>read(path('design/'+p),'utf8');
 const embed=(name,mime)=>'url(data:'+mime+';base64,'+read(path('design/'+name)).toString('base64')+')';
@@ -15,9 +15,11 @@ const fonts=['fraunces','nunito'].flatMap(family=>['latin-ext','latin'].map(subs
 })).join('\n');
 const art=['sofra','salon'].map((name,i)=>(i?'.salon':'.wood')+'{background-image:'+embed(name+'.webp','image/webp')+'}').join('\n');
 const licenses=['fraunces','nunito'].map(name=>file('fonts/'+name+'-LICENSE.txt').trim()).join('\n\n');
-const blocks={STYLE:file('sofra.css'),PORTRAITS:[fonts,art,css].join('\n'),ICONS:file('simgeler.svg'),
+const scenes='.yd-art{background-image:'+embed('mevsimler.webp','image/webp')+'}';
+const blocks={STYLE:file('sofra.css')+'\n'+file('hikaye.css'),PORTRAITS:[fonts,art,css,scenes].join('\n'),ICONS:file('simgeler.svg'),
  LICENSES:licenses.replaceAll('&','&amp;').replaceAll('<','&lt;'),MODEL:src,MOTION:file('hareket.js'),DATA:JSON.stringify(data).replaceAll('<','\\u003c')};
-const html=template.replace(/\b(STYLE|PORTRAITS|ICONS|MODEL|MOTION|DATA|LICENSES)\b/g,k=>blocks[k]);
+blocks.STORY=file('hikaye.js');
+const html=template.replace(/\b(STYLE|PORTRAITS|ICONS|MODEL|MOTION|DATA|LICENSES|STORY)\b/g,k=>blocks[k]);
 const worker=read(path('design/sw.template'),'utf8');
 const hash=createHash('sha256').update(html).update(worker);
 for(const file of ['app.webmanifest','simge192.png','simge512.png'])hash.update(read(path(file)));

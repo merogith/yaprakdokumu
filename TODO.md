@@ -7,5 +7,6 @@
 | 3 | Erişilebilirlik kontrolü | Ekran okuyucuyla kart duyurusu, yüksek metin boyutu ve tek elle erişim gerçek cihazda denenir. |
 | 4 | Zorluk eğrisini oyuncularla doğrulama | Özellikle 13. ve 19. akşamlarda ilk deneme, tekrar sayısı ve kullanılan kumanda tercihleri gözlenir. |
 | 5 | Tasarım kitabının yeni baskısı | İlk sürümün PDF dosyası korunur. Yeni baskıda değişen yaprak koşulları, mobil ekranlar ve eşleşmeler yer alır. |
+| 6 | Hikâyeyi yeni oyuncularla deneme | Özel yolun neden açıldığını ve serbest oyunun kaydı etkileyip etkilemediğini oyuncu kendi sözleriyle açıklayabilir. |
 
 Önce [proje durumunu](PROJECT_STATE.md) ve açık Git değişikliklerini kontrol et. Tamamlanan işleri [değişiklik kaydına](CHANGELOG.md) taşı.

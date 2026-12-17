@@ -1,18 +1,30 @@
 # Çarşamba Sofrası
 
-**Yaprak Dökümü izleme kulübü · 24 çarşamba, altı sandalye ve tek bir kumanda**
+**[Yaprak Dökümü · 174 bölümü oyna](https://merogith.github.io/yaprakdokumu/#hikaye)** · **[Çarşamba Sofrası · 24 akşamı oyna](https://merogith.github.io/yaprakdokumu/#sofra)**
+
+## Yaprak Dökümü
+
+İstanbul’daki eski evin onarımıyla Necla’nın okul masrafları aynı güne denk geliyor. Ali Rıza olarak parayı nasıl kullanırsın? İlk kararın yıllar sonra bavuluna ne koyabileceğini bile değiştirebilir.
+
+Beş sezon boyunca 16 farklı karakterin yerine geç. Her bölümde bir karar verip sonucunu oku. **Bağ**, **Gerçek** ve **Özgürlük** seçimlerinden en sık yaptığın, oyunun üç sonundan birini açar. 376 seçeneğin 28’i önceki kararlara bağlı. **Aile defteri** için kitap simgesine dokun. Kararlarını görebilir veya numarasını seçtiğin bölümü kaydını değiştirmeden deneyebilirsin.
+
+Her bölüm dizideki olaydan başlar. Kararlar, sonuçlar ve oyun sonları bu oyun için yazıldı. [Bölüm verisinde](data/story.json) 174 kaynak adresi var. Finalde tanıtımın anlatmadığı gelişmeler için arşivin final incelemesi ile [son buluşma](https://www.kanald.com.tr/yaprakdokumu/foto-galeri/son-yaprak-ali-riza-bey) ve [dönüş](https://www.kanald.com.tr/yaprakdokumu/foto-galeri/basladigi-yerde-biten-yaprak-dokumu) galerileri de kullanıldı. Şiddet, kayıp ve yas temaları içerir.
+
+## Çarşamba Sofrası
 
 Bir apartmanda eski bir televizyon bulundu. Komşular her çarşamba toplanıp dizi izliyor. Yönetim ortak odayı depoya çevirmek istiyor. Dizinin sonuna kadar sofrayı bir arada tut, televizyonu kimin getirdiğini öğren ve odanın geleceğine karar ver.
 
 ![İlk akşamın masa görünümü](docs/masa.png)
 
-Bu bağımsız hayran çalışması, 2006–2010 arasında yayımlanan Yaprak Dökümü dizisini birlikte izleyen özgün komşular hakkındadır. Diziyle resmî bağlantısı yoktur. Oyuncu fotoğrafı, dizi müziği ve video kullanılmaz. Portreler proje için yapay zekâyla üretilmiştir. 18+ aile komedisi, argo, aldatma, maddi sıkıntılar ve yetişkin imaları içerir. Bölüm bağlantıları sürprizleri açık edebilir.
+İki mod da 2006–2010 arasında yayımlanan Yaprak Dökümü üzerine bağımsız bir hayran çalışmasıdır. Diziyle resmî bağlantısı yoktur. Oyuncu fotoğrafı, dizi müziği ve video kullanılmaz. Portreler ve mekânlar proje için yapay zekâyla üretilmiştir. 18+ aile komedisi, argo, aldatma, maddi sıkıntılar ve yetişkin imaları içerir. Bölüm bağlantıları sürprizleri açık edebilir.
 
 ## Oyna
 
-**[Çarşamba Sofrası’nı tarayıcıda oyna](https://merogith.github.io/yaprakdokumu/)** · [Kurallar ve finaller](GAME_DESIGN.md) · [Proje durumu](PROJECT_STATE.md)
+**[Oyuna devam et](https://merogith.github.io/yaprakdokumu/)** · [Kurallar ve finaller](GAME_DESIGN.md) · [Proje durumu](PROJECT_STATE.md)
 
 İlk açılışı internet bağlantısıyla yap. Kurulumdan sonra aynı tarayıcı ve cihazda çevrimdışı devam edebilirsin. Destekleyen tarayıcılarda yükleme seçeneğiyle veya iPhone’da Safari’nin Ana Ekrana Ekle menüsüyle oyunu uygulama olarak açabilirsin. Tarayıcı verilerini silmek yerel kaydı da siler.
+
+[Hikâyenin telefon görünümü](docs/hikaye.png) · Sofranın ortasındaki **Yaprak Dökümü** düğmesinden o akşama karşılık gelen bölümü de deneyebilirsin.
 
 Dosyaları indirdiysen `index.html` dosyasını tarayıcıda aç. Kod, çizimler, bölüm notları ve Türkçe yazı tipleri içindedir. Cihazın dosya ön izlemesi betikleri desteklemiyorsa tarayıcıyla açmak gerekir. Yerel dosya kaydı tarayıcıya göre değişir. İnternet üzerinden kurulum için HTTPS gerekir.
 
@@ -49,11 +61,12 @@ python tools/check_ui.py
 node tools/check_sync.mjs
 ```
 
-- `data/` içindeki sekiz JSON içerik ve denge verileridir. `tools/model.mjs` aynı girişte aynı sonucu verir. `design/sofra.template`, `design/sofra.css` ve `design/hareket.js` arayüzü, `tools/preview.mjs` ise tek dosyalık dağıtımı üretir. Üretilen HTML’yi elle değiştirme.
+- `data/` içindeki dokuz JSON dosyası içerik ve denge verilerini taşır. Sofra için `tools/model.mjs`, dizi için `tools/story.mjs` kullanılır. Arayüzler `design/` altındadır. `tools/preview.mjs` tek dosyalık dağıtımı üretir. Üretilen HTML’yi elle değiştirme.
+- `node tools/check_story.mjs` hikâyeyi ayrı sınar. `verify.mjs` bunu zaten çalıştırır. `python tools/check_ui.py --live` iki modu da yayında doğrular.
 - `tools/check_ui.py` Python, Playwright ve Chromium ile yerel bir test sunucusu kullanır. GitHub Pages alt yolunu taklit eder, cihazı çevrimdışı yapar, kumandayı ve kayıt yüklemeyi dener. Bir tam kampanya boyunca yatay taşmayı ve kaynak menüsünü denetler. `tools/book.py` ReportLab, WebP okuyabilen Pillow ve Noto yazı tiplerini kullanır.
-- Kayıtlar `carsamba.kulup.1` anahtarı altında yalnız o tarayıcıda saklanır. Kaydedilen koltuklar ile kararlar yeniden oynatılır. Başlanmış eski oyunlarda sürüm 3 kuralları korunur. Yeni kampanyalarda sürüm 4 geçerlidir. Son ekranda yeni kampanya seçilince kayıt sıfırlanır.
+- Tarayıcıda hikâye `yd.hikaye.1`, sofra `carsamba.kulup.1` anahtarını kullanır. Kaydedilen kararlar yeniden oynatılır. Eski sofra kayıtları sürüm 3 kurallarıyla korunur. Yeni sofralarda sürüm 4 geçerlidir. Yeni kampanya yalnız kendi modundaki kaydı sıfırlar.
 - PWA için `design/sw.template` dosyasını düzenle. `preview.mjs`, `index.html` ile `sw.js` dosyalarını ve içerik değiştikçe yeni önbellek sürümünü üretir. Haricî kaynak bağlantıları internet gerektirir.
-- `python tools/check_ui.py --screenshots` yalnız istenirse üç ekran görüntüsünü yeniler. Varsayılan test dosya yazmaz. `node tools/check_sync.mjs` geçici yerel Git kopyalarında ağ kesintisini, çift izleyiciyi, çakışmayı ve iki yönlü güncellemeyi sınar.
+- `python tools/check_ui.py --screenshots` dört ekran görüntüsünü yeniler. Varsayılan test görselleri değiştirmez. `node tools/check_sync.mjs` geçici yerel Git kopyalarında ağ kesintisini, çift izleyiciyi, çakışmayı ve iki yönlü güncellemeyi sınar.
 
 ## GitHub Pages
 

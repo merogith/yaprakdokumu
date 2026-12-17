@@ -1,5 +1,11 @@
 # Değişiklik kaydı
 
+## 17 Aralık 2026 · Yaprak Dökümü’nün beş sezonu
+
+- 174 bölüm için ayrı rol, karar kartı ve sonuçlar yazıldı. 348 temel seçenek ve 28 koşullu yol üç oyun sonuna bağlandı.
+- Sezon çizimleri, Aile defteri, serbest bölüm denemeleri ve sofra notlarından bölüme geçiş eklendi. Önceki sürümün sofra kayıtları aynen kullanılabilir.
+- Hikâye kaydı doğrulaması, tüm seçeneklerin tarayıcıda oynanması ve çevrimdışı devam mevcut yayın testlerine bağlandı.
+
 ## 17 Aralık 2026 · Çevrimdışı açılış
 
 - Kayıtlı sürümü olan oyunda yanıtsız ağ isteği açılışı engelleyebiliyordu. Çevrimdışıyken doğrudan önbellek kullanılıyor. Bağlantı varken yanıt gelmezse 1,8 saniye sonra önbellekteki dosya açılıyor.

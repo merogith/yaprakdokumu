@@ -1,12 +1,16 @@
 # Proje durumu · 17 Aralık 2026
 
-**Çarşamba Sofrası** özgün komşuların birlikte dizi izlediği, altı kişilik masa düzenine ve iki seçenekli kararlara dayalı bir tarayıcı oyunudur. [Oyunu aç](https://merogith.github.io/yaprakdokumu/) · [Ana depo](https://github.com/merogith/yaprakdokumu) · [Yayın geçmişi](https://github.com/merogith/yaprakdokumu/actions/workflows/pages.yml)
+**Çarşamba Sofrası** tarayıcıda çalışan iki bağımsız oyun içerir. [Yaprak Dökümü · 174 bölüm](https://merogith.github.io/yaprakdokumu/#hikaye) · [İzleme kulübü · 24 akşam](https://merogith.github.io/yaprakdokumu/#sofra) · [Ana depo](https://github.com/merogith/yaprakdokumu) · [Yayın geçmişi](https://github.com/merogith/yaprakdokumu/actions/workflows/pages.yml)
 
 ## Devralınan sürüm
 
 Git geçmişi `d210d2a` ve `52bc2d2` ile başlar. İlk masaüstü kurulumunda karakterler, kartlar, öykü, sayısal denge ve portreler korundu. 24 akşam, 24 yetişkin, 66 başlangıç bağı, 192 kart, 384 seçenek, üç final ve cihaz içi kayıt var. Yayın kaynağı GitHub Actions, geliştirme dalı `main`.
 
 ## Güncel oyun
+
+[Hikâyede](data/story.json) 5 sezon, 174 bölüm, 16 oynanabilir rol, 376 seçenek ve üç oyun sonu var. 28 ek yol önceki bir kararla açılır. Aile defteri her bölüme serbest erişim verir. Bu denemeler puan ve kayıtları değiştirmez. Sofradaki 24 bölüm notu da ilgili sahneyi açar. İki kampanya aynı cihazda ayrı yerel kayıtlar kullanır.
+
+Arşivdeki K001–K174 numaraları ve tanıtım bağlantıları tek tek kontrol edildi. Dizinin olay örgüsü her bölümde başlangıç noktasıdır. Kararlar ile sonuçlar oyuncunun alternatif hikâyesidir. Son bölümün olayları için tanıtıma ek olarak arşivdeki final incelemesi ve Kanal D galerileri kullanıldı.
 
 Kural sürümü 4. Kartları kaydırarak veya düğmeyle seçebilirsin. Komşuların [24 bölümle eşleşmeleri](data/parallels.json) masadan, profillerden ve seyir defterinden açılır. Olaylar için yerel dizin ve Kanal D tanıtımları kullanıldı. Beş sezona ait kısa notlar oyuna gömülüdür. Arşivin kendisi depoya dahil değildir.
 
@@ -16,6 +20,7 @@ Kural sürümü 4. Kartları kaydırarak veya düğmeyle seçebilirsin. Komşula
 
 | Kontrol | Sonuç |
 | --- | --- |
+| Hikâye | 174 bölüm, 376 seçimin metni ve sonucu, koşullu yollar, sezon geçişleri, üç son, serbest oyun ve iki kaydın birbirinden bağımsızlığı tarayıcıda sınandı. |
 | İçerik ve model | Akşam başına 60 farklı halka düzeni, 128 otomatik kampanya, 24 konuşmacı ve ileride geri dönen 16 karar kontrol edildi. |
 | Kayıt | Üç final kayıttan açıldı. Sürüm 3 açılışı, itirazı, fotoğrafı ve 66 yapraklı finali yeniden oynatıldı. Geçersiz veri yedeklendi. Yedekleme engellendiğinde önceki veri korundu. |
 | Tarayıcı | 320, 375, 390, 844 ve 1280 piksel genişliklerinde hazırlık, karar, ileri sarma ve çevrimdışı yeniden yükleme geçti. 320 × 640 ekranda 192 karar ve 24 bölüm bağlantısı sınandı. Klavye, iki yönlü kaydırma, kısa hareket iptali ve hareketi azaltma ayarı denetlendi. |

@@ -6,7 +6,9 @@ Tarayıcıdaki tek oyunculu oyun için sunucu, hesap veya npm paketi gerekmez. N
 
 | Dosya | Sorumluluk |
 | --- | --- |
-| [tools/load.mjs](tools/load.mjs) | Sekiz JSON dosyasını okur ve modeli oluşturur. |
+| [tools/load.mjs](tools/load.mjs) | Dokuz JSON dosyasını okur ve sofra modelini oluşturur. |
+| [tools/story.mjs](tools/story.mjs) | 174 bölümün seçimlerini doğrular, izleri ve sonu hesaplar. |
+| [design/hikaye.js](design/hikaye.js) ve [hikaye.css](design/hikaye.css) | Mod geçişi, Aile defteri, hikâye kaydı ve serbest oyun. |
 | [tools/model.mjs](tools/model.mjs) | Durum geçişlerini, söz sırasını, masa tepkisini, hafızayı ve finali hesaplar. |
 | [design/sofra.template](design/sofra.template) | Yerleşim, kartlar, diyaloglar ve tarayıcı kaydı. |
 | [sofra.css](design/sofra.css) ve [hareket.js](design/hareket.js) | Telefon, yatay ekran ve masaüstü düzenleri. Kartı sürükleme, koltuk takası, göstergeler ve hareketi azaltma tercihi. |
@@ -39,6 +41,12 @@ Kimlikler portre konumunu, açılış sırasını ve eski kayıtların anlamın�
 `model(data, version)` varsayılan olarak sürüm 4 kullanır. `version` alanı olmayan kayıt, ilk akşamın koltuk seçimini geçmişse sürüm 3 ile oynatılır. Bu sürümde eski yaprak eşikleri, +9 tepki tavanı ve eski güven hesabı korunur. Yeni kampanyaya geçildiğinde model güncellenir. [Eski kayıt örneği](tools/fixtures/v3.json), ilk sürümün otomatik final yolundan üretilmiştir.
 
 `localStorage` anahtarı `carsamba.kulup.1` altında önceki başarılı akşamlar için `journal`, kural sürümü `version`, güncel `seats`, `picks` ve `phase` saklanır. Göstergeler, yapraklar ve ilişkiler kararlar yeniden oynatılarak kurulur. Geçersiz veri önce `carsamba.kulup.1.backup.<zaman>` anahtarına kopyalanır. Kopyalama başarısız olursa o sekmede kayıt yazımı kapanır. Kayıt biçimi veya karar anlamları değişecekse geçiş kodu ve eski kayıtla test ekle.
+
+## Hikâye kaydı
+
+Adres sonundaki `#hikaye` ve `#sofra` iki ayrı akışı açar. Adreste seçim yoksa `yd.oyun` anahtarı son modu hatırlar. Doğrudan hikâye açılışında sofra kaydına yazılmaz. [story.json](data/story.json) dizisinde sıra bölüm numarasıdır. Her kayıtta rol, ilişkili kişi, olay, kaynak, seçenek ve sonuçlar bulunur. `requires: [91, 1]` gibi bir koşul, 91. bölümün sıfırdan sayılan 1. seçeneği oynandıysa üçüncü şıkkı açar.
+
+`yd.hikaye.1` değerinde `version: 1`, şık numaraları `picks` ve `view` bulunur. Aşamalar `choose → reply → choose/final`. `storyModel.replay` bütün seçimlerin oynanabildiğini sınar. Dizi sırasını ve şıkların anlamını değiştirmek kayıt geçişi gerektirir. Geçersiz veri yedeklenemezse yazma kapanır. Başka bir sekme kaydı değiştirirse üzerine yazılmaz. Serbest seçimler yalnızca bellekte tutulur.
 
 ## Çevrimdışı çalışma
 

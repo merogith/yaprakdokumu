@@ -3,6 +3,7 @@ from tempfile import TemporaryDirectory
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+from check_story_ui import check_story_ui
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 parser=argparse.ArgumentParser()
@@ -179,6 +180,18 @@ with sync_playwright() as pw:
   assert '2. akşama' in p.locator('nav').inner_text()
   click();p.reload()
   assert 'Hesabı istemeden' in p.locator('article').inner_text()
+  p.locator('.open-yd').click()
+  p.wait_for_selector('.yd-option')
+  if args.screenshots and width==390:p.screenshot(path='docs/hikaye.png',full_page=True)
+  assert p.evaluate('document.documentElement.scrollWidth')==width
+  assert p.locator('.yd-option').last.bounding_box()['y']+p.locator('.yd-option').last.bounding_box()['height']<=height+1
+  if width==1280:p.locator('.yd-option').first.press('Enter')
+  else:p.locator('.yd-option').first.tap()
+  p.reload()
+  assert 'Hayriye' in p.locator('.yd-response').inner_text()
+  p.locator('.yd-top a').click()
+  p.wait_for_selector('main.seating')
+  assert 'Hesabı istemeden' in p.locator('article').inner_text()
   assert not errors,errors
   print(width,'çevrimdışı, kayıt, ileri sarma, 2. akşam geçti')
   p.close()
@@ -223,6 +236,7 @@ with sync_playwright() as pw:
  tap('dialog button');assert not errors,errors
  print('24 akşam, sekiz karar, 24 kaynak bağlantısı, son ekran ve çevrimdışı yeniden yüklemeler geçti.')
  p.close()
+ check_story_ui(b,url,monitor,args.live)
  b.close()
  # Aynı profilde tarayıcı işlemini kapat ve ağı keserek yepyeni bir süreç başlat.
  with TemporaryDirectory(prefix='sofra-cold-') as profile:

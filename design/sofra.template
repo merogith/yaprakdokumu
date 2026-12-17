@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Çarşamba Sofrası · Yaprak Dökümü izleme kulübü</title>
 <meta name="theme-color" content="#160f1c">
-<meta name="description" content="Altı komşu, sekiz söz, tek kumanda. Çarşamba Sofrası’nda 24 akşam boyunca izleme kulübünü bir arada tut.">
+<meta name="description" content="Yaprak Dökümü’nün beş sezonunu 174 kararla oyna. Çarşamba Sofrası’nda 24 akşam boyunca izleme kulübünü bir arada tut.">
 <link rel="manifest" href="./app.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./simge192.png">
 <link rel="apple-touch-icon" href="./simge192.png">
@@ -19,6 +19,7 @@ ICONS
  <header>
   <div class="brand"><svg class="icon" aria-hidden="true"><use href="#leaf"/></svg><h1>Çarşamba Sofrası</h1></div>
   <div class="controls">
+   <a class="open-yd" href="#hikaye" aria-label="Yaprak Dökümü hikâyesini oyna · 174 bölüm"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span><b>174 bölüm</b><em>Hikâyeyi oyna</em></span></a>
    <button onclick="notebook()" title="Seyir defteri" aria-label="Bölümler ve seyir defteri"><svg class="icon" aria-hidden="true"><use href="#book"/></svg></button>
    <button onclick="help()" title="Nasıl oynanır?" aria-label="Nasıl oynanır?"><svg class="icon" aria-hidden="true"><use href="#help"/></svg></button>
   </div>
@@ -32,6 +33,7 @@ ICONS
  </div>
  <footer></footer>
 </main>
+<div id="dizi" role="main" aria-label="Yaprak Dökümü" hidden></div>
 <dialog aria-labelledby="modalHeading"><div></div><button class="confirm" onclick="this.parentNode.close()">Sofraya dön</button></dialog>
 <template id="font-licenses">LICENSES</template>
 <script>
@@ -112,7 +114,8 @@ function episodeNote(){
  const n=byEpisode[e.tv];
  popup('<span class="label">Yaprak Dökümü · '+n.season+'. sezon, '+n.tv+'. bölüm</span><h2>'+n.theme+'</h2>'+
  '<p>'+e.id+'. akşamda sözü '+P[e.focus].name+' açıyor.</p>'+tie(e)+
- '<small>Dizi notu Kanal D tanıtımına dayanır. Kulüp hikâyesi ve aradaki benzerlik oyuna ait.</small>'+sourceLink(e));
+ '<small>Dizi notu Kanal D tanıtımına dayanır. Kulüp hikâyesi ve aradaki benzerlik oyuna ait.</small>'+sourceLink(e)+
+ '<a class="yd-related" data-chapter="'+e.tv+'" href="#hikaye">'+icon('play')+e.tv+'. bölümü oyna</a>');
 }
 const memo=entry=>'<div class="rem"><b>'+P[entry.b].name+'</b> “'+entry.recall+'”</div>';
 function memories(){
@@ -261,6 +264,7 @@ function render(){
  animateTurn();
 }
 MOTION
-restore();
+STORY
+if(typeof window==='undefined')restore();else startStoryRoutes();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{console.warn('Çevrimdışı kurulum tamamlanamadı.')});
 </script></body></html>

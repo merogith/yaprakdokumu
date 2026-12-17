@@ -2,6 +2,14 @@
 
 Oyuncu, apartmanın ortak odasında her çarşamba kurulan izleme kulübünü yönetir. Altı komşunun yerlerini seçer, konuşmalarına yön verir ve 24 akşam boyunca odayı açık tutmaya çalışır. İlk hedef geceyi bitirmek, uzun vadeli hedef ise komşular arasındaki sürtüşmeleri yönetmektir.
 
+## Yaprak Dökümü hikâyesi
+
+Hikâye, sofra kampanyasından bağımsızdır. 1–38, 39–80, 81–118, 119–159 ve 160–174 aralıkları beş sezonu oluşturur. Her kart bir bölümdeki durumu ve rolünü verir. İki seçenekten birini seçersin. 28 kartta önceki bir seçimle açılabilen üçüncü yol vardır. Örneğin 91. bölümdeki aile fotoğrafı 99 ve 173. bölümlerde farklı sonuçlar doğurur. Sonraki bölüme geçmeden kararı değiştirebilirsin.
+
+Bir karar Bağ, Gerçek veya Özgürlük puanlarından birini artırır. En yüksek toplam **Bir tabak daha**, **Açık defter** veya **Ayrı anahtarlar** sonunu getirir. Eşitlikte en son tercih edilen eşit puanlı yol kazanır. Her bölümün başında dizinin kendi akışına dönülür. Alternatif sonuçlar oyun kurgusudur.
+
+Aile defterinde beş sezonun numaraları ve oynadığın bölümlerdeki kararların bulunur. Numaraya dokunmak serbest oyunu başlatır. Açık yollar ana kaydına göre gösterilir. Denemeler puanlarını değiştirmez.
+
 ## Bir akşamın akışı
 
 1. **Hazırlık.** İki portreye art arda dokunarak komşuları değiştir. Altı sandalye bir halka oluşturur. Altı komşuluk bağının toplamının iki katı, perde ve önceki açılıştan gelen gerilime eklenir. Pozitif bağ sürtüşmeyi artırır.

@@ -1,0 +1,3908 @@
+[
+  {
+    "id": 1,
+    "season": 1,
+    "title": "İlk anahtar",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Ali Rıza görevinden ayrılır. Necla üniversiteyi kazanınca aile İstanbul’daki eski eve taşınır. Hem evin onarımı hem okul masrafları kapıda. Birikim ikisine birden yetecek mi?",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/1-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Masraf defterini Hayriye’yle tut",
+        "result": "Hayriye ilk sayfaya beş çocuğun adını yazıyor. Çatı için şimdilik tek sıra kiremit alıyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Necla’nın okul parasını ayır",
+        "result": "Kayıt zarfı hazır. İlk yağmurda leğenleri nereye koyacağını da sen düşüneceksin."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "season": 1,
+    "title": "İlk maaş",
+    "role": "Şevket",
+    "other": "Ali Rıza",
+    "scene": "Şevket iş bulur. Ali Rıza ise yeni işini de bıraktığını evdekilere bir türlü söyleyemez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/2-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Babama yeni işini sor",
+        "result": "Baban cebindeki boş kartvizitliği masaya bırakıyor. İlk defa işi konuşacak vaktiniz var."
+      },
+      {
+        "path": "B",
+        "action": "İlk mutfak alışverişini üstlen",
+        "result": "Annen alışveriş listesinin başına kahve ekliyor. Babanın sandalyesi bu akşam biraz daha rahat."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "season": 1,
+    "title": "Farların önünde",
+    "role": "Leyla",
+    "other": "Görkem",
+    "scene": "Gizlice gittiği partiden Görkem’in motosikletiyle dönen Leyla yolda bir kazaya karışır. Bir yayaya çarpmışlardır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/3-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’i yanıma çağır",
+        "result": "Ablan montunu omzuna bırakıyor. İfade verirken onu camın öte yanında göreceksin."
+      },
+      {
+        "path": "G",
+        "action": "Polise bütün yolu anlat",
+        "result": "Partiyi de anlatman gerekiyor. Görkem gözünü kaçırırken omzundaki yük hafifliyor."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "season": 1,
+    "title": "Karakol kapısı",
+    "role": "Ali Rıza",
+    "other": "Leyla",
+    "scene": "Leyla polise kazayı anlatırken Ali Rıza kızının da o motosiklette olduğunu öğrenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/4-bolum",
+    "requires": [
+      3,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’yı kapıda bekle",
+        "result": "Leyla ilk kez çıkış kapısına bakıyor. Azarı beklerken sen elini uzatıyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Gecenin saatlerini karşılaştır",
+        "result": "Partiyle kaza arasındaki boşluk ortaya çıkıyor. Leyla eve dönüşte ayrı yürümeyi seçiyor."
+      },
+      {
+        "path": "Y",
+        "action": "İfadeyi Leyla’ya bırak",
+        "result": "Kızının açıkça konuştuğunu biliyorsun. Soruları kendisinin yanıtlaması için bir adım çekiliyorsun."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "season": 1,
+    "title": "Parmağındaki yüzük",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Ferhunde evlidir. Şevket onu her gördüğünde bu gerçeği biraz daha kolay unutmaktadır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/5-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Evliliğini açıkça sor",
+        "result": "Ferhunde yüzüğünü çevirip duruyor. Bu akşam ilk kez bir isim daha var aranızda."
+      },
+      {
+        "path": "Y",
+        "action": "Buluşmayı ertele",
+        "result": "Masada iki bardak çay soğuyor. Kendine düşünmek için bir akşam kazandın."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "season": 1,
+    "title": "Pencerenin öbür yanı",
+    "role": "Sedef",
+    "other": "Şevket",
+    "scene": "Ferhunde’nin kocası dönünce Şevket pencereden kaçar. Sedef ise iki annenin konuşmasından ilişkinin izini sürer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/6-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "İçimi anneme aç",
+        "result": "Neyyir çayın altını kısıyor. Sözünü bitirene kadar tek soru sormuyor."
+      },
+      {
+        "path": "G",
+        "action": "Şevket’e duyduğumu söyle",
+        "result": "Şevket pencereye bakıyor. Bir bahaneyi daha senin yerine seçmesine izin vermedin."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "season": 1,
+    "title": "Duvardaki sesler",
+    "role": "Neyyir",
+    "other": "Sedef",
+    "scene": "Şevket evlenmek için evdekileri ikna etmeye çalışırken Sedef ağır bir kriz geçirir. Neyyir kızının yanındadır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/7-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Geceyi yanında geçir",
+        "result": "Yatağın ucunda sabahlıyorsun. Sedef gözünü her açtığında aynı eli buluyor."
+      },
+      {
+        "path": "Y",
+        "action": "Ziyaretçilere sınır koy",
+        "result": "Kapının önünden fısıltılar çekiliyor. Sedef kiminle konuşacağına kendisi karar verebilecek."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "season": 1,
+    "title": "Davetsiz",
+    "role": "Necla",
+    "other": "Oğuz",
+    "scene": "Oğuz düğün günü köşkte belirir. Necla’yla babası bu karşılaşmayı hiç beklememektedir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/8-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Babama Oğuz’u tanıdığımı söyle",
+        "result": "Babanın eli çay tabağında duruyor. Oğuz artık kalabalığa karışamıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Oğuz’u bahçe kapısında durdur",
+        "result": "Müzik içeride kalıyor. Bu gecenin sınırını ilk kez sen çiziyorsun."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "season": 1,
+    "title": "İki ayrı sofra",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Ferhunde Yamanların gösterişli hayatına imrenir. Şevket’in babasıyla yediği yemekse umduğu gibi geçmez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/9-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Yemeğin hesabını göster",
+        "result": "Ferhunde rakamı görünce sustu. Hayalinizdeki salonla maaşın arasındaki fark artık masada."
+      },
+      {
+        "path": "B",
+        "action": "Babamı evde çaya çağır",
+        "result": "Baban ceketini sandalyeye asıyor. En iyi masayı ayırtmana gerek kalmadı."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "season": 1,
+    "title": "Kahvaltıdaki fotoğraf",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Ali Rıza köşkün yıkılmasını istemez. Süreyya’nın getirdiği eski fotoğraf ise evin geçmişine dair yeni bir soru açar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/10-bolum",
+    "requires": [
+      1,
+      0
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Fotoğrafı Hayriye’ye göster",
+        "result": "Hayriye fotoğrafı ışığa tutuyor. Arkasındaki yazıyı ikiniz de aynı anda fark ediyorsunuz."
+      },
+      {
+        "path": "B",
+        "action": "Çocukları avluda topla",
+        "result": "Herkes evdeki en eski anısını anlatıyor. Bir sabahlığına yıkım lafı unutuluyor."
+      },
+      {
+        "path": "Y",
+        "action": "Onarım hesabını yeniden yap",
+        "result": "İkinizin tuttuğu defterden küçük bir onarım planı çıkıyor. Evi savunurken artık elinde rakamlar da var."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "season": 1,
+    "title": "Kredi dosyası",
+    "role": "Şevket",
+    "other": "Oğuz",
+    "scene": "Süreyya’nın fotoğraf hakkındaki iddiası Şevket’in aklını kurcalar. Bankada Oğuz ve Yaman’ın kredi talebi onu köşeye sıkıştırır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/11-bolum/2347",
+    "options": [
+      {
+        "path": "G",
+        "action": "Talebi yazılı iste",
+        "result": "Oğuz kalemi eline alınca sesini alçaltıyor. Koridordaki vaatler dosyaya sığmıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Dosyadan çekil",
+        "result": "Masandan bir evrak eksiliyor. Müdürün nedenini soracağı bir görüşme ekleniyor."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "season": 1,
+    "title": "Sedef’in cümlesi",
+    "role": "Sedef",
+    "other": "Şevket",
+    "scene": "Şevket eşiyle kavga edip evden çıkar. Nezih’e evet diyen Sedef, Şevket’e gerçek duygularını açar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/12-bolum/2348",
+    "options": [
+      {
+        "path": "G",
+        "action": "Nezih’e de gerçeği söyle",
+        "result": "Nezih masadaki iki fincandan birini kaldırıyor. Bu kez bekleyip beklemeyeceğini kendisi seçecek."
+      },
+      {
+        "path": "Y",
+        "action": "Şevket’ten mesafe iste",
+        "result": "İkiniz ayrı kaldırımlardan yürüyorsunuz. Eve vardığında vereceğin cevabı artık ezberlemiyorsun."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "season": 1,
+    "title": "Gülşen’in anlattığı",
+    "role": "Ali Rıza",
+    "other": "Ferhunde",
+    "scene": "Ali Rıza’nın Gülşen’le karşılaşması Ferhunde’nin anlattıklarından birinin doğru olmadığını gösterir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/13-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Ferhunde’yi baş başa dinle",
+        "result": "Oturma odasının kapısını çekiyorsun. Ferhunde ilk kez savunmasını yarıda bırakıp soluklanıyor."
+      },
+      {
+        "path": "G",
+        "action": "İki anlatımı yan yana koy",
+        "result": "Aynı güne iki ayrı hikâye düşüyor. Aile artık hangi soruyu soracağını biliyor."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "season": 1,
+    "title": "Kesilmeyen pasta",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Fikret’in doğum günündeki olayın ardından Ferhunde Gülşen’e gider. Şevket ailesinin yanında kalır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/14-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’e bir dilim götür",
+        "result": "Fikret mumu yeniden yakıyor. Doğum günü geç de olsa ona geri dönüyor."
+      },
+      {
+        "path": "Y",
+        "action": "Ferhunde’ye düşünme süresi ver",
+        "result": "Üst üste çalan telefon susuyor. Sabah kimin kimi arayacağı ikinize de kalmış."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "season": 1,
+    "title": "Kapıdaki iki kişi",
+    "role": "Hayriye",
+    "other": "Ferhunde",
+    "scene": "Hamilelik haberi henüz kesin değildir. Hayriye ile Ali Rıza, Ferhunde’yi eve çağırmak için kapısına kadar gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/15-bolum/2351",
+    "options": [
+      {
+        "path": "B",
+        "action": "Haberden önce hâlini sor",
+        "result": "Ferhunde kapıyı biraz daha açıyor. Bebek lafını etmeden üç kişi oturabiliyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Kararı Ferhunde’ye bırak",
+        "result": "Dönüş yolunda yanınızdaki koltuk boş. Ferhunde’nin elinde evin anahtarı var."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "season": 1,
+    "title": "Şüphenin peşinde",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Aldatıldığını düşünen Şevket karısının peşine düşer. Ferhunde’nin geçmişi yeniden aralarına girer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/16-bolum/2352",
+    "options": [
+      {
+        "path": "G",
+        "action": "Şüphemi yüzüne söyle",
+        "result": "Ferhunde senden bir tarih istiyor. Duyduklarınla gördüklerini ayırmak zorunda kalıyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Takibi bırakıp eve dön",
+        "result": "Sokağın başından geri dönüyorsun. İlk kez bir akşamın tamamı senin oluyor."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "season": 1,
+    "title": "Beyaz koridor",
+    "role": "Leyla",
+    "other": "Fikret",
+    "scene": "Oğuz’dan uzaklaşmaya çalışan Leyla kaza geçirir. Hastaneye kaldırılmasıyla sakladığı gerçek açığa çıkar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/17-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’in elini tut",
+        "result": "Ablan odadakileri dışarı çıkarıyor. Konuşmak için gereken sessizliği sana o veriyor."
+      },
+      {
+        "path": "Y",
+        "action": "Haberi kimin duyacağına karar ver",
+        "result": "İlk aramayı sen yapıyorsun. Koridordaki merak odanın dışında kalıyor."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "season": 1,
+    "title": "Eve nasıl dönerim",
+    "role": "Fikret",
+    "other": "Leyla",
+    "scene": "Leyla’nın bebeğini kaybettiğini öğrenen Ali Rıza fenalaşır. Leyla ailesinin karşısına çıkmaktan korkar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/18-bolum/2354",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’yla eve birlikte gir",
+        "result": "Kardeşin eşiği koluna tutunarak geçiyor. Salonda ilk sözü şimdi sen alacaksın."
+      },
+      {
+        "path": "G",
+        "action": "Aileye Leyla’nın korkusunu anlat",
+        "result": "Hayriye hazırladığı soruları yutuyor. Bu evde kimin kimden korktuğu ilk kez konuşuluyor."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "season": 1,
+    "title": "Nikâh şahidi",
+    "role": "Ali Rıza",
+    "other": "Leyla",
+    "scene": "Leyla ile Oğuz evlenirken Ali Rıza kızının nikâhını gözyaşları içinde izler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/19-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’ya evin anahtarını ver",
+        "result": "Anahtar gelin çantasının dibine düşüyor. Dönebileceği bir kapı olduğunu ikiniz de biliyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Leyla’nın kararına saygı duy",
+        "result": "Fotoğrafta bir adım geride duruyorsun. Leyla ilk adımı kendi atıyor."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "season": 1,
+    "title": "Aynı davet",
+    "role": "Leyla",
+    "other": "Ceyda",
+    "scene": "Yaman’ın düğün yemeğinde Leyla ile Ceyda karşı karşıya gelir. Ferhunde ise Sedef’le Şevket’in yakınlığını sezer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/20-bolum/2356",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Oğuz’un yanından kalk",
+        "result": "Kendine başka bir sandalye buluyorsun. Oğuz bütün yemek boyunca boş yere bakıyor."
+      },
+      {
+        "path": "G",
+        "action": "Ceyda’yla bahçede konuş",
+        "result": "İkinizin de bildiği gecenin ayrıntıları birbirini tutmuyor. Masaya dönerken aklında bir tarih var."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "season": 1,
+    "title": "Tuzak",
+    "role": "Sedef",
+    "other": "Ferhunde",
+    "scene": "Ferhunde’nin kıskançlıkla kurduğu tuzak Sedef’i öfkelendirir. Şevket de olayı öğrenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/21-bolum/2357",
+    "options": [
+      {
+        "path": "G",
+        "action": "Şevket’e tuzağı anlat",
+        "result": "Şevket özür dilemek için söze giriyor. Bu defa sözünü kesmeden seni dinlemesini istiyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "İkisini de kapıda bırak",
+        "result": "Zil ikinci kez çalmıyor. Bahçede ilk kez kimseyi beklemeden oturuyorsun."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "season": 1,
+    "title": "İki kişilik şüphe",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Ferhunde’nin sözleri Hayriye’nin aklına takılır. Kocasının başka biriyle buluştuğundan kuşkulanıp onu takip eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/22-bolum/2402",
+    "requires": [
+      10,
+      0
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Sokağın başında seslen",
+        "result": "Ali Rıza olduğu yerde dönüyor. Eve kadar biriken soruları sırayla soruyorsun."
+      },
+      {
+        "path": "B",
+        "action": "Güvendiğim birine danış",
+        "result": "Fikret baştan dinliyor. Ferhunde’nin söylediklerinden geriye tek bir soru kalıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Eski fotoğrafa yeniden bak",
+        "result": "Birlikte okuduğunuz yazı aklına geliyor. Peşinden koşmadan önce kendi albümünü açıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "season": 1,
+    "title": "Bir zarf para",
+    "role": "Hayriye",
+    "other": "Leyla",
+    "scene": "Hayriye’nin Leyla’dan para aldığını öğrenen Ali Rıza öfkesini gizlemez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/23-bolum/2404",
+    "options": [
+      {
+        "path": "G",
+        "action": "Paranın gittiği yeri göster",
+        "result": "Masaya yayılan fişleri Ali Rıza tek tek topluyor. Öfkenin yerini hesap alıyor."
+      },
+      {
+        "path": "B",
+        "action": "Leyla’yı tartışmadan uzak tut",
+        "result": "Kızın eve sessizce dönebiliyor. Bütün itirazları sen göğüslüyorsun."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "season": 1,
+    "title": "Damatla ilk söz",
+    "role": "Ali Rıza",
+    "other": "Oğuz",
+    "scene": "Nikâhtan beri görüşmeyen Oğuz ve Ali Rıza sonunda yüz yüze gelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/24-bolum/2405",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Leyla adına söz verme",
+        "result": "Oğuz cevabını senden alamıyor. Leyla’ya doğrudan sorması gerekecek."
+      },
+      {
+        "path": "B",
+        "action": "Eve bir sandalye daha koy",
+        "result": "Hayriye sofrayı genişletiyor. Oğuz’un ilk lokması hâlâ boğazında."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "season": 1,
+    "title": "Gizli adres",
+    "role": "Ferhunde",
+    "other": "Ceyda",
+    "scene": "Oğuz’la Ceyda’nın buluştuğu yeri öğrenen Ferhunde bu bilgiden faydalanmayı düşünür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/25-bolum/2406",
+    "options": [
+      {
+        "path": "G",
+        "action": "Ceyda’ya bildiğimi söyle",
+        "result": "Ceyda adresi nereden bulduğunu soruyor. Artık onun da elinde bir ipucu var."
+      },
+      {
+        "path": "Y",
+        "action": "Adresi yırtıp at",
+        "result": "Kâğıt suyun içinde dağılıyor. Bu sırla bir daha pazarlık yapamayacaksın."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "season": 1,
+    "title": "Altın kesesi",
+    "role": "Fikret",
+    "other": "Ferhunde",
+    "scene": "Ferhunde kaybolan altınlardan Fikret’i sorumlu tutar. Ali Rıza köşkü satmayı düşünmeye başlar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/26-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Birlikte sandığı aç",
+        "result": "Kese boş ama kilit sağlam. Şimdi iki anahtarın da hesabı sorulacak."
+      },
+      {
+        "path": "Y",
+        "action": "Özür gelene kadar uzak dur",
+        "result": "Kapını kapatınca arama duruyor. Suçlamanın bedelini bu kez Ferhunde düşünüyor."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "season": 1,
+    "title": "Evin bedeli",
+    "role": "Şevket",
+    "other": "Ali Rıza",
+    "scene": "Şevket’in borcu için evin satılabileceği konuşulurken Ferhunde kendine yeni bir ev düşler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/27-bolum/2408",
+    "options": [
+      {
+        "path": "G",
+        "action": "Borcun tamamını açıkla",
+        "result": "Baban kalemini bırakıyor. Hayal edilen yeni evin hesabı başa dönüyor."
+      },
+      {
+        "path": "Y",
+        "action": "Borcu kendim üstlen",
+        "result": "Emlakçının kartı çekmecede kalıyor. İlk ödeme tarihi senin takviminde."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "season": 1,
+    "title": "Ceyda’nın haberi",
+    "role": "Leyla",
+    "other": "Oğuz",
+    "scene": "Ceyda hamiledir. Leyla çocuğun babasının Oğuz olabileceğinden kuşkulanır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/28-bolum",
+    "requires": [
+      20,
+      1
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Oğuz’a tarihleri sor",
+        "result": "Oğuz aynı hafta için iki farklı adres veriyor. Açıklamasını bekliyorsun."
+      },
+      {
+        "path": "B",
+        "action": "Annemin evinde kal",
+        "result": "Annen eski odana temiz çarşaf seriyor. Bir gecelik de olsa yalnız değilsin."
+      },
+      {
+        "path": "Y",
+        "action": "Ceyda’yla kendim görüş",
+        "result": "Bahçede not ettiğin tarihi gösteriyorsun. Ceyda sözü Oğuz’a bırakmadan sandalyeyi çekiyor."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "season": 1,
+    "title": "İmzasız satırlar",
+    "role": "Oğuz",
+    "other": "Yaman",
+    "scene": "Yaman’a ulaşan ihbar mektubunun yazarını bulmak Oğuz için giderek önem kazanır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/29-bolum/2410",
+    "options": [
+      {
+        "path": "G",
+        "action": "Yaman’dan mektubu iste",
+        "result": "Yaman yalnızca ilk satırı okutuyor. El yazısı beklediğinden de tanıdık."
+      },
+      {
+        "path": "Y",
+        "action": "İsim aramayı bırak",
+        "result": "Kâğıdı katlayıp kalkıyorsun. Şimdi söylentinin kendisine cevap vermen gerek."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "season": 1,
+    "title": "Misafir tabakları",
+    "role": "Hayriye",
+    "other": "Necla",
+    "scene": "Cem’in ailesi ziyarete gelecektir. Hayriye bunu kız isteme hazırlığı olarak görür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/30-bolum/2411",
+    "options": [
+      {
+        "path": "B",
+        "action": "Necla’yla sofrayı hazırla",
+        "result": "İkiniz aynı tabağa uzanıp gülüyorsunuz. Necla ilk kez Cem’den kendi isteğiyle söz ediyor."
+      },
+      {
+        "path": "Y",
+        "action": "İkramı Necla’ya bırak",
+        "result": "Gümüş tepsi dolapta kalıyor. Necla misafirlere nasıl bir hayat istediğini kendi diliyle anlatıyor."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "season": 1,
+    "title": "İki kardeşin sırrı",
+    "role": "Fikret",
+    "other": "Necla",
+    "scene": "Hayriye, Necla ile Oğuz’u bir arada görür. Necla’nın itirafı Fikret’in de kulağına gelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/31-bolum/2412",
+    "options": [
+      {
+        "path": "G",
+        "action": "Leyla’ya söylemesini iste",
+        "result": "Necla ilk cümleyi sana prova ediyor. İkinci cümlede sesi titriyor."
+      },
+      {
+        "path": "B",
+        "action": "Kardeşimi önce dinle",
+        "result": "Necla ezberlediği savunmayı bırakıyor. Masanın iki yanında sabahı buluyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "season": 1,
+    "title": "Kırık komşuluk",
+    "role": "Hayriye",
+    "other": "Neyyir",
+    "scene": "Hayriye, Ferhunde’nin anlattıklarına inanıp Neyyir’le tartışır. Sedef evden uzaklaşır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/32-bolum/2413",
+    "options": [
+      {
+        "path": "B",
+        "action": "Neyyir’le Sedef’i ara",
+        "result": "Biriniz durağa, diğeriniz parka bakıyor. İlk telefonunuz bir özür kadar işe yarıyor."
+      },
+      {
+        "path": "G",
+        "action": "Ferhunde’yi sözüyle yüzleştir",
+        "result": "Neyyir de oradayken hikâyenin iki ayrı sonu olduğunu fark ediyorsun."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "season": 1,
+    "title": "Nişan gecesi",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Necla’nın nişanı Ali Rıza’ya umut verir. Oğuz gelince odanın havası değişir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/33-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Cem’i kenara çek",
+        "result": "Cem yüzüğe değil gözlerine bakıyor. Bu gecenin cevabını erteleyemeyeceksin."
+      },
+      {
+        "path": "Y",
+        "action": "Oğuz’dan gitmesini iste",
+        "result": "Kapı kapanıyor. Kalabalığın ortasında ne istediğini anlamak için birkaç dakikan var."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "season": 1,
+    "title": "Geri verilen yüzük",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Oğuz’a yönelen Necla nişan yüzüğünü Cem’e geri verir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/34-bolum/2415",
+    "requires": [
+      31,
+      0
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Son kez onu dinle",
+        "result": "Cem cebinden iki sinema bileti çıkarıyor. İlk defa onun kaybettiği günü görüyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Aileleri aramayı üstlen",
+        "result": "İlk telefonu eline alıyorsun. Cem açıklama yapmak zorunda kalmadan çıkabiliyor."
+      },
+      {
+        "path": "G",
+        "action": "Fikret’le prova ettiğim sözü söyle",
+        "result": "Cümle yarıda kalmıyor. Cem yüzüğü kutuya yerleştirirken nedenini artık biliyor."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "season": 1,
+    "title": "Yarım kalan valiz",
+    "role": "Leyla",
+    "other": "Necla",
+    "scene": "Leyla araya girince Necla’yla Oğuz’un kaçış planı aksar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/35-bolum/2962",
+    "options": [
+      {
+        "path": "G",
+        "action": "Oğuz’un verdiği sözleri karşılaştır",
+        "result": "İkinizin de duyduğu cümle aynı. Necla valizin fermuarını yarıda bırakıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Aralarından çekil",
+        "result": "Valizi kapıya bırakıyorsun. Bundan sonra onların kararını savunmayacaksın."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "season": 1,
+    "title": "Tanışma masası",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Neyyir’in eşlik ettiği görüşmede Fikret ve Tahsin geleceği konuşur. Konu dönüp dolaşıp çocukların bakımına gelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/36-bolum/3030",
+    "options": [
+      {
+        "path": "B",
+        "action": "Çocuklarla tanışmak iste",
+        "result": "Tahsin cebinden bir fotoğraf çıkarıyor. Üç ayrı alışkanlık dinliyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Kendi şartlarımı da söyle",
+        "result": "Tahsin ilk kez kendi iş saatlerini sayıyor. Senin akşamların da hesaba katılıyor."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "season": 1,
+    "title": "Bohça",
+    "role": "Fikret",
+    "other": "Ali Rıza",
+    "scene": "Cem’in ailesi nişanı bozar. Necla kaçmaya hazırlanırken Fikret, Tahsin’le evlenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/37-bolum/3039",
+    "options": [
+      {
+        "path": "G",
+        "action": "Babama nikâhı kendim anlat",
+        "result": "Haberi kapı aralığından öğrenmiyor. Sana sorduğu ilk şey ne zaman gideceğin."
+      },
+      {
+        "path": "Y",
+        "action": "Ayrılık mektubu bırak",
+        "result": "Mektubu bohçanın üstüne koyuyorsun. İlk kez bir cümleni kimse bölmeyecek."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "season": 1,
+    "title": "Boşalan odalar",
+    "role": "Ali Rıza",
+    "other": "Fikret",
+    "scene": "Necla’nın kaçışı Leyla’yı sarsar. Ali Rıza bir de Fikret’in evlenip evden ayrılmasıyla yüzleşir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/38-bolum/3040",
+    "requires": [
+      37,
+      0
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’e yetişmeye çalış",
+        "result": "Yola çıkarken Leyla’yı Hayriye’ye emanet ediyorsun. Kızınla son bir söz için vaktin var."
+      },
+      {
+        "path": "Y",
+        "action": "Leyla’nın yanında kal",
+        "result": "Otobüs uzaklaşıyor. Bu kez evde kalmayı seçen kızının sesini duyuyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Fikret’e cevabımı yaz",
+        "result": "Nikâh haberini sana kendisi verdi. İlk satırda kırgınlığını anlatıyor, son satırda yeni adresini soruyorsun."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "season": 2,
+    "title": "Adapazarı peronu",
+    "role": "Tahsin",
+    "other": "Fikret",
+    "scene": "Tahsin, Fikret’i Adapazarı’nda bekler. Ali Rıza’nın tek başına dönüşü evdekilerin son umudunu da kırar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/39-bolum/3122",
+    "options": [
+      {
+        "path": "B",
+        "action": "Çocuklarla karşıla",
+        "result": "Kalabalık bir karşılama oluyor. Fikret en küçük valizi çocuklardan birine veriyor."
+      },
+      {
+        "path": "Y",
+        "action": "Önce nereye gitmek istediğini sor",
+        "result": "Fikret istasyonun çay bahçesini seçiyor. Eve gitmeden iki kişi olabiliyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "season": 2,
+    "title": "Yükselen sesler",
+    "role": "Ali Rıza",
+    "other": "Leyla",
+    "scene": "Ali Rıza, Oğuz’la öfke içinde hesaplaşır. Olanları gören Leyla yeniden kriz geçirir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/40-bolum/3125",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’yla dışarı çık",
+        "result": "Sokağın serinliğinde kızın kolunu bırakmıyor. Oğuz’un cevabı yarına kalıyor."
+      },
+      {
+        "path": "G",
+        "action": "Öfkemi kabul et",
+        "result": "Sesini ilk sen indiriyorsun. Leyla sana hangi sözden korktuğunu gösterebiliyor."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "season": 2,
+    "title": "İlk ziyaret",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Kızının yeni evini görmek isteyen Ali Rıza, Tahsin’le ilk kez tanışır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/41-bolum/3135",
+    "requires": [
+      36,
+      1
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Babama evin düzenini anlat",
+        "result": "Baban yarım kalan işlere bakıyor. İlk defa ne kadar yorulduğunu görüyor."
+      },
+      {
+        "path": "B",
+        "action": "İkisini mutfağa gönder",
+        "result": "Çayı biri demliyor, bardakları öteki buluyor. Tanışma hiç ummadığın kadar kısa sürüyor."
+      },
+      {
+        "path": "Y",
+        "action": "İş bölümünü Tahsin anlatsın",
+        "result": "Tanıştığınız gün koyduğun şartı hatırlatıyorsun. Akşam nöbetini Tahsin açıklıyor."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "season": 2,
+    "title": "Üçüncü sandalye",
+    "role": "Necla",
+    "other": "Leyla",
+    "scene": "Leyla, Oğuz ile Necla’ya Ceyda’nın bebeğinin babası hakkındaki şüphesini açar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/42-bolum/3147",
+    "options": [
+      {
+        "path": "G",
+        "action": "Leyla’dan dayanağını sor",
+        "result": "Oğuz araya girmek istiyor. Bu defa ablanın son cümlesini de duyuyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Oğuz’la baş başa kalmayı reddet",
+        "result": "Kapıyı açık bırakıyorsun. Hazırlanmış bir cevabı yalnız dinlemek zorunda değilsin."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "season": 2,
+    "title": "İki misafir",
+    "role": "Fikret",
+    "other": "Sedef",
+    "scene": "Şevket, Ferhunde’nin sırlarını Oğuz’dan öğrenir. Adapazarı’nda ise Neyyir ile Sedef’in ziyareti Fikret’e iyi gelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/43-bolum/3148",
+    "options": [
+      {
+        "path": "B",
+        "action": "Sedef’e eski odasını sor",
+        "result": "İkiniz de eski mahalleye dönüyorsunuz. Bir fincan kahve boyunca evin yükü hafifliyor."
+      },
+      {
+        "path": "G",
+        "action": "Şevket’i konuşmaya aç",
+        "result": "Sedef elini fincandan çekiyor. Anlattıkları İstanbul’a başka gözle bakmana yol açıyor."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "season": 2,
+    "title": "Kiralık oda",
+    "role": "Necla",
+    "other": "Ceyda",
+    "scene": "Oğuz hakkında duydukları Necla’yı Ceyda’ya yöneltir. Bir yandan da kalacak bir yer arar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/44-bolum/3170",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Önce odayı tut",
+        "result": "Cebinde dönüş parasından biraz fazlası kaldı. Anahtar yalnızca sende."
+      },
+      {
+        "path": "G",
+        "action": "Ceyda’ya tek bir soru sor",
+        "result": "İlk defa Oğuz’un aktarmadığı bir cevap alıyorsun. Defterindeki bir adresi siliyorsun."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "season": 2,
+    "title": "Kapı eşiği",
+    "role": "Hayriye",
+    "other": "Necla",
+    "scene": "Hayriye kapıda Necla’yı görür. Aynı günlerde para bulamayan Şevket başkasının parasına el uzatır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/45-bolum/3171",
+    "options": [
+      {
+        "path": "B",
+        "action": "Kızımı içeri çağır",
+        "result": "Necla ayakkabılarını çıkarmadan oturuyor. Önce ona sıcak bir şey götürüyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Ali Rıza’ya haber ver",
+        "result": "Telefonu kapatana kadar gözün kapıda. Bu haberi bu kez saklamayacaksın."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "season": 2,
+    "title": "Yanlış isim",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Şevket müşterisinin parasını borsaya yatırmıştır. Ferhunde evdeki öfkesinin nedenini Sedef sanır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/46-bolum/3176",
+    "options": [
+      {
+        "path": "G",
+        "action": "Hesabı Ferhunde’ye aç",
+        "result": "Sedef’in adı konuşmadan düşüyor. Şimdi iki kişi aynı rakama bakıp susuyor."
+      },
+      {
+        "path": "Y",
+        "action": "Sedef’i tartışmanın dışında tut",
+        "result": "Kapıyı çekip balkona çıkıyorsun. İçeri döndüğünde borç yine seni bekleyecek."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "season": 2,
+    "title": "Söylenmeyenler",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Geçmişini Tahsin’e anlatan Fikret kendini evliliğinin geleceğine karar vermek zorunda hisseder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/47-bolum-parca-1/3181",
+    "options": [
+      {
+        "path": "B",
+        "action": "Tahsin’in cevabını bekle",
+        "result": "Yarım kalan çorba soğuyor. Tahsin ilk defa kendi korkusunu anlatıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Bir gece yalnız kalmak iste",
+        "result": "Misafir odası sana kalıyor. Yastığa başını koyduğunda kimse cevap beklemiyor."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "season": 2,
+    "title": "Adresi olmayan mektup",
+    "role": "Necla",
+    "other": "Oğuz",
+    "scene": "Oğuz eve Ceyda’yı getirir. Necla ayrılmayı düşünürken imzasız bir mektup anne ve babasını aynı adrese yöneltir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/48-bolum/3215",
+    "requires": [
+      44,
+      1
+    ],
+    "options": [
+      {
+        "path": "Y",
+        "action": "Anahtarı masada bırak",
+        "result": "Avucunda anahtarın izi var. Merdivenleri bir daha geri dönmeden iniyorsun."
+      },
+      {
+        "path": "B",
+        "action": "Anneme yerimi bildir",
+        "result": "Annen uzun süre konuşmuyor. Sonunda yanında birinin olup olmadığını soruyor."
+      },
+      {
+        "path": "G",
+        "action": "Ceyda’nın cevabını tekrarla",
+        "result": "Oğuz’un yanında iki anlatım arasındaki farkı söylüyorsun. Bu kez açıklama sırası onda."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "season": 2,
+    "title": "İzini kaybetmek",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Necla’nın Oğuz’dan ayrıldığını öğrenen Ali Rıza artık kızının nerede olduğunu bilmez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/49-bolum/3220",
+    "options": [
+      {
+        "path": "B",
+        "action": "Hayriye’yle yolunu bekle",
+        "result": "Kapı ışığını sabaha kadar ikiniz de söndürmüyorsunuz. Nöbeti paylaşmak iyi geliyor."
+      },
+      {
+        "path": "Y",
+        "action": "Necla’ya açık bir davet bırak",
+        "result": "Mahalleye bir tek haber salıyorsun. Adres sormadan da kapıyı açık tutabilirsin."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "season": 2,
+    "title": "Dönüş bileti",
+    "role": "Tahsin",
+    "other": "Fikret",
+    "scene": "Deniz evden kaçmıştır. Tahsin ile Fikret aile ziyaretlerini yarıda kesip Adapazarı’na döner.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/50-bolum/3237",
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’le aramayı paylaş",
+        "result": "Biriniz arkadaşları ararken diğeri eve gidiyor. Deniz için iki açık hat var."
+      },
+      {
+        "path": "G",
+        "action": "Deniz’in son itirazını anlat",
+        "result": "Fikret ilk kez yol boyunca seni dinliyor. Arayacağınız ilk yer değişiyor."
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "season": 2,
+    "title": "Ayrı eve çıkmak",
+    "role": "Şevket",
+    "other": "Ali Rıza",
+    "scene": "Ferhunde artık Şevket’in sırrını bilir. Babasının gözlerine bakamayan Şevket ayrı eve çıkmayı kararlaştırır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/51-bolum/3250",
+    "options": [
+      {
+        "path": "G",
+        "action": "Taşınma nedenini babama söyle",
+        "result": "Baban kira sormayı bırakıyor. Bu evden çıkarken nelere borçlu olduğunu ilk kez sayıyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Küçük bir evle yetin",
+        "result": "İki oda hayalinden vazgeçiyorsun. Emlakçının elinde tek anahtar kalıyor."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "season": 2,
+    "title": "Kutlamadan sonra",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Evde sürpriz bir kutlama vardır. Kendisine tuzak kuranın Ferhunde olduğunu öğrenen Şevket eşinden hesap sorar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/52-bolum/3262",
+    "options": [
+      {
+        "path": "G",
+        "action": "Planın kimden çıktığını sor",
+        "result": "Ferhunde kutlama seslerini bastırmak için kapıyı kapatıyor. İlk isim ağzından kaçıyor."
+      },
+      {
+        "path": "B",
+        "action": "Konuşmayı misafirlerden sakla",
+        "result": "Salondaki mumlar sönene kadar ikiniz de bekliyorsunuz. Fikret gecesini tamamlıyor."
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "season": 2,
+    "title": "Açılmayan el",
+    "role": "Şevket",
+    "other": "Yaman",
+    "scene": "Yaman’ın çiftliğindeki davette Şevket kâğıt masasına oturur. Bahsin ne kadar büyük olduğunu bilmemektedir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/53-bolum/3269",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Elimi açmadan kalk",
+        "result": "Sandalyeni hemen dolduruyorlar. Dışarıda kaybetmediğin bir gecen var."
+      },
+      {
+        "path": "G",
+        "action": "Bahsi yüksek sesle sor",
+        "result": "Gülüşmeler bir anda kesiliyor. Rakamı duyunca cebindeki parayı saymayı bırakıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "season": 2,
+    "title": "Uykusuzluk",
+    "role": "Ferhunde",
+    "other": "Şevket",
+    "scene": "Borçlar Şevket’i kumara sürükler. Oğuz’un kaçtığını duyan Ferhunde intikam korkusuyla uyuyamaz.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/54-bolum/3279",
+    "options": [
+      {
+        "path": "B",
+        "action": "Şevket’e korkumu aç",
+        "result": "Şevket paltosunu çıkarıyor. İlk kez o gece nereye gideceğini sana söylüyor."
+      },
+      {
+        "path": "Y",
+        "action": "Güvenli bir yerde kal",
+        "result": "Çantana bir gecelik eşya koyuyorsun. Yeni adresini kimin bileceği sana kalmış."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "season": 2,
+    "title": "Dönmeyen telefon",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Oğuz yurt dışına kaçmaya hazırlanırken Ferhunde’yi zorla alıkoyar. Şevket karısını aramaktadır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/55-bolum/3293",
+    "options": [
+      {
+        "path": "G",
+        "action": "Son görüşmeyi polise anlat",
+        "result": "Kendi kuşkularını ayıklayıp saatleri sıralıyorsun. Arama artık tek bir güne odaklanıyor."
+      },
+      {
+        "path": "B",
+        "action": "Aileden yardım iste",
+        "result": "Evde bir kişi telefonun başında kalıyor. Sen bir anlığına durup nefes alabiliyorsun."
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "season": 2,
+    "title": "İfadede bir rakam",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Ferhunde’nin polise anlattıkları Şevket’i şaşırtır. Eşi ondan para saklamıştır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/56-bolum/3305",
+    "requires": [
+      46,
+      0
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Paranın hesabını sor",
+        "result": "Ferhunde çekmeceden ikinci bir zarf çıkarıyor. Hesabınız bir sayfa daha uzuyor."
+      },
+      {
+        "path": "B",
+        "action": "Önce yaşadıklarını dinle",
+        "result": "Ferhunde cümlelerini tamamlayabiliyor. Hesap defteri bu gece kapalı kalıyor."
+      },
+      {
+        "path": "Y",
+        "action": "İki ayrı bütçe öner",
+        "result": "Kendi açığını daha önce gösterdiğin için masada iki defter var. İkiniz de kendi sayfanızı alıyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "season": 2,
+    "title": "Gazete kupürü",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Necla’yla ilgili haberi gazetede gören Fikret kardeşini yanına almak ister. Tahsin karşı çıkar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/57-bolum/3317",
+    "options": [
+      {
+        "path": "B",
+        "action": "Geçici bir oda öner",
+        "result": "Tahsin takvimi önüne çekiyor. Bir haftalık misafirlik için ilk kez yer açılıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Necla’ya kendi istediğini sor",
+        "result": "Kardeşin nasıl bir yer aradığını anlatıyor. Onun adına bavul toplamayı bırakıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "season": 2,
+    "title": "Dönüş izni",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Annesiyle babasının üzüntüsünü gören Leyla, Necla’nın eve dönmesini önerir. Ali Rıza bunun Leyla’ya neye mal olacağından korkar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/58-bolum/3332",
+    "options": [
+      {
+        "path": "G",
+        "action": "Korkumu babama anlat",
+        "result": "Baban daveti bir bağışlama sanmaktan vazgeçiyor. İkiniz de neyi göze aldığınızı biliyorsunuz."
+      },
+      {
+        "path": "B",
+        "action": "Necla için yatak hazırla",
+        "result": "Eski örtüyü birlikte seriyorsunuz. Baban odadan çıkmadan önce sana sarılıyor."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "season": 2,
+    "title": "Mesai",
+    "role": "Leyla",
+    "other": "Necla",
+    "scene": "Necla’yla aynı çatının altında kalmak Leyla’ya ağır gelir. Leyla, Yaman’ın şirketinde işe başlar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/59-bolum/3343",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Kendi çalışma düzenimi kur",
+        "result": "Gidiş saatini evdekilere göre ayarlamıyorsun. Sabahın ilk vapuru bundan böyle senin."
+      },
+      {
+        "path": "B",
+        "action": "Ayşe’ye akşam sözü ver",
+        "result": "İş çıkışı eve dönmek için küçük bir sebebin var. Ayşe takvime bir yıldız çiziyor."
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "season": 2,
+    "title": "Hafta sonu",
+    "role": "Hayriye",
+    "other": "Şevket",
+    "scene": "Şevket de Necla’nın dönüşünü istemez. Hafta sonu Jülide’yle karşılaşan Hayriye öfkesine yenilir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/60-bolum/3353",
+    "options": [
+      {
+        "path": "G",
+        "action": "Jülide’ye kırıldığım yeri söyle",
+        "result": "Kalabalık dağılırken sözlerin ilk kez doğrudan adresine ulaşıyor."
+      },
+      {
+        "path": "B",
+        "action": "Şevket’le eve dön",
+        "result": "Yolun yarısını susarak geçiyorsunuz. Oğlun eve girerken seni bekliyor."
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "season": 2,
+    "title": "İki kız kardeş",
+    "role": "Leyla",
+    "other": "Necla",
+    "scene": "Ailesinin Necla’ya gösterdiği ilgi Leyla’ya unutulduğunu hissettirir. İki kardeş evde tartışır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/61-bolum/3365",
+    "requires": [
+      58,
+      1
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Unutulduğumu söyle",
+        "result": "Necla ilk kez kimin haklı olduğunu sormuyor. Sözün ortasında seni dinlemeye başlıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Odamın sınırını çiz",
+        "result": "Masanı pencere önüne çekiyorsun. Bu küçük köşeye kimse senden izinsiz oturamayacak."
+      },
+      {
+        "path": "B",
+        "action": "Örtüyü beraber katla",
+        "result": "Geldiği gün serdiğin örtü ikinizin elinde. Bir ucunu bırakmadan ilk özrü duyuyorsun."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "season": 2,
+    "title": "Küçük kulaklar",
+    "role": "Hayriye",
+    "other": "Ayşe",
+    "scene": "Evdekiler, Leyla’yla Necla’nın kavgalarının Ayşe’yi ne kadar sarstığını fark eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/62-bolum/3375",
+    "options": [
+      {
+        "path": "B",
+        "action": "Ayşe’ye masal oku",
+        "result": "Ayşe sonunu kendi uyduruyor. Masalındaki iki kız kardeş bu gece aynı odada uyuyor."
+      },
+      {
+        "path": "G",
+        "action": "Abla kavgasını konuş",
+        "result": "Ayşe sorusunu fısıldıyor. Onu bu kadar zamandır neyin korkuttuğunu nihayet duyuyorsun."
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "season": 2,
+    "title": "Verilen söz",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Can konusunda yine yalan söylediğini anlayan Ali Rıza, Leyla’yı izler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/63-bolum/3386",
+    "options": [
+      {
+        "path": "G",
+        "action": "Babama dönüp doğruyu söyle",
+        "result": "Sokağın ortasında duruyorsunuz. Bir yalan daha kurmadan eve dönmek mümkün oluyor."
+      },
+      {
+        "path": "Y",
+        "action": "Takip edilmek istemediğimi söyle",
+        "result": "Baban adımlarını yavaşlatıyor. Bir sonraki köşeden tek başına dönüyorsun."
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "season": 2,
+    "title": "Oyun masasında",
+    "role": "Ali Rıza",
+    "other": "Şevket",
+    "scene": "Şevket’i kumar oynarken yakalayan Ali Rıza oğluyla sert bir tartışmaya girer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/64-bolum/3397",
+    "requires": [
+      53,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Onu yürüyüşe çıkar",
+        "result": "Masanın uğultusu uzaklaşıyor. Oğlun ilk kez ne zaman kaybettiğini hatırlamaya çalışıyor."
+      },
+      {
+        "path": "G",
+        "action": "Bütün borçları yazdır",
+        "result": "Kâğıdın arkası da doluyor. Ne kadar yardım edebileceğini şimdi daha iyi görüyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "İlk bahsi hatırlat",
+        "result": "Çiftlikte yüksek sesle sorduğu miktarı oğlun hâlâ hatırlıyor. Bu kez sınırı kendisi koyuyor."
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "season": 2,
+    "title": "Denetim günü",
+    "role": "Şevket",
+    "other": "Ali Rıza",
+    "scene": "Bankada denetim başlar. Hesabı kapatmak isteyen Şevket’in kumarda kazanma umudu da biter.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/65-bolum/3408",
+    "options": [
+      {
+        "path": "G",
+        "action": "Açığı yöneticime bildir",
+        "result": "Masanın karşısındaki adam telefonu kaldırıyor. Artık hiçbir rakam sadece sana ait değil."
+      },
+      {
+        "path": "B",
+        "action": "Babamdan yanımda olmasını iste",
+        "result": "Baban önce bankanın adresini soruyor. Çıkışta seni biri bekleyecek."
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "season": 2,
+    "title": "Geçmişin misafiri",
+    "role": "Hayriye",
+    "other": "Fikret",
+    "scene": "Ali Rıza’nın geçmişte hissettikleri Hayriye’nin içine dert olur. Hayriye bir süre Fikret’in yanına gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/66-bolum/3420",
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’le gece çayı iç",
+        "result": "Fikret ikinci bardağı dolduruyor. Bir kızın annesini avutmasının da bir saati varmış."
+      },
+      {
+        "path": "Y",
+        "action": "Kendime dönüş tarihi koyma",
+        "result": "Takvim çantanda kapalı kalıyor. Bu kez ne kadar kalacağını başkasına sormuyorsun."
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "season": 2,
+    "title": "Tek telefon",
+    "role": "Sedef",
+    "other": "Şevket",
+    "scene": "Zimmet açığa çıkınca Şevket kaçar. Borcu babası üstlenirken Şevket yalnız Sedef’i arar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/67-bolum-1-parca/3429",
+    "options": [
+      {
+        "path": "B",
+        "action": "Telefonu kapatmadan dinle",
+        "result": "Ağlaması bitene kadar bekliyorsun. Adresini söylemiyor ama bir daha arayacağına söz veriyor."
+      },
+      {
+        "path": "G",
+        "action": "Şevket’ten teslim olmasını iste",
+        "result": "Hattın ucunda uzun bir nefes duyuyorsun. Şevket ilk defa dönüş yolunu soruyor."
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "season": 2,
+    "title": "İki sır",
+    "role": "Sedef",
+    "other": "Neyyir",
+    "scene": "Ferhunde hamilelik haberini saklar. Sedef ise annesinden Şevket’le görüştüğünü gizleyemez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/68-bolum/3443",
+    "options": [
+      {
+        "path": "G",
+        "action": "Konuşmayı baştan anlat",
+        "result": "Neyyir neyi bilip neyi bilmediğini ayırıyor. Senden artık bir adres beklemiyor."
+      },
+      {
+        "path": "Y",
+        "action": "Telefondaki sözleri koru",
+        "result": "Annen sorularını cebine koyuyor. Bu akşam biraz daha mesafeli oturuyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "season": 2,
+    "title": "Aracı",
+    "role": "Ferhunde",
+    "other": "Ceyda",
+    "scene": "Şevket’in Sedef’le görüştüğünü öğrenen Ferhunde’ye Ceyda gelir. Oğuz şikâyetin geri alınmasını istemektedir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/69-bolum/3453",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Aracıyı geri çevir",
+        "result": "Ceyda getirdiği cümleyi bitiremeden kalkıyor. Vereceğin kararı kimseye borçlu değilsin."
+      },
+      {
+        "path": "G",
+        "action": "Teklifi olduğu gibi kayda geçir",
+        "result": "Kâğıdı Ceyda’ya da okutuyorsun. Bir kelimeyi değiştirmek için geri dönüyor."
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "season": 2,
+    "title": "İş başvurusu",
+    "role": "Ferhunde",
+    "other": "Levent",
+    "scene": "Gebeliğini ailesine haber vermeden sonlandıran Ferhunde çalışmak ister. Hedefinde Levent Tuncel’in yanında bir iş vardır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/70-bolum/3468",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Kendi adıma başvur",
+        "result": "Referans satırını boş bırakıyorsun. İlk soru doğrudan ne yapabildiğinle ilgili."
+      },
+      {
+        "path": "B",
+        "action": "Güvendiğim birinden destek iste",
+        "result": "Aynı özgeçmişi iki kişi okuyorsunuz. Unuttuğun bir iş deneyimi tekrar sayfaya giriyor."
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "season": 2,
+    "title": "Sokakta bir gölge",
+    "role": "Ferhunde",
+    "other": "Berat",
+    "scene": "Oğuz’un davadan vazgeçirmesi için yolladığı Berat, Ferhunde’yi evine kadar takip eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/71-bolum/3470",
+    "options": [
+      {
+        "path": "G",
+        "action": "İzlendiğimi bildir",
+        "result": "Saatle adresi bir arada söylüyorsun. Anlattıklarını doğrulayacak bir dükkân sahibi çıkıyor."
+      },
+      {
+        "path": "B",
+        "action": "Komşumdan eşlik etmesini iste",
+        "result": "Kapı açılıyor. Sokakta artık yalnız yürümüyorsun."
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "season": 2,
+    "title": "Evin kapısında",
+    "role": "Ali Rıza",
+    "other": "Şevket",
+    "scene": "Şevket hiç beklenmedik bir anda eve gelir. Ali Rıza oğlunu kendi eliyle polise teslim eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/72-bolum/3482",
+    "requires": [
+      67,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Oğlumla birlikte yürü",
+        "result": "Şevket merdiven başında duruyor. Yanında olduğunu görünce ilk adımı kendi atıyor."
+      },
+      {
+        "path": "G",
+        "action": "Kararımı aileye açıkla",
+        "result": "Kimse haberi bir yabancıdan almıyor. Fakat evdeki bütün bakışlar sana çevriliyor."
+      },
+      {
+        "path": "Y",
+        "action": "İlk sözü Şevket’e ver",
+        "result": "Sedef’in telefonda istediği cesareti buluyor. Masanın önünde kimliğini kendisi uzatıyor."
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "season": 2,
+    "title": "İpotek",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Köşkü ipotek ettirip kredi alan Ali Rıza, Şevket’in bankaya borcunu kapatır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/73-bolum/3491",
+    "options": [
+      {
+        "path": "G",
+        "action": "Taksitleri duvara as",
+        "result": "Ayın hangi gününde ne kalacağı herkesin önünde. İlk vazgeçilen eşya seninki oluyor."
+      },
+      {
+        "path": "B",
+        "action": "Aile bütçesini birlikte kur",
+        "result": "Hayriye çekmecedeki zarfları getiriyor. Kızların da birer masrafı üstleniyor."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "season": 2,
+    "title": "Avludaki haber",
+    "role": "Şevket",
+    "other": "Oğuz",
+    "scene": "Oğuz cezaevinde Şevket’e Ferhunde’nin para karşılığında davadan çekildiğini söyler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/74-bolum/3500",
+    "options": [
+      {
+        "path": "G",
+        "action": "Oğuz’dan kanıt iste",
+        "result": "Oğuz lafa yeniden başlıyor. İkinci anlatışında tarihin değiştiğini yakalıyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Konuşmayı orada kes",
+        "result": "Avlunun öte yanına geçiyorsun. Ziyaret gününe kadar hüküm vermeyeceksin."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "season": 2,
+    "title": "Ayrı izler",
+    "role": "Necla",
+    "other": "Leyla",
+    "scene": "Ferhunde para aldığını reddeder. Leyla ve Necla birbirlerinden habersiz aynı iddianın peşindedir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/75-bolum/3509",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’yla notları birleştir",
+        "result": "İki ayrı sayfada aynı isim var. Uzun zamandır ilk kez aynı tarafa bakıyorsunuz."
+      },
+      {
+        "path": "G",
+        "action": "Para izini tek başıma sor",
+        "result": "Bir tarih daha ekliyorsun. Henüz kimseye göstermeye hazır olmadığın bir çizelgen var."
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "season": 2,
+    "title": "Eşyalar kapıda",
+    "role": "Hayriye",
+    "other": "Ferhunde",
+    "scene": "Ferhunde gitmekle tehdit eder. Evdekiler ellerindeki kanıtları açıklamanın Şevket’i sarsmasından çekinir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/76-bolum/3519",
+    "options": [
+      {
+        "path": "G",
+        "action": "Kanıtı Ferhunde’ye göster",
+        "result": "Ferhunde bavulun sapını bırakıyor. Anlatmak için istediği süre şimdi sana bağlı."
+      },
+      {
+        "path": "B",
+        "action": "Önce Şevket’e mektup yaz",
+        "result": "İlk sayfa yırtılıyor. İkinci sayfada oğluna verebileceğin en dürüst teselliyi buluyorsun."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "season": 2,
+    "title": "Ziyaret saati",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Şevket’in cezaevi ziyareti yaklaşırken Fikret ve Tahsin yıl dönümlerini baba evinde kutlamayı düşünür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/77-bolum/3528",
+    "options": [
+      {
+        "path": "B",
+        "action": "Aileyle tek sofra kur",
+        "result": "Eksik sandalyeyi kaldırmıyorsun. Tahsin o tabağın yanına küçük bir çiçek bırakıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Bir saati ikimize ayır",
+        "result": "Evin sokağında ağır ağır yürüyorsunuz. Bütün gün ilk kez birbirinize adınızla sesleniyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "season": 2,
+    "title": "Yeni bir gelecek",
+    "role": "Ferhunde",
+    "other": "Levent",
+    "scene": "Sedef’i Şevket’in yanında gören Ferhunde bunu gerekçe gösterip geleceğini Levent’le kurmaya yönelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/78-bolum/3538",
+    "options": [
+      {
+        "path": "G",
+        "action": "Levent’e kararımı açıkla",
+        "result": "Levent hemen cevap vermiyor. İlk kez onun planında hangi boşluğu doldurduğunu soruyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Önce kendi evimi ara",
+        "result": "İlanların başında bütçeni çıkarıyorsun. Geleceğin artık tek bir adamın cevabına bağlı değil."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "season": 2,
+    "title": "Babanın suskunluğu",
+    "role": "Fikret",
+    "other": "Ali Rıza",
+    "scene": "Fikret ile Necla öğrendiklerini babalarına anlatır. Ali Rıza bu haberin Şevket’e hemen gitmesini istemez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/79-bolum/3547",
+    "options": [
+      {
+        "path": "B",
+        "action": "Babamın yanında kal",
+        "result": "Baban gazetesini katlıyor. İkiniz de haberin en az ne zaman can yakacağını düşünüyorsunuz."
+      },
+      {
+        "path": "G",
+        "action": "Şevket’in bilme hakkını savun",
+        "result": "Baban ziyaret takvimini açıyor. Sessizlik için ilk defa bir son tarih var."
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "season": 2,
+    "title": "Görüş camı",
+    "role": "Hayriye",
+    "other": "Şevket",
+    "scene": "Hayriye, Ferhunde ile Levent’i bir arada yakalar. Ali Rıza’yla birlikte Şevket’e haber vermeye gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/80-bolum/3566",
+    "requires": [
+      75,
+      0
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Gördüğümü doğrudan söyle",
+        "result": "Oğlun senden bir daha anlatmanı istiyor. Bu defa sesin titremiyor."
+      },
+      {
+        "path": "B",
+        "action": "Önce Şevket’i konuştur",
+        "result": "Anlatacağı küçük sevinci bitirene kadar bekliyorsun. Ziyaretin ilk yarısı ona kalıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Kardeşlerinin notlarını uzat",
+        "result": "Birlikte çıkardıkları izleri önüne koyuyorsun. Şevket hangi satırdan başlayacağını kendi seçiyor."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "season": 3,
+    "title": "Hastane sandalyesi",
+    "role": "Cem",
+    "other": "Necla",
+    "scene": "Şofbenden zehirlenen Necla hastaneye kaldırılır. Cem onu kaybetmekten ne kadar korktuğunu fark eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/81-bolum/3620",
+    "options": [
+      {
+        "path": "B",
+        "action": "Taburcu olana kadar kal",
+        "result": "Yanındaki sandalye sabahı buluyor. İlk gördüğü yüz seninki oluyor."
+      },
+      {
+        "path": "G",
+        "action": "Korkumu Necla’ya söyle",
+        "result": "Cümlenin sonunda sesin çatlıyor. Necla senden ikinci kez söylemeni istiyor."
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "season": 3,
+    "title": "Bir günlük süre",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Haciz görevlileri eşyaları kayda alır. Kredi borcunu ödemek için Ali Rıza’nın bir günü kalmıştır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/82-bolum/3651",
+    "requires": [
+      73,
+      0
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Aileyi yardıma çağır",
+        "result": "Masanın üstüne beş küçük zarf konuyor. Her birinin ayrı bir bedeli var."
+      },
+      {
+        "path": "Y",
+        "action": "Önce kendi eşyamı ayır",
+        "result": "Saatini kolundan çıkarıyorsun. Hayriye ilk defa onsuz bileğini görüyor."
+      },
+      {
+        "path": "G",
+        "action": "Taksit çizelgesiyle bankaya git",
+        "result": "Duvardaki kâğıt şimdi dosyanda. Görevli hangi ayda koptuğunuzu tek bakışta buluyor."
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "season": 3,
+    "title": "Cevriye’nin parası",
+    "role": "Tahsin",
+    "other": "Cevriye",
+    "scene": "Ferhunde boşanma kararını değiştirir. Cevriye ise parasıyla haczin önlendiğini öğrenince öfkelenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/83-bolum/3652",
+    "options": [
+      {
+        "path": "G",
+        "action": "Borcun vadesini yaz",
+        "result": "Annen sözünü senede dökmeni istiyor. İlk imzayı sen atıyorsun."
+      },
+      {
+        "path": "B",
+        "action": "Fikret’i tartışmadan çıkar",
+        "result": "Cevriye’nin soruları sana kalıyor. Fikret ilk kez sofradan başı dik kalkıyor."
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "season": 3,
+    "title": "Nikâha gelen haber",
+    "role": "Cem",
+    "other": "Necla",
+    "scene": "Necla ve Cem’in nikâhına Oğuz’un davalarından birinde tahliye kararı çıktığı haberi ulaşır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/84-bolum/3654",
+    "options": [
+      {
+        "path": "B",
+        "action": "Necla’nın elini bırakma",
+        "result": "Kutlamaya birlikte dönüyorsunuz. Birkaç dakikalığına telefonunu başkasına veriyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Haberin aslını birlikte sor",
+        "result": "Bir davadaki kararla özgürlüğün arasındaki farkı ilk kez ikiniz de anlıyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "season": 3,
+    "title": "Uğurlama",
+    "role": "Şevket",
+    "other": "Necla",
+    "scene": "Cem’in askere gideceği gün Oğuz serbest kalır. Şevket onu Necla’dan uzak tutmak ister.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/85-bolum/3672",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Kararı Necla’ya bırak",
+        "result": "Necla kendi kapısını nasıl koruyacağını anlatıyor. Sana ancak ihtiyaç duyarsa haber verecek."
+      },
+      {
+        "path": "B",
+        "action": "Necla’ya eşlik et",
+        "result": "Dönüş yolunda kardeşin omzuna yaslanıyor. Uzun süredir yan yana bu kadar sessiz kalmamıştınız."
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "season": 3,
+    "title": "Kardeşimin ricası",
+    "role": "Leyla",
+    "other": "Şevket",
+    "scene": "Oğuz’la beklenmedik bir karşılaşma yaşayan Leyla’dan Şevket, Ferhunde’nin niyetini anlaması için yardım ister.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/86-bolum/3680",
+    "options": [
+      {
+        "path": "Y",
+        "action": "O gün kimseye aracı olma",
+        "result": "Telefonu kapatınca ellerin titremeyi bırakıyor. Kendi derdine ayıracak bir akşamın var."
+      },
+      {
+        "path": "B",
+        "action": "Şevket’i kırmadan dinle",
+        "result": "Ağabeyin asıl korkusunu söylüyor. Ferhunde’ye gitmeden de bir şey yapabildin."
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "season": 3,
+    "title": "Babadan kalan ipucu",
+    "role": "Ferhunde",
+    "other": "Şevket",
+    "scene": "Oğlunu korumaya çalışan Ali Rıza’nın ziyareti Ferhunde’ye Şevket’in bağının hâlâ kopmadığını gösterir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/87-bolum/3699",
+    "options": [
+      {
+        "path": "G",
+        "action": "Şevket’e doğrudan sor",
+        "result": "Araya babasının girmediği ilk soruyu yolluyorsun. Cevap tek satır geliyor."
+      },
+      {
+        "path": "Y",
+        "action": "Yorumu kendime sakla",
+        "result": "Kapıda bekleyen Ali Rıza elinde yeni bir vaat olmadan ayrılıyor."
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "season": 3,
+    "title": "Her söz biraz daha",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Oğuz yüzünden Cem’le Necla’nın arası açılır. Necla her açıklamasında Cem’in daha çok öfkelendiğini görür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/88-bolum/3705",
+    "requires": [
+      81,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Önce Cem’i dinle",
+        "result": "Cem’in kızdığı kelimeyi sonunda buluyorsun. Meğer sen o cümleyi bambaşka hatırlıyormuşsun."
+      },
+      {
+        "path": "Y",
+        "action": "Konuşmaya ara ver",
+        "result": "Pencereyi açıyorsun. Döndüğünde cümleni tamamlayacak kadar sessizlik var."
+      },
+      {
+        "path": "G",
+        "action": "Hastanede duyduğumu hatırlat",
+        "result": "Cem korkusunu bir kez daha adlandırıyor. İlk defa Oğuz’un adı geçmeden tartışabiliyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "season": 3,
+    "title": "Hastane faturası",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Ferhunde’yle tartışan Ali Rıza fenalaşır. Hastane ücretini Levent öder. Hayriye borcu eşine duyurmadan kapatmak ister.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/89-bolum/3716",
+    "options": [
+      {
+        "path": "G",
+        "action": "Makbuzu eşime ver",
+        "result": "Ali Rıza imzanın üstünde duruyor. Senin de bir gece rahat uyuman gerektiğini fark ediyor."
+      },
+      {
+        "path": "Y",
+        "action": "Kendime ödeme planı çıkar",
+        "result": "Cüzdanında üç taksitin tarihi var. Borcu nasıl kapatacağını şimdilik sen biliyorsun."
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "season": 3,
+    "title": "Üç mektup",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Ferhunde görüşe gelmez. Üç mektup alan Şevket’in duruşmasına bütün ailesi katılır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/90-bolum/3728",
+    "options": [
+      {
+        "path": "B",
+        "action": "Aileme ilk ben el salla",
+        "result": "Arka sıradaki Ayşe ayağa kalkıyor. Bir an için adliye evinizin salonuna dönüyor."
+      },
+      {
+        "path": "Y",
+        "action": "Mektupları duruşmadan sonra aç",
+        "result": "Cebindeki kâğıtları katlı bırakıyorsun. Bu sabahı beklemenin gölgesinden kurtardın."
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "season": 3,
+    "title": "Tam kadro",
+    "role": "Ali Rıza",
+    "other": "Şevket",
+    "scene": "Şevket özgürlüğüne kavuşunca Ali Rıza’nın bütün çocukları bir kez daha aynı sofrada buluşur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/91-bolum/3740",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Şevket’e yarınını sor",
+        "result": "Oğlun ilk kez geçmişteki günü değil kurmayı istediği işi anlatıyor."
+      },
+      {
+        "path": "B",
+        "action": "Zamanlayıcıyla aile fotoğrafı çek",
+        "result": "Koşarak yerini alıyorsun. Kadrajın kenarında bile kimse eksik kalmıyor."
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "season": 3,
+    "title": "Bir adım geri",
+    "role": "Şevket",
+    "other": "Sedef",
+    "scene": "Sedef duygularını bir öpücükle anlatır. Şevket onun sevgisini hak etmediğini düşünür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/92-bolum/3751",
+    "options": [
+      {
+        "path": "G",
+        "action": "Utancımı açıkla",
+        "result": "Sedef senden özür beklemediğini söylüyor. İlk kez birbirinizi gerçekten duyuyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Biraz zaman iste",
+        "result": "Sedef elini çekiyor. Vereceğin cevabın sorumluluğu sana kalıyor."
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "season": 3,
+    "title": "Sessiz kahvaltı",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Ali Rıza işi bırakmak ister. Hayriye karşı çıkar ve evde günler süren bir küslük başlar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/93-bolum/3763",
+    "options": [
+      {
+        "path": "B",
+        "action": "Barış çayını ben götür",
+        "result": "Bardağın yanına iki şeker bırakıyorsun. Ali Rıza senin için yanına bir sandalye çekiyor."
+      },
+      {
+        "path": "G",
+        "action": "Geçim hesabını masaya aç",
+        "result": "Suskunluk bir rakamla bozuluyor. İlk tartışmanız en azından aynı defter üzerinde."
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "season": 3,
+    "title": "Yarıda kalan buluşma",
+    "role": "Leyla",
+    "other": "Necla",
+    "scene": "Nazmi’ye gelen haber buluşmayı kesince Leyla’nın eski korkuları geri döner. Necla ile tartışması yeniden alevlenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/94-bolum/3780",
+    "options": [
+      {
+        "path": "G",
+        "action": "Nazmi’yi neden beklediğimi anlat",
+        "result": "Necla kendini savunmayı kesiyor. Kavganın aslında hangi akşamdan kaldığını buluyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Tartışmayı orada bitir",
+        "result": "Eve ayrı dönüyorsun. Nazmi’nin haberini başkasından duymamaya karar verdin."
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "season": 3,
+    "title": "İfade sırası",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Şevket, Ferhunde’ye saldırı ve taciz iddiasıyla sorgulanır. Yaralı olan Ferhunde henüz ifade veremez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/95-bolum/3785",
+    "options": [
+      {
+        "path": "G",
+        "action": "Bildiğim saatleri tutanağa yazdır",
+        "result": "Anlattıklarını satır satır okuyorsun. Görmediğin bir anı tahmin etmeyi reddettin."
+      },
+      {
+        "path": "Y",
+        "action": "Avukatımla görüşmeyi bekle",
+        "result": "Koridor boşalıyor. İfadenin eksik kalmaması için sorularını not ediyorsun."
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "season": 3,
+    "title": "Ailece bir yalan",
+    "role": "Leyla",
+    "other": "Nazmi",
+    "scene": "Nazmi aileyle tanışmaya gelir. Tekinler, Leyla’nın geçmişiyle ilgili gerçeği saklamasına ortak olur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/96-bolum/3792",
+    "options": [
+      {
+        "path": "G",
+        "action": "Nazmi’yi bahçeye çağır",
+        "result": "Sofrada hazırlanmış cümleleri geride bırakıyorsun. İlk kez neyi sakladığını kendin söylüyorsun."
+      },
+      {
+        "path": "B",
+        "action": "Ailemi sorulardan kurtar",
+        "result": "Sohbeti üstüne alıyorsun. Annenin elleri nihayet çay tepsisini bırakıyor."
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "season": 3,
+    "title": "Soruşturan anne",
+    "role": "Necla",
+    "other": "Leyla",
+    "scene": "Nazmi’nin annesi Leyla’nın geçmişini araştırır. Kardeşini korumak isteyen Necla araya girer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/97-bolum/3801",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Leyla adına cevap vermeyi reddet",
+        "result": "Soruların yönü değişiyor. Nazmi’nin annesi artık ablanla konuşmak zorunda."
+      },
+      {
+        "path": "B",
+        "action": "Leyla’yı önceden uyar",
+        "result": "Ablan ilk kez aradığın için teşekkür ediyor. Cevabını hazırlayacak zamanı var."
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "season": 3,
+    "title": "Boş daire",
+    "role": "Leyla",
+    "other": "Nazmi",
+    "scene": "Nazmi ailesiyle istemeye geleceğini bildirir. Ev arayan Leyla’nın karşısına Oğuz’la geçmişi çıkar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/98-bolum/3810",
+    "options": [
+      {
+        "path": "G",
+        "action": "Evdeki anımı Nazmi’ye anlat",
+        "result": "Nazmi anahtarı emlakçıya geri veriyor. Birlikte başka bir sokaktan başlıyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Başka semte bak",
+        "result": "Listeyi ikiye katlıyorsun. Yeni bir odanın eski bir hatıraya borcu olmayacak."
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "season": 3,
+    "title": "Satılık konak",
+    "role": "Ali Rıza",
+    "other": "Leyla",
+    "scene": "Borçlar ve Leyla’nın düğün masrafları bir araya gelince Ali Rıza konağı satışa çıkarır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/99-bolum/3820",
+    "requires": [
+      91,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Düğünü birlikte sadeleştir",
+        "result": "Leyla davet listesini kendisi kısaltıyor. Kaç sandalye eksileceğini birlikte sayıyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Satış için alt sınır koy",
+        "result": "İlk alıcı dönüp gidiyor. Evin değerini aceleye bırakmadın."
+      },
+      {
+        "path": "G",
+        "action": "Fotoğrafı çıkarıp maliyeti anlat",
+        "result": "Fotoğraftaki herkes sofrada neyi kaybedeceğini görüyor. İlk kez satışın yükünü açıkça bölüşüyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "season": 3,
+    "title": "Nazmi’nin öğrendiği",
+    "role": "Nazmi",
+    "other": "Leyla",
+    "scene": "Aile yemeğinde kuşkulanan Nazmi, Ferhunde’yle görüşünce Leyla’nın sakladığı geçmişi öğrenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/100-bolum/3828",
+    "requires": [
+      96,
+      0
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’nın anlatmasını bekle",
+        "result": "Telefonunu sessize alıp karşısına oturuyorsun. İlk cümlesi çok uzun sürüyor."
+      },
+      {
+        "path": "Y",
+        "action": "İsteme ziyaretini ertele",
+        "result": "Annen misafir tabağını geri kaldırıyor. Bu gecenin kararını artık tek başına verebilirsin."
+      },
+      {
+        "path": "G",
+        "action": "İki anlatımı yüzleştir",
+        "result": "Bahçede dinlediğin sözleri unutmamışsın. Ferhunde’nin hikâyesinde eksik kalan kısmı soruyorsun."
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "season": 3,
+    "title": "Satış haberi",
+    "role": "Necla",
+    "other": "Leyla",
+    "scene": "Leyla’nın öfkesine dayanamayan Necla evi terk eder. Ali Rıza ise sonunda konağa bir alıcı bulur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/101-bolum/3836",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Ayrı eve geçişi hızlandır",
+        "result": "Kolilerin üzerine kendi adını yazıyorsun. Dönüş ihtimali her kutuda biraz daha azalıyor."
+      },
+      {
+        "path": "B",
+        "action": "Leyla’ya bir not bırak",
+        "result": "Kapının altından bir kâğıt kaydırıyorsun. Ablan seni nerede bulacağını bilecek."
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "season": 3,
+    "title": "İki evin anahtarı",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Tekinler dostlarıyla konağın satışını kutlar. Necla, Cem’le yaşayacağı evi satın alır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/102-bolum/3845",
+    "options": [
+      {
+        "path": "B",
+        "action": "İlk konuğu babam seçsin",
+        "result": "Baban yeni evin ilk misafiri olarak Ayşe’nin adını veriyor. Ona bir minder alıyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Cem’le boş evde yemek ye",
+        "result": "Yerdeki iki tabak ve tek ampulle ilk akşamınızı kuruyorsunuz. Ev biraz daha sizin."
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "season": 3,
+    "title": "Temel hesabı",
+    "role": "Şevket",
+    "other": "Ali Rıza",
+    "scene": "Şevket kat karşılığı inşaat yapmak ister. Leyla ile annesi karşı çıkar, babası onu destekler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/103-bolum/3856",
+    "options": [
+      {
+        "path": "G",
+        "action": "Zarar ihtimalini de hesapla",
+        "result": "Baban ilk kez sözleşmenin son sayfasına bakıyor. Annen masaya geri oturuyor."
+      },
+      {
+        "path": "Y",
+        "action": "İlk işi küçük tut",
+        "result": "Bir kat eksik çiziyorsun. Kaybedeceklerin kadar kazanacakların da küçülüyor."
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "season": 3,
+    "title": "Duyulan isim",
+    "role": "Leyla",
+    "other": "Ferhunde",
+    "scene": "Nazmi’ye geçmişini Ferhunde’nin anlattığını öğrenen Leyla babasının önlemlerine rağmen gizlice intikam peşine düşer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/104-bolum/3867",
+    "options": [
+      {
+        "path": "G",
+        "action": "Ferhunde’ye nedenini sor",
+        "result": "Sorunu duyunca bir an duraksıyor. Cevabının Nazmi’yle ne kadar az ilgisi olduğunu görüyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Planı orada bırak",
+        "result": "Avucundaki kâğıdı cebine geri koyuyorsun. Akşamını Ferhunde’ye ayırmaktan vazgeçtin."
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "season": 3,
+    "title": "Gizli buluşma",
+    "role": "Leyla",
+    "other": "Oğuz",
+    "scene": "Oğuz’la yeniden görüşen Leyla, ilişkisini evdekilerden saklamak için yalan söyler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/105-bolum/3878",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Oğuz’a sınır koy",
+        "result": "Bir sonraki buluşmanın yerini ve zamanını sen seçeceksin. Oğuz’un takvimi elinde kalıyor."
+      },
+      {
+        "path": "B",
+        "action": "Fikret’e güven",
+        "result": "Ablan sırrı saklamadan önce sana bir soru soruyor. Eve nasıl döneceğini birlikte düşünüyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "season": 3,
+    "title": "Havaalanında",
+    "role": "Leyla",
+    "other": "Oğuz",
+    "scene": "Ferhunde’nin onları havaalanında gördüğünü öğrenen Leyla telaşlanır. Oğuz bu korkudan yararlanır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/106-bolum/3887",
+    "options": [
+      {
+        "path": "G",
+        "action": "Aileme ilk ben haber ver",
+        "result": "Telefonun öte ucundan ağır bir sessizlik geliyor. Oğuz senin adına konuşma fırsatını kaçırıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Bir sonraki uçağı yalnız bekle",
+        "result": "Çantanı yanına çekiyorsun. Karar vermek için bir kalkış anonsu kadar vaktin var."
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "season": 3,
+    "title": "Ablanın ziyareti",
+    "role": "Fikret",
+    "other": "Leyla",
+    "scene": "Leyla’yla yüzleşen Ali Rıza hastaneye kaldırılır. Fikret, Oğuz’la Leyla’nın kaldığı eve gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/107-bolum/3897",
+    "requires": [
+      105,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’yı hastaneye çağır",
+        "result": "Kardeşin paltosunu alıyor. Yol boyunca ne söyleyeceğinizi birlikte düşünüyorsunuz."
+      },
+      {
+        "path": "G",
+        "action": "Babamın durumunu açıkça anlat",
+        "result": "Leyla haberi sonuna kadar dinliyor. Odadan çıktığında telefon kendi elinde."
+      },
+      {
+        "path": "Y",
+        "action": "İkimizin dönüş planını öner",
+        "result": "Sana güvendiği gün konuştuğunuz güzergâhı hatırlatıyorsun. Kapının önünde onu bir taksi bekliyor."
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "season": 3,
+    "title": "Tadilat tozu",
+    "role": "Hayriye",
+    "other": "Mithat",
+    "scene": "Tekinler henüz taşınmadan Mithat konağa yerleşip tadilata başlar. Hayriye uygun fiyatlı bir eve kaparo verir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/108-bolum/3906",
+    "options": [
+      {
+        "path": "G",
+        "action": "Teslim gününü yazıya dök",
+        "result": "Tozlu pencereye çizilen tarih sözleşmeye geçiyor. Taşınacak gününüz artık belli."
+      },
+      {
+        "path": "B",
+        "action": "Çocuklardan kolileri paylaşmalarını iste",
+        "result": "Her odada bir el çalışıyor. Akşam olunca bir tek albüm açık kalmış."
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "season": 3,
+    "title": "Son birikim",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Yeni evin parasını Mithat’a borç vermeye karar veren Ali Rıza taşınmayı ertelemek zorunda kalır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/109-bolum/3915",
+    "options": [
+      {
+        "path": "G",
+        "action": "Hayriye’ye bedelini anlat",
+        "result": "Kaparonun yandığını ilk kez birlikte hesaplıyorsunuz. Hayriye yeni bir şart öne sürüyor."
+      },
+      {
+        "path": "Y",
+        "action": "Borcu geri isteme günü koy",
+        "result": "Mithat takvime kendi eliyle işaret koyuyor. Bekleyişin artık bir sonu var."
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "season": 3,
+    "title": "Doğum günü sofrası",
+    "role": "Necla",
+    "other": "Hayriye",
+    "scene": "Anne ve babası doğum günü yemeğinde Necla’nın evini ilk kez görür. Nazmi o sırada Leyla’dan haber arar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/110-bolum/3926",
+    "options": [
+      {
+        "path": "B",
+        "action": "Evi annemle gez",
+        "result": "Hayriye mutfak dolabına bir fincan yerleştiriyor. Ona ayırdığın köşeyi buldu."
+      },
+      {
+        "path": "Y",
+        "action": "Leyla’nın adresini paylaşma",
+        "result": "Nazmi cevapsız dönüyor. Kiminle konuşacağına ablan karar verecek."
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "season": 3,
+    "title": "Paketin içinden",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Arkadaşlarıyla doğum gününü kutlayan Necla’ya gelen hediye Cem’le evliliği hakkında kuşku uyandırır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/111-bolum/3937",
+    "options": [
+      {
+        "path": "G",
+        "action": "Paketi Cem’le birlikte incele",
+        "result": "Kâğıdın her katını beraber açıyorsunuz. Sonunda sormaktan çekindiğin soru ortada."
+      },
+      {
+        "path": "Y",
+        "action": "Kutlamadan tek başıma ayrıl",
+        "result": "Bir durak yürüyorsun. Hediye hakkında ilk duyacağın yorum kendininki olacak."
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "season": 3,
+    "title": "Evde biri var",
+    "role": "Şevket",
+    "other": "Mithat",
+    "scene": "Aile Cevriye’yi ziyarete gidince Mithat, Ferhunde’yi konağa çağırır. Şevket hâlâ içeridedir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/112-bolum/3947",
+    "options": [
+      {
+        "path": "G",
+        "action": "Mithat’a burada olduğumu söyle",
+        "result": "Kapının eşiğinde hazırlıksız yakalanıyor. Kimi beklediğini senden saklayamıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Karşılaşmadan dışarı çık",
+        "result": "Merdivenin gıcırtısı arkanda kalıyor. Bu konağın yeni misafirleri artık senin meselen olmayabilir."
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "season": 3,
+    "title": "Ameliyat kapısı",
+    "role": "Hayriye",
+    "other": "Leyla",
+    "scene": "Acil ameliyat öncesi Leyla anne babasını ister. Durumu Mithat’tan öğrenen Hayriye eşinin itirazına rağmen kızına ulaşmaya çalışır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/113-bolum/3957",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’ya yetiş",
+        "result": "Koridorun ucundan adını duyunca kızın başını çeviriyor. İçeri yalnız girmeyecek."
+      },
+      {
+        "path": "G",
+        "action": "Ali Rıza’ya gittiğimi söyle",
+        "result": "Eşin itirazını tekrarlıyor. Yine de hangi hastanede olduğunu artık biliyor."
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "season": 3,
+    "title": "Eski gelin",
+    "role": "Mithat",
+    "other": "Ferhunde",
+    "scene": "Ferhunde’nin eskiden Tekinlerin gelini olduğunu öğrenen Mithat araştırmaya başlar ama onun yalanlarına inanır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/114-bolum/3967",
+    "options": [
+      {
+        "path": "G",
+        "action": "Tekinlerin de anlatmasını iste",
+        "result": "Aynı merdivende bambaşka bir geçmiş dinliyorsun. İki anlatıda ortak kalan tek şey ev."
+      },
+      {
+        "path": "Y",
+        "action": "Karar vermek için uzaklaş",
+        "result": "Anahtarı cebine koyup yürüyorsun. Bu evdeki ilk sessiz akşamı kaçırıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "season": 3,
+    "title": "Yola çıkan baba",
+    "role": "Fikret",
+    "other": "Ali Rıza",
+    "scene": "Hayriye’nin geceyi hastanede Leyla’yla geçirdiğini Necla’dan duyan Ali Rıza, Fikret’in yanına gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/115-bolum/3977",
+    "options": [
+      {
+        "path": "B",
+        "action": "Babama oda hazırla",
+        "result": "Yastığın yanına bir bardak su koyuyorsun. Baban sabaha kadar ilk kez dinlenebiliyor."
+      },
+      {
+        "path": "G",
+        "action": "Annemin tarafını da anlat",
+        "result": "Baban kapıya bıraktığı ayakkabılarını düzeltirken seni dinliyor. Dönüş bileti hâlâ cebinde."
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "season": 3,
+    "title": "Aynı sabah",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Leyla eşyalarını almak için konağa gelir. Babasının Fikret’in evinden erkenden ayrılacağını bilmez.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/116-bolum/3986",
+    "options": [
+      {
+        "path": "B",
+        "action": "Babama çaylık bir not bırak",
+        "result": "Kâğıdı her sabah kullandığı bardağın altına koyuyorsun. Bir selamlık yer kaldı."
+      },
+      {
+        "path": "Y",
+        "action": "Kendi eşyamla yetin",
+        "result": "Albümü rafa geri kaldırıyorsun. Bavulunda artık yalnız sana ait bir geçmiş var."
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "season": 3,
+    "title": "Uzaktan bakan",
+    "role": "Sedef",
+    "other": "Ferhunde",
+    "scene": "Sedef düğünü uzaktan seyreden Ferhunde’yi görür. Ailenin tepkisi Ferhunde’yi intikam için Mithat’a yaklaştırır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/117-bolum/3992",
+    "options": [
+      {
+        "path": "B",
+        "action": "Kalabalığı sakinleştir",
+        "result": "Müzik yeniden duyuluyor. Ferhunde’ye çıkışta küçük bir yol açılıyor."
+      },
+      {
+        "path": "G",
+        "action": "Ferhunde’ye geliş nedenini sor",
+        "result": "İlk kez kalabalığın içinden tek bir ses ona ulaşıyor. Cevabı yalnız sen işitiyorsun."
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "season": 3,
+    "title": "Yalıdaki gölge",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Oğuz sattığı yalıyla ilgili cinayette şüpheli olarak tutuklanır. Leyla’yla Ceyda ve Hayriye’yle Ali Rıza karşı karşıya gelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/118-bolum/4000",
+    "requires": [
+      113,
+      1
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Suçlamayla hükmü ayır",
+        "result": "Ali Rıza gazeteyi katlıyor. İkiniz de önce neyin bilindiğini saymaya başlıyorsunuz."
+      },
+      {
+        "path": "B",
+        "action": "Leyla’yı yalnız bırakma",
+        "result": "Kızın telefonu ilk çalışta açıyor. Hattın ucunda sadece nefesini duyman bile yetiyor."
+      },
+      {
+        "path": "Y",
+        "action": "Eşime kendi yolumu söyle",
+        "result": "Hastaneye gittiğin akşamki açıklığı koruyorsun. Kimin yanında duracağını söyleyip çıkıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "season": 4,
+    "title": "Gece misafirleri",
+    "role": "Necla",
+    "other": "Hayriye",
+    "scene": "Mithat ile Ferhunde’nin evliliği yüzünden kavga çıkar. Konağı bırakan Tekinler Necla’nın kapısına gelir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/119-bolum/4039",
+    "options": [
+      {
+        "path": "B",
+        "action": "Salonu yatak odası yap",
+        "result": "Yorganları sırayla seriyorsunuz. Ayşe yastığını seninkinin yanına koyuyor."
+      },
+      {
+        "path": "Y",
+        "action": "Evin kurallarını baştan konuş",
+        "result": "Annen valizini açmadan seni dinliyor. Sabahları çalışma odan sana kalacak."
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "season": 4,
+    "title": "Açık unutulan kapı",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Tekinler yeni eve alışmaya çalışırken Ali Rıza, Hayriye’nin Leyla’yı ağırladığını görüp öfkelenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/120-bolum/4061",
+    "options": [
+      {
+        "path": "G",
+        "action": "Leyla’yı çağırdığımı söyle",
+        "result": "Kızın bahane aramayı bırakıyor. Davetin sorumluluğu sana geçiyor."
+      },
+      {
+        "path": "B",
+        "action": "Üçümüze çay koy",
+        "result": "Biri ayakta, ikisi oturarak aynı çayı içiyor. Kapı bir süre daha açık."
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "season": 4,
+    "title": "Yangının ardından",
+    "role": "Mithat",
+    "other": "Ferhunde",
+    "scene": "Ferhunde yangın için Şevket’i suçlar. Şevket gözaltına alınınca Mithat karısının söylediklerinden şüphe eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/121-bolum/4329",
+    "options": [
+      {
+        "path": "G",
+        "action": "Saatleri yeniden sor",
+        "result": "Cevaplar arasındaki boşluğu Ferhunde de fark ediyor. Kimse eski hikâyeye rahatça dönemiyor."
+      },
+      {
+        "path": "Y",
+        "action": "Kararı tanıklara bırak",
+        "result": "Şevket hakkında bir yorum yapmadan karakoldan çıkıyorsun. Ferhunde bu sessizliği unutmayacak."
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "season": 4,
+    "title": "Baba evinde",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Leyla eve alınır ama babası onu bağışlamaz. Yalıdaki cinayetle ilgisi bulunmayan Oğuz ise Leyla’nın gittiğini öğrenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/122-bolum/4390",
+    "options": [
+      {
+        "path": "B",
+        "action": "Babamla kahvaltıya otur",
+        "result": "Baban gazeteden başını kaldırmıyor. Yine de ekmeğin yarısını sana ayırıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Bir süre kendi işime bak",
+        "result": "Eski çantanı bulup dışarı çıkıyorsun. Eve ne zaman döneceğine sen karar verdin."
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "season": 4,
+    "title": "Bağışlanmak",
+    "role": "Leyla",
+    "other": "Oğuz",
+    "scene": "Ali Rıza kızını affeder. Oğuz yeniden Leyla’yla konuşacak bir fırsat aramaktadır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/123-bolum/4450",
+    "options": [
+      {
+        "path": "G",
+        "action": "Aramayı babama göster",
+        "result": "Telefonu kapatmadan masaya bırakıyorsun. Baban gözlerini senden ayırmadan çalmasını bekliyor."
+      },
+      {
+        "path": "Y",
+        "action": "Bugün konuşmayı reddet",
+        "result": "Mesajın iki kelime. Oğuz ilk defa geri arayacağın saati bilmiyor."
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "season": 4,
+    "title": "Cepteki kutu",
+    "role": "Şevket",
+    "other": "Sedef",
+    "scene": "Şevket evlenme teklifine hazırlanırken Sedef’i bir gençle konuşurken görür. Yanlış anladığı bu sahne onu uzaklaştırır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/124-bolum/4509",
+    "requires": [
+      92,
+      0
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Sedef’e kimi gördüğümü sor",
+        "result": "Sedef şaşkınlıkla gülüyor. Cebindeki kutunun ağırlığı bir anda azalıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Teklifi aceleye getirme",
+        "result": "Yüzük cebinde kalıyor. Asıl sorunun güven olduğunu düşünmek için zamanın var."
+      },
+      {
+        "path": "B",
+        "action": "Eski korkumu onunla paylaş",
+        "result": "Sana kendini eksik hissettiğin o günü hatırlatıyor. Bu kez aynı basamakta yan yana duruyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "season": 4,
+    "title": "Neyyir’in misafiri",
+    "role": "Hayriye",
+    "other": "Neyyir",
+    "scene": "Hayriye, Neyyir’in evinde hiç karşılaşmak istemediği birini görür. İki eski dostun arası açılır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/125-bolum/4561",
+    "options": [
+      {
+        "path": "B",
+        "action": "Neyyir’i dışarı çağır",
+        "result": "Bahçe duvarına oturuyorsunuz. Bir ev dolusu misafirden uzakta dostluğunuza yer açılıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Kendi evime dön",
+        "result": "İlk kez komşunun sofrasından erken kalkıyorsun. Arkandan gelen açıklamayı yarına bırakıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "season": 4,
+    "title": "Bekleme salonu",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Cem’in hayati tehlikesi sürerken ailesi Necla ve yakınlarını suçlar. Hastanede bekleyiş ağırlaşır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/126-bolum/4634",
+    "options": [
+      {
+        "path": "B",
+        "action": "Tartışmayı bırakıp birlikte bekle",
+        "result": "Karşı sandalyedeki el boşluğa uzanıyor. Bir an için aynı korkuyu paylaşıyorsunuz."
+      },
+      {
+        "path": "G",
+        "action": "Bildiğim son anı anlat",
+        "result": "Sözünü bitirdiğinde saatleri yeniden soruyorlar. Suçlamaların arasından tek bir ortak anı çıkarıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "season": 4,
+    "title": "Cenaze",
+    "role": "Leyla",
+    "other": "Necla",
+    "scene": "Cem hayatını kaybeder. Leyla da cenazeye gelirken Şevket, Ferhunde’den intikam almayı düşünür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/127-bolum/4706",
+    "options": [
+      {
+        "path": "B",
+        "action": "Necla’nın yakınında dur",
+        "result": "Kardeşin sana bakmıyor. Suyunu uzattığında elini geri çevirmiyor."
+      },
+      {
+        "path": "Y",
+        "action": "Necla’ya yalnız kalacak yer aç",
+        "result": "Taziyeye gelenleri avluya yönlendiriyorsun. Çıkacağını söyleyene kadar kapının önü boş."
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "season": 4,
+    "title": "Milano bileti",
+    "role": "Sedef",
+    "other": "Şevket",
+    "scene": "Şevket intikam için Ferhunde’ye yakın davranır. Sedef Milano’daki bir atölyede çalışmaya karar verir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/128-bolum/4795",
+    "options": [
+      {
+        "path": "Y",
+        "action": "İlk tasarımımı valize koy",
+        "result": "Kumaş biraz kırışıyor ama hayalin artık bavulunda. Biletin tek yönlü."
+      },
+      {
+        "path": "B",
+        "action": "Şevket’e veda et",
+        "result": "Şevket son vapura kadar seni dinliyor. Yarın aranızda bir şehirden fazlası olacak."
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "season": 4,
+    "title": "Yarım kalan proje",
+    "role": "Necla",
+    "other": "Cem",
+    "scene": "Yasını çalışarak taşımaya karar veren Necla, Aydınoğlu Holding’de Cem’in projelerini devralır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/129-bolum/4873",
+    "options": [
+      {
+        "path": "B",
+        "action": "Cem’in ekibiyle masaya otur",
+        "result": "Her dosyadan başka bir anı çıkıyor. Bir an için toplantı odası tanıdık bir eve dönüyor."
+      },
+      {
+        "path": "Y",
+        "action": "İlk projeyi kendi çizgimle bitir",
+        "result": "Cem’in yarım bıraktığı çizgiyi tamamlayıp yanına kendi imzanı atıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "season": 4,
+    "title": "Yasın sınırı",
+    "role": "Necla",
+    "other": "Hayriye",
+    "scene": "Hayriye onu Şevket’le barıştırmak isteyince Necla yasını tek başına yaşamak istediğini söyler.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/130-bolum/4960",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Ziyaretlere ara ver",
+        "result": "Takvimde bir haftayı boş bırakıyorsun. Sabah kapı zilini beklemeden uyanacaksın."
+      },
+      {
+        "path": "G",
+        "action": "Neye kırıldığımı açıkla",
+        "result": "Annen barıştırma cümlelerini yarım bırakıyor. İlk defa neyi kaybettiğini sana soruyor."
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "season": 4,
+    "title": "Çifte haber",
+    "role": "Ali Rıza",
+    "other": "Şevket",
+    "scene": "Ali Rıza oğlunun Ferhunde’yle buluşmalarını öğrenir. Hayriye de Leyla’nın Oğuz’a döndüğünü keşfeder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/131-bolum/5001",
+    "options": [
+      {
+        "path": "B",
+        "action": "Hayriye’yle yükü paylaş",
+        "result": "İki haberi bir çay boyunca dinliyorsunuz. Bu akşam kimse tek başına hesap sormaya gitmiyor."
+      },
+      {
+        "path": "G",
+        "action": "Şevket’ten amacını sor",
+        "result": "Oğlun nedenini açıklamadan önce kapıyı kapatıyor. Sözlerinin ardında bir hesap seziyorsun."
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "season": 4,
+    "title": "Yaka paça",
+    "role": "Ali Rıza",
+    "other": "Oğuz",
+    "scene": "Leyla’yla yeniden görüştüğünü bildiği Oğuz karşısına çıkınca Ali Rıza onu yakasından tutar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/132-bolum/5113",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Elimi çekip oradan ayrıl",
+        "result": "Parmakların gevşiyor. Öfkenin ardından söyleyeceğin ilk sözü şimdi sen seçebilirsin."
+      },
+      {
+        "path": "G",
+        "action": "Leyla’nın bildiklerini sor",
+        "result": "Oğuz’un anlatımı bir yerde duruyor. Eve götüreceğin yeni bir soru var."
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "season": 4,
+    "title": "Umut’un gelişi",
+    "role": "Fikret",
+    "other": "Necla",
+    "scene": "Necla, Cem’in ölümü için Leyla’yı suçlarken Umut’un doğumu aileyi Adapazarı’nda bir araya getirir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/133-bolum/5208",
+    "options": [
+      {
+        "path": "B",
+        "action": "Umut’u Necla’ya uzat",
+        "result": "Necla bir süre kıpırdamıyor. Sonra küçücük eli kendi avucuna alıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Kardeşlerime ayrı zaman ayır",
+        "result": "Kimse barışmaya zorlanmıyor. İki kardeş de yeğenini kendi vaktinde görüyor."
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "season": 4,
+    "title": "Ağabeyin haberi",
+    "role": "Şevket",
+    "other": "Leyla",
+    "scene": "Oğuz, Ferhunde’yi sıkıştırmaya çalışır. Şevket kardeşinin Oğuz’la yeniden görüştüğünü öğrenir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/134-bolum/5209",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’ya güvenli bir kapı bırak",
+        "result": "Kardeşin numaranı tekrar kaydediyor. Gecenin hangi saati olursa olsun arayabilecek."
+      },
+      {
+        "path": "G",
+        "action": "Bildiklerimi Leyla’yla paylaş",
+        "result": "Oğuz’un bahsetmediği bir buluşmayı duyuyor. Konuşma bitince senden tarihi yeniden istiyor."
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "season": 4,
+    "title": "Saklanan belirti",
+    "role": "Ali Rıza",
+    "other": "Fikret",
+    "scene": "Fikret bebekle hastaneden eve gelir. Ali Rıza kendisini kaygılandıran sağlık sorunlarını ailesinden saklar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/135-bolum/5704",
+    "options": [
+      {
+        "path": "G",
+        "action": "Kaygımı Fikret’e aç",
+        "result": "Fikret bebeğin battaniyesini omzuna alıp yanına oturuyor. Sana sorduğu ilk soru ne zamandır sustuğun."
+      },
+      {
+        "path": "Y",
+        "action": "Kendime randevu ayır",
+        "result": "Takvimine başkasının işi için olmayan bir gün koyuyorsun. O günün yanına küçük bir nokta çiziyorsun."
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "season": 4,
+    "title": "Duyulan sır",
+    "role": "Fikret",
+    "other": "Leyla",
+    "scene": "Cevriye, Hayriye ile Fikret’in konuşmasını duyar. Leyla’nın hamileliği aile içinde yayılır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/136-bolum/5705",
+    "options": [
+      {
+        "path": "G",
+        "action": "Leyla’ya sızıntıyı haber ver",
+        "result": "Kardeşin kimin bildiğini tek tek soruyor. Bir sonraki telefonu artık o açacak."
+      },
+      {
+        "path": "B",
+        "action": "Cevriye’den susmasını rica et",
+        "result": "Cevriye telefonu yerine koyuyor. Bir akraba daha haberi Leyla’dan duyabilecek."
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "season": 4,
+    "title": "Eski hesap",
+    "role": "Şevket",
+    "other": "Ferhunde",
+    "scene": "Ferhunde’nin Leyla’nın gidişindeki rolünü öğrenen Şevket uzun zamandır hazırladığı intikam planını başlatır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/137-bolum/5706",
+    "requires": [
+      131,
+      1
+    ],
+    "options": [
+      {
+        "path": "Y",
+        "action": "Planı durdurmanın yolunu ara",
+        "result": "Bir türlü elin telefona gitmiyor. Uzun zamandır ilk kez bu planın sana kaça mal olduğunu düşünüyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Mithat’a bildiklerimi söyle",
+        "result": "Mithat aynı soruyu iki kez tekrarlıyor. Artık senin ne planladığını da merak ediyor."
+      },
+      {
+        "path": "B",
+        "action": "Babama gidip yardım iste",
+        "result": "Niyetini sorduğu akşama geri dönüyorsun. Bu kez babanla aynı kapıdan giriyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "season": 4,
+    "title": "Tuzağın bedeli",
+    "role": "Şevket",
+    "other": "Mithat",
+    "scene": "Mithat karısının sadakatsizliğini Şevket’in tuzağında görür. Ferhunde’yi öfkeli Mithat’tan korumak Şevket’e kalır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/138-bolum/5791",
+    "options": [
+      {
+        "path": "B",
+        "action": "Ferhunde’ye güvenli bir çıkış aç",
+        "result": "Kapıdan uzaklaşana kadar yanında kalıyorsun. Bu defa hesabı yarıda kesen sensin."
+      },
+      {
+        "path": "G",
+        "action": "Tuzağı kurduğumu kabul et",
+        "result": "Mithat’ın dikkati sana dönüyor. Sözlerini tanıkların önünde geri alamayacaksın."
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "season": 4,
+    "title": "Kül",
+    "role": "Şevket",
+    "other": "Ali Rıza",
+    "scene": "Ferhunde’nin ateşe verdiği inşaattan Ali Rıza sağ çıkarılır ve yoğun bakıma alınır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/139-bolum/5793",
+    "options": [
+      {
+        "path": "B",
+        "action": "Aileyi hastanede topla",
+        "result": "Nöbet saatlerini bölüşüyorsunuz. Babanın kapısında bir an olsun boş sandalye kalmıyor."
+      },
+      {
+        "path": "G",
+        "action": "Gördüklerimi görevlilere aktar",
+        "result": "İnşaatın son gününü adım adım çiziyorsun. Ellerindeki is kâğıda bulaşıyor."
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "season": 4,
+    "title": "Tanık",
+    "role": "Ferhunde",
+    "other": "Mithat",
+    "scene": "Ferhunde yangınla ilgili suçlamaları reddeder. Bir görgü tanığının ortaya çıktığını öğrenir ve tutuklanır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/140-bolum/5794",
+    "options": [
+      {
+        "path": "G",
+        "action": "Tanığın anlattığını dinle",
+        "result": "Bir ayrıntıyı daha söylemeden tanıyorsun. Avukatına vereceğin not uzuyor."
+      },
+      {
+        "path": "Y",
+        "action": "Mithat’tan kendi savunmamı ayır",
+        "result": "Dosyayı tek başına taşıyorsun. Kapıda onun ne söyleyeceğini beklemeyeceksin."
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "season": 4,
+    "title": "Elden çıkan köşk",
+    "role": "Şevket",
+    "other": "Tahsin",
+    "scene": "Ferhunde köşkü Mithat’a geri verir. Yangından sonra Tahsin’den destek bekleyen Şevket aradığını bulamaz.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/141-bolum/5893",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Yeni bir iş bak",
+        "result": "Elindeki dosyayı kapatıyorsun. İlk görüşmeye yangından önceki hayallerini götürmeyeceksin."
+      },
+      {
+        "path": "B",
+        "action": "Para yerine zamanını iste",
+        "result": "Tahsin sandalyesini yanına çekiyor. Rakamları iki kişi toplamak bile yükü azaltıyor."
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "season": 4,
+    "title": "Kimin evi",
+    "role": "Ali Rıza",
+    "other": "Hayriye",
+    "scene": "Köşkün artık Oğuz’a ait olduğunu duyan Ali Rıza, Hayriye’nin geçici olarak Necla’ya taşınma fikrine direnir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/142-bolum/6019",
+    "options": [
+      {
+        "path": "G",
+        "action": "İtirazımın nedenini anlat",
+        "result": "Hayriye valizi bırakıyor. Gururunun aileye kaç geceye mal olduğunu soruyor."
+      },
+      {
+        "path": "B",
+        "action": "Necla’yı birlikte ara",
+        "result": "Telefonun hoparlöründe kızının sesi var. Daveti bu kez doğrudan ondan duyuyorsun."
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "season": 4,
+    "title": "Fikret’in gözleri",
+    "role": "Ali Rıza",
+    "other": "Fikret",
+    "scene": "Ayşe’yi almak için Adapazarı’na gelen Ali Rıza, Fikret’in mutsuzluğunu görür. Evliliğine bir çözüm bulamaz.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/143-bolum/6130",
+    "options": [
+      {
+        "path": "B",
+        "action": "Kızımı yargılamadan dinle",
+        "result": "Otobüsü kaçırıyorsun. Fikret sonunda cümlesini bitirecek zamanı buluyor."
+      },
+      {
+        "path": "Y",
+        "action": "Dönüş kararını ona bırak",
+        "result": "Elinde fazladan bir bilet var. Fikret isterse kullanabileceğini biliyor."
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "season": 4,
+    "title": "Kardeş kontenjanı",
+    "role": "Necla",
+    "other": "Şevket",
+    "scene": "Şevket inşaattan vazgeçer. Hayriye oğlunu işe alması için Necla’ya ısrar eder ama Necla buna yanaşmaz.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/144-bolum/6210",
+    "requires": [
+      103,
+      0
+    ],
+    "options": [
+      {
+        "path": "Y",
+        "action": "Başvurusunu kurula bırak",
+        "result": "Dosyanın üstünde soyadınız görülmüyor. Şevket bir yabancı gibi sırasını bekleyecek."
+      },
+      {
+        "path": "G",
+        "action": "Çekincemi ağabeyime anlat",
+        "result": "Şevket ilk defa annenden duymadan cevabını alıyor. Kırgınlığı doğrudan sana."
+      },
+      {
+        "path": "B",
+        "action": "Eski hesabı beraber düzelt",
+        "result": "Zarar ihtimalini yazdığı sayfayı buluyorsunuz. Bir iş sözü vermeden de ona yardım edebildin."
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "season": 4,
+    "title": "Evi bırakmak",
+    "role": "Fikret",
+    "other": "Şevket",
+    "scene": "Evden ayrılan Fikret’e ilk Şevket ulaşır. Neler olduğunu öğrenmek için Hayriye ısrar eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/145-bolum/6295",
+    "options": [
+      {
+        "path": "B",
+        "action": "Şevket’ten yanımda kalmasını iste",
+        "result": "Şevket aramalara bakıyor. İlk çayını kimse sana soru sormadan içebiliyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Anneme ilk kırılmayı anlat",
+        "result": "Hayriye’nin ısrarı bir anda duruyor. Anlattıklarının ne kadar eski olduğunu hesaplıyor."
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "season": 4,
+    "title": "Ofiste iki kişi",
+    "role": "Ali Rıza",
+    "other": "Tahsin",
+    "scene": "Fikret ile Tahsin’i barıştırmak için Adapazarı’na gelen Ali Rıza, Tahsin’i ofiste Bahar’la yalnız bulur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/146-bolum/6365",
+    "options": [
+      {
+        "path": "G",
+        "action": "Sadece gördüğümü aktar",
+        "result": "Fikret neye tanık olduğunu senden duyuyor. Gerisini kime soracağını kendi seçecek."
+      },
+      {
+        "path": "Y",
+        "action": "Tahsin’e aracı olmayacağımı söyle",
+        "result": "Hazırladığı açıklamayı geri yutuyor. Bu akşam kendi cümlelerini kurmak zorunda."
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "season": 4,
+    "title": "Gece vakti",
+    "role": "Cevriye",
+    "other": "Fikret",
+    "scene": "Fikret eve dönmeye karar verir. Cevriye ise Bahar’la yüzleşmek için gece tavernaya gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/147-bolum/6440",
+    "options": [
+      {
+        "path": "B",
+        "action": "Fikret’i önce telefonla ara",
+        "result": "Tavernanın müziği telefona karışıyor. Fikret senden eve dönmeni istiyor."
+      },
+      {
+        "path": "G",
+        "action": "Bahar’a doğrudan sor",
+        "result": "Sahne arasını bekliyorsun. Cevabın içinde oğlunun sakladığı bir tarih var."
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "season": 4,
+    "title": "Odadaki mesafe",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Eve dönen Fikret, Tahsin’in uzaklığını anlamlandıramaz. Tahsin onu aldatmış olmanın suçluluğunu yaşar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/148-bolum/6504",
+    "options": [
+      {
+        "path": "G",
+        "action": "Benden ne sakladığını sor",
+        "result": "Tahsin lambayı kapatmak için uzattığı elini indiriyor. Bu gece konuşmadan bitmeyecek."
+      },
+      {
+        "path": "Y",
+        "action": "Kendi odama geç",
+        "result": "Yastığını alıp çıkıyorsun. Bir kapılık mesafe bu kez senin seçimin."
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "season": 4,
+    "title": "Kahvede bir gece",
+    "role": "Ali Rıza",
+    "other": "Necla",
+    "scene": "Necla’nın öfkeyle söylediği sözlere kırılan Ali Rıza, kızının evinden çıkar ve kahveci Ahmet’e sığınır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/149-bolum/6581",
+    "options": [
+      {
+        "path": "B",
+        "action": "Ahmet’in çayını kabul et",
+        "result": "Dükkân kapanmış ama tek masa açık. Ahmet ikinci bardağı sormadan dolduruyor."
+      },
+      {
+        "path": "Y",
+        "action": "Necla’ya biraz süre tanı",
+        "result": "Telefonu kapatmıyorsun. Barışmak için ilk adımı onun atmasına yer kaldı."
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "season": 4,
+    "title": "Kırk yıl",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Hayriye eşinin eve dönmesini ister. Ali Rıza kırk yıllık evliliği bitirmekten söz eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/150-bolum/6641",
+    "requires": [
+      93,
+      0
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "İlk kez kendi kırgınlığımı say",
+        "result": "Ali Rıza eve dönmekten önce seni dinlemeye razı oluyor. Bir sandalye daha çekiyor."
+      },
+      {
+        "path": "Y",
+        "action": "Israr etmeyi bırak",
+        "result": "Anahtarı çantana koyuyorsun. Kapıdan birlikte çıkıp çıkmayacağını şimdi o düşünecek."
+      },
+      {
+        "path": "B",
+        "action": "İki şekerli çay götür",
+        "result": "Eski küslüğünüzü çözen bardağı tanıyor. Kaşığını tezgâha iki kez vurup sana yer açıyor."
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "season": 4,
+    "title": "Eski merdiven",
+    "role": "Ali Rıza",
+    "other": "Leyla",
+    "scene": "Ferhunde’yle hesaplaşmaya giden Ali Rıza, Leyla’nın köşke taşındığını görür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/151-bolum/6699",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’nın kolisini taşı",
+        "result": "Eski merdivende yükü paylaşıyorsunuz. Kapıya geldiğinizde kızın elini kolundan çekmiyor."
+      },
+      {
+        "path": "Y",
+        "action": "Bahçe kapısında dur",
+        "result": "İçeriyi görecek kadar yakındasın. Bu evdeki yeni hayata karışmadan geri dönüyorsun."
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "season": 4,
+    "title": "Sessiz cevap",
+    "role": "Fikret",
+    "other": "Tahsin",
+    "scene": "Aldatıldığını öğrenen Fikret, Tahsin’le konuşmaz. Haber Ali Rıza’ya da ulaşır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/152-bolum/6765",
+    "options": [
+      {
+        "path": "G",
+        "action": "Koşullarımı yaz",
+        "result": "Kâğıdı masanın ortasına bırakıyorsun. Tahsin’in özründen önce okuması gereken üç satır var."
+      },
+      {
+        "path": "Y",
+        "action": "Kendime ayrı bir düzen kur",
+        "result": "Dolabın bir rafı boşalıyor. Sabahını ne zaman başlatacağına kendin karar vereceksin."
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "season": 4,
+    "title": "İki imza",
+    "role": "Necla",
+    "other": "Ali",
+    "scene": "Necla ve Ali evlilik kararı alır. Aynı günlerde Ferhunde’yle Mithat boşanma davası için mahkemeye gider.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/153-bolum/6826",
+    "options": [
+      {
+        "path": "B",
+        "action": "Haberi babamla paylaş",
+        "result": "Baban bir anlığına eski kırgınlığını unutuyor. Nikâhın yerini senden öğrenmek istiyor."
+      },
+      {
+        "path": "G",
+        "action": "Geçmişimi Ali’yle konuş",
+        "result": "Cem’in ismini çekinmeden söylüyorsun. Masada ikinizin de duyması gereken bir sessizlik var."
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "season": 4,
+    "title": "Cevapsız ziyaret",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Bağışlanmak için babasını ziyarete giden Leyla tek kelimelik cevap bile alamaz.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/154-bolum/6881",
+    "options": [
+      {
+        "path": "B",
+        "action": "Konuşmadan yanında otur",
+        "result": "Baban bakışını pencereden çekmiyor. Çayı bitince ikinci bardağı sana doğru uzatıyor."
+      },
+      {
+        "path": "Y",
+        "action": "Özrümü bırakıp git",
+        "result": "Cevap almadan da söyleyeceğini söyledin. Kapıyı kapatırken başını çevirmiyorsun."
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "season": 4,
+    "title": "Ağabeyin izi",
+    "role": "Şevket",
+    "other": "Leyla",
+    "scene": "Babasının kaygılarını dinleyen Şevket, Leyla’yı korumak için Oğuz’un başına gelenleri araştırır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/155-bolum/6930",
+    "options": [
+      {
+        "path": "G",
+        "action": "Önce Leyla’ya ne bildiğini sor",
+        "result": "Kardeşin seni tanımadığı bir adrese yollamadan önce bir ismi doğruluyor."
+      },
+      {
+        "path": "B",
+        "action": "Babamla haberleşme sözü ver",
+        "result": "Baban saati kuruyor. En azından artık ne zaman haber alacağını biliyor."
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "season": 4,
+    "title": "Ucu babama dokundu",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Oğuz’un girdiği tehlikenin babasına kadar uzandığını öğrenen Leyla ilk defa korkularını açıkça anlatır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/156-bolum/6994",
+    "options": [
+      {
+        "path": "B",
+        "action": "Şevket’i yanıma çağır",
+        "result": "Ağabeyin hızla geliyor. Bu gece kapıdaki ilk sesi tek başına dinlemeyeceksin."
+      },
+      {
+        "path": "G",
+        "action": "Babama bildiğimi söyle",
+        "result": "Onu korumak için sakladığın şey masada. Baban önce kendi adının nerede geçtiğini soruyor."
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "season": 4,
+    "title": "Yan daire",
+    "role": "Hayriye",
+    "other": "Nurten",
+    "scene": "Komşuları Nurten’in şiddet gördüğünü anlayan Hayriye ve Ali Rıza yardımına koşar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/157-bolum/7060",
+    "options": [
+      {
+        "path": "B",
+        "action": "Nurten’i evde ağırlamayı öner",
+        "result": "Nurten oturmak istediği yeri seçiyor. Çayı bu kez beraber demliyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Ne istediğini yalnızken sor",
+        "result": "Sözü ona bırakıyorsun. Aranmasını istediği ilk kişiyi kendisi seçiyor."
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "season": 4,
+    "title": "Duyduğum gerçek",
+    "role": "Leyla",
+    "other": "Şevket",
+    "scene": "Oğuz bir cinayet işlemiştir. Şevket onu teslim olmaya ikna etmeye çalışırken Leyla konuşmayı duyar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/158-bolum/7110",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Oradan güvenle uzaklaş",
+        "result": "Kapıyı arkandan kapatıp aydınlık sokağa çıkıyorsun. Kiminle konuşacağını orada seçeceksin."
+      },
+      {
+        "path": "G",
+        "action": "Duyduklarımı Şevket’e tekrarla",
+        "result": "Ağabeyin seni ilk kez tanık olarak görüyor. Artık o konuşmayı bilen üçüncü bir kişi var."
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "season": 4,
+    "title": "Demir kapı",
+    "role": "Şevket",
+    "other": "Leyla",
+    "scene": "Leyla ve doğacak bebeğini düşünen Şevket, Oğuz’un işlediği cinayeti üstlenir ve cezaevine girer.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/159-bolum/7168",
+    "requires": [
+      158,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Doğacak yeğenime mektup yaz",
+        "result": "İsmini bilmediğin bir çocuğa ilk satırı yazıyorsun. Kâğıdı Leyla’ya emanet ediyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Avukatımla yalnız görüş",
+        "result": "Kapı kapanınca kendi hayatından söz edebiliyorsun. İlk soruyu hazırlamak bütün geceyi alıyor."
+      },
+      {
+        "path": "G",
+        "action": "Tanığın adını ver",
+        "result": "Leyla duyduklarını sana tekrarlamıştı. Adını dosyaya eklerken onun da söz hakkı olduğunu kabul ediyorsun."
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "season": 5,
+    "title": "Yardım eden el",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Şevket’in cinayet suçlamasıyla tutuklandığını öğrenen Ali Rıza’nın sağlığı bozulur. Yardımına Oğuz yetişir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/160-bolum/7626",
+    "options": [
+      {
+        "path": "B",
+        "action": "Ali Rıza’nın yanında kal",
+        "result": "Elini tutunca gözlerini açıyor. Oğuz’la hesabın bir süre daha bekleyebilir."
+      },
+      {
+        "path": "Y",
+        "action": "Bakımı aile içinde düzenle",
+        "result": "Nöbet listesine ilk adını yazıyorsun. Kimin ne zaman geleceği artık sana bağlı."
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "season": 5,
+    "title": "Yirmi dört yıl",
+    "role": "Ali Rıza",
+    "other": "Şevket",
+    "scene": "Şevket yirmi dört yıl hapse mahkûm edilir. Oğlunun suçsuzluğunu öğrenen Ali Rıza bunu kimseye anlatamaz.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/161-bolum/7709",
+    "options": [
+      {
+        "path": "B",
+        "action": "Şevket’in resmini yakınımda tut",
+        "result": "Çerçeveyi eline alıyorsun. Yanına gelen herkes bu gece oğlunu anıyor."
+      },
+      {
+        "path": "G",
+        "action": "Bir harfi işaret etmeye çalış",
+        "result": "Parmağın gazetenin aynı yerine dönüyor. Ayşe ilk defa bu hareketi fark ediyor."
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "season": 5,
+    "title": "Dönmek zorunda",
+    "role": "Fikret",
+    "other": "Ali Rıza",
+    "scene": "Fikret’in yanında kalamayan Ali Rıza, Ayşe’yle ayrıldığı eve, Oğuz’un yanına dönmek zorundadır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/162-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Her sabah aramaya söz ver",
+        "result": "Ayşe numaranı başucuna asıyor. Baban sabahı beklemek için yeni bir neden buluyor."
+      },
+      {
+        "path": "Y",
+        "action": "Başka bir ev için vakit iste",
+        "result": "Bir gün daha kazanıyorsun. İlanların kenarına babanın çıkabileceği katları yazıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "season": 5,
+    "title": "İlk kelimeler",
+    "role": "Ali Rıza",
+    "other": "Oğuz",
+    "scene": "Ali Rıza sonunda katilin Oğuz olduğunu söyleyebilir. Oğuz bunun üzerine onu evden göndermeye karar verir.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/163-bolum",
+    "requires": [
+      161,
+      1
+    ],
+    "options": [
+      {
+        "path": "G",
+        "action": "Sözü başkasının yanında tekrarla",
+        "result": "Bu defa yalnız Oğuz duymuyor. Koridorda duran bir çift ayak geri dönüyor."
+      },
+      {
+        "path": "B",
+        "action": "Fikret’e ulaşmaya çalış",
+        "result": "Bütün gücünü bir isme veriyorsun. Ayşe telefonun tuşlarını çevirmeye başlıyor."
+      },
+      {
+        "path": "Y",
+        "action": "İşaret ettiğim harfi göster",
+        "result": "Ayşe gazetedeki harfi hatırlıyor. Her sözü tekrar edemesen de artık ortak bir diliniz var."
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "season": 5,
+    "title": "Bakımevi",
+    "role": "Ferhunde",
+    "other": "Ali Rıza",
+    "scene": "Ali Rıza’nın Ferhunde’ye ulaşmak istediğini sezen Oğuz onu bakımevine yerleştirir. Ferhunde olanları görür.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/164-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Ziyaret için başvur",
+        "result": "İsmini listeye yazdırıyorsun. Eski kayınpederin bir zamanlar sildiği adı yeniden görecek."
+      },
+      {
+        "path": "G",
+        "action": "Gördüğüm yeri aileye bildir",
+        "result": "Sokağın adını iki kere okuyorsun. Telefonun ucundaki ses ilk kez sana teşekkür ediyor."
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "season": 5,
+    "title": "İki itiraf",
+    "role": "Leyla",
+    "other": "Ali Rıza",
+    "scene": "Leyla bildiklerini babasına anlatırken Ferhunde de Serhat’a cinayeti kimin işlediğini açıklar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/165-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Bütün konuşmayı yaz",
+        "result": "Sözlerin kâğıda geçince geri almak zorlaşıyor. Baban imza yerini gösteriyor."
+      },
+      {
+        "path": "B",
+        "action": "Babamdan destek iste",
+        "result": "Baban elini elinin üstüne koyuyor. Bir sonraki adımı atmak artık daha az korkutucu."
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "season": 5,
+    "title": "Savcılıkta",
+    "role": "Leyla",
+    "other": "Hayriye",
+    "scene": "Babasının ikna ettiği Leyla, Oğuz’u savcılığa ihbar eder. Oğuz ise Hayriye’yi Trabzon’da bırakıp kaçar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/166-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Önce anneme ulaş",
+        "result": "Annenin sesini duyana kadar ahizeyi bırakmıyorsun. Dönüş yolunu birlikte buluyorsunuz."
+      },
+      {
+        "path": "G",
+        "action": "Kaçış haberini dosyaya eklet",
+        "result": "Tutanaktaki son satır değişiyor. Trabzon artık ailenin hikâyesinde başka bir iz."
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "season": 5,
+    "title": "Ahu",
+    "role": "Fikret",
+    "other": "Leyla",
+    "scene": "Fikret, Ahu’yu dünyaya getiren Leyla’nın yanındadır. Ali Rıza ise kapıya gelen Ferhunde’nin içeri alınmasını ister.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/167-bolum",
+    "requires": [
+      159,
+      0
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Ahu’nun ilk gecesini paylaş",
+        "result": "Kardeşin uykuya dalıyor. Ninniyi bu gece bir bebekle bir yetişkin dinliyor."
+      },
+      {
+        "path": "Y",
+        "action": "Ziyaret kararını Leyla’ya bırak",
+        "result": "Bekleyenlere haber veriyorsun. İlk saatlerde odanın kapısını kimin açacağını Leyla seçiyor."
+      },
+      {
+        "path": "G",
+        "action": "Mektubu Leyla’ya hatırlat",
+        "result": "Şevket’in isimsiz bıraktığı satıra birlikte Ahu yazıyorsunuz. İlk mektup artık sahibini buldu."
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "season": 5,
+    "title": "Geciken tahliye",
+    "role": "Serhat",
+    "other": "Şevket",
+    "scene": "Şevket tahliye haberini beklerken Serhat yeni ipuçlarıyla Oğuz’a yaklaşır.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/168-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "İpuçlarını yeniden doğrula",
+        "result": "İki ayrı haber aynı yeri gösteriyor. Şevket’e kesin olmayan bir tarih vermedin."
+      },
+      {
+        "path": "B",
+        "action": "Aileye haber gönder",
+        "result": "Kısacık haber görüş gününe yetişiyor. Şevket o gece ilk kez eşyalarını topluyor."
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "season": 5,
+    "title": "Yoldaki iki kardeş",
+    "role": "Fikret",
+    "other": "Leyla",
+    "scene": "Aileye Oğuz’un öldüğü haberi gelir. Leyla onu son kez görmek için Fikret’le yola çıkar.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/169-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Leyla’yla arka koltuğa otur",
+        "result": "Yolun yarısında başı omzuna düşüyor. Ne söyleyeceğini aramaktan vazgeçiyorsun."
+      },
+      {
+        "path": "G",
+        "action": "Haberi yoldayken teyit et",
+        "result": "Telefondaki kişi beklemeni istiyor. Kesin bir yanıt almadan aileye ikinci bir haber göndermiyorsun."
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "season": 5,
+    "title": "Hastane nöbeti",
+    "role": "Leyla",
+    "other": "Serhat",
+    "scene": "Oğuz hayattadır. Hastanede iyileşmesini bekleyen Leyla, çekinerek de olsa Serhat’ın yardımını kabul eder.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/170-bolum",
+    "options": [
+      {
+        "path": "Y",
+        "action": "Yardımın sınırını belirle",
+        "result": "Serhat kâğıda yalnızca istediğin işleri yazıyor. Geri kalan kararlar sana ait."
+      },
+      {
+        "path": "B",
+        "action": "Şevket’e haberi birlikte ilet",
+        "result": "Telefonda iki ses birden duyuluyor. Ağabeyin uzun bir aradan sonra gülebiliyor."
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "season": 5,
+    "title": "Değişen hesap",
+    "role": "Şevket",
+    "other": "Ceyda",
+    "scene": "Oğuz’un hayati tehlikeyi atlatması Şevket’in umudunu artırır. Ceyda’nın mal varlığıyla ilgili planları ise bozulur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/171-bolum",
+    "options": [
+      {
+        "path": "G",
+        "action": "Avukatımdan son durumu iste",
+        "result": "Önündeki boşluk bir tarihle doluyor. Bunun henüz bir çıkış günü olmadığını biliyorsun."
+      },
+      {
+        "path": "B",
+        "action": "Babama umut veren bir satır yaz",
+        "result": "Zarfın içine bir yaprak koyuyorsun. Babanın onu nerede saklayacağını tahmin edebilirsin."
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "season": 5,
+    "title": "Umut’un ateşi",
+    "role": "Tahsin",
+    "other": "Fikret",
+    "scene": "Tahsin boşanma işlemlerine başlamıştır. Umut’un ansızın hastalanması Fikret’le Tahsin’i kısa süreliğine buluşturur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/172-bolum",
+    "options": [
+      {
+        "path": "B",
+        "action": "Gecenin yarısını ben devral",
+        "result": "Fikret başını koltuğa yaslıyor. Bu gece ilk defa saati birlikte kuruyorsunuz."
+      },
+      {
+        "path": "Y",
+        "action": "Barışma konusunu sonraya bırak",
+        "result": "Fikret’in omuzları gevşiyor. Oğlunuzun başında neye karar vermeyeceğinizi biliyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "season": 5,
+    "title": "Kırkıncı yıl",
+    "role": "Leyla",
+    "other": "Fikret",
+    "scene": "Leyla ve Fikret’in yıl dönümü sürprizi aileyi Ali Rıza ile Hayriye’nin etrafında toplar. Şevket’in yeri boştur.",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/173-bolum",
+    "requires": [
+      91,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Şevket için de yer aç",
+        "result": "O tabağa herkes küçük bir şey bırakıyor. Annen en sevdiği böreği ikiye bölüyor."
+      },
+      {
+        "path": "G",
+        "action": "Şevket’in adını ilk ben söyle",
+        "result": "Baban başını kaldırıyor. Kutlamanın ortasında hasretin de adı var artık."
+      },
+      {
+        "path": "Y",
+        "action": "Eski kareyi yeniden kur",
+        "result": "Babanın koşup yetiştiği fotoğraftaki yerlere geçiyorsunuz. Şevket’in boşluğunu kapatmadan yeni bir kare alıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "season": 5,
+    "title": "Son yaprak",
+    "role": "Hayriye",
+    "other": "Ali Rıza",
+    "scene": "Şevket serbest kalır ama babasına yetişemez. Ali Rıza’nın ardından aile Trabzon yoluna hazırlanır. Hayriye’nin yerinde olsan son bavula ne koyardın?",
+    "source": "https://www.kanald.com.tr/yaprakdokumu/bolumler/174-bolum",
+    "requires": [
+      1,
+      1
+    ],
+    "options": [
+      {
+        "path": "B",
+        "action": "Aile albümünü yanıma al",
+        "result": "Bavulun kapağı kapanmıyor. Çocukların sırayla bastırınca kilit yerine oturuyor."
+      },
+      {
+        "path": "G",
+        "action": "Babalarının dileğini yazıp sakla",
+        "result": "Çocuklarına temiz bir ad bırakmak isterdi. Bir mektuba onu en iyi anlatan anılarını yazıyor, her birine bir kopya bırakıyorsun."
+      },
+      {
+        "path": "Y",
+        "action": "Necla’nın okul zarfını bavula koy",
+        "result": "İstanbul’a geldiğiniz ilk gün ayırdığınız para çoktan bitti. Boş zarfı Ahu’nun ilk okul günü için saklıyorsun."
+      }
+    ]
+  }
+]

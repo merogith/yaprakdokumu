@@ -1,9 +1,11 @@
+import './check_story.mjs';
 import {data,game as g} from './load.mjs';
 import assert from 'node:assert/strict';
 import {output} from './output.mjs';
 const {episodes:E,characters:P,bonds:B,rules:R,common:C,personal:H,retorts:X}=data;
 const parallels=data.parallels;
 assert.equal(parallels?.length,24,'24 bölümün dizi bağı eksiksiz olmalı');
+for(const note of parallels)assert.equal(data.story[note.tv-1].season,note.season);
 assert.equal(R.version,4);assert.equal(R.trustPerBond,2);assert.equal(R.maxReaction,8);
 assert.deepEqual(new Set(parallels.map(p=>p.season)),new Set([1,2,3,4,5]));
 for(const e of E){
