@@ -1,12 +1,14 @@
-# Proje durumu · 17 Aralık 2026
+# Proje durumu · 19 Aralık 2026
 
-**Çarşamba Sofrası** tarayıcıda çalışan iki bağımsız oyun içerir. [Yaprak Dökümü · 174 bölüm](https://merogith.github.io/yaprakdokumu/#hikaye) · [İzleme kulübü · 24 akşam](https://merogith.github.io/yaprakdokumu/#sofra) · [Ana depo](https://github.com/merogith/yaprakdokumu) · [Yayın geçmişi](https://github.com/merogith/yaprakdokumu/actions/workflows/pages.yml)
+**Yaprak Dökümü** tarayıcıda çalışır. [Tekinlerin Sofrası](https://merogith.github.io/yaprakdokumu/#sofra) · [Hikâye](https://merogith.github.io/yaprakdokumu/#hikaye) · [İzleme kulübü](https://merogith.github.io/yaprakdokumu/#kulup) · [Ana depo](https://github.com/merogith/yaprakdokumu) · [Yayın geçmişi](https://github.com/merogith/yaprakdokumu/actions/workflows/pages.yml)
 
 ## Devralınan sürüm
 
 Git geçmişi `d210d2a` ve `52bc2d2` ile başlar. İlk masaüstü kurulumunda karakterler, kartlar, öykü, sayısal denge ve portreler korundu. 24 akşam, 24 yetişkin, 66 başlangıç bağı, 192 kart, 384 seçenek, üç final ve cihaz içi kayıt var. Yayın kaynağı GitHub Actions, geliştirme dalı `main`.
 
 ## Güncel oyun
+
+İlk açılışta Tekinlerin Sofrası görünür. 174 bölümde farklı düzen, bulmaca, iç ses ve yan olay vardır. Her bölümde iki yaprak toplanabilir. [Aile verisi](data/family.json) 59 karakter ve rolü, 46 bağı, 195 kadro kaydını, 36 portreli kişi için 108 konuşmayı ve 27 akşamın 54 kararını ve devamlarını içerir. Kişilerin sırası ve bulmaca tohumları kayıtla birlikte korunmalıdır.
 
 [Hikâyede](data/story.json) 5 sezon, 174 bölüm, 16 oynanabilir rol, 376 seçenek ve üç oyun sonu var. 28 ek yol önceki bir kararla açılır. Aile defteri her bölüme serbest erişim verir. Bu denemeler puan ve kayıtları değiştirmez. Sofradaki 24 bölüm notu da ilgili sahneyi açar. İki kampanya aynı cihazda ayrı yerel kayıtlar kullanır.
 
@@ -20,6 +22,7 @@ Kural sürümü 4. Kartları kaydırarak veya düğmeyle seçebilirsin. Komşula
 
 | Kontrol | Sonuç |
 | --- | --- |
+| Tekinler | 174 sofra ve 174 bulmaca modelde çözüldü. Tarayıcıda beş tür, sözün devamı, çift puan, portre araması, yakınlık, serbest mod ve çevrimdışı kayıt sınandı. |
 | Hikâye | 174 bölüm, 376 seçimin metni ve sonucu, koşullu yollar, sezon geçişleri, üç son, serbest oyun ve iki kaydın birbirinden bağımsızlığı tarayıcıda sınandı. |
 | İçerik ve model | Akşam başına 60 farklı halka düzeni, 128 otomatik kampanya, 24 konuşmacı ve ileride geri dönen 16 karar kontrol edildi. |
 | Kayıt | Üç final kayıttan açıldı. Sürüm 3 açılışı, itirazı, fotoğrafı ve 66 yapraklı finali yeniden oynatıldı. Geçersiz veri yedeklendi. Yedekleme engellendiğinde önceki veri korundu. |

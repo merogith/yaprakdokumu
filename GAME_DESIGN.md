@@ -1,10 +1,30 @@
-# Çarşamba Sofrası · oyun kuralları
+# Yaprak Dökümü · oyun kuralları
 
-Oyuncu, apartmanın ortak odasında her çarşamba kurulan izleme kulübünü yönetir. Altı komşunun yerlerini seçer, konuşmalarına yön verir ve 24 akşam boyunca odayı açık tutmaya çalışır. İlk hedef geceyi bitirmek, uzun vadeli hedef ise komşular arasındaki sürtüşmeleri yönetmektir.
+İlk ekranda Tekinlerin sofrasını kurarsın. Kulüp düğmesiyle apartmanın ortak odasında her çarşamba kurulan izleme kulübüne geçebilirsin. Orada altı komşunun yerlerini seçer, konuşmalarına yön verir ve 24 akşam boyunca odayı açık tutmaya çalışırsın. İki kampanyanın kayıtları ayrıdır.
+
+## Tekinlerin Sofrası
+
+Her bölümde altı konuk, iki sıra ve üç sütun vardır. Karşılıklı oturanlar aynı sütundadır. Yan yana oturanlar aynı sırada bitişiktir. Çaprazda oturanlar farklı sıra ve sütunlardadır. İlk sezonda iki ipucuyla başlarsın, dördüncü ve beşinci sezonlarda beş ipucuna kadar çıkarsın. İpucu düğmesi 720 düzen içinde eşleşen en yakın düzenlerden birine doğru takas önerir. Birden çok doğru çözüm olabilir.
+
+Masa tamamlandığında bir kişiyi dinlersin. 36 konuk için üçer özel konuşma vardır. Aynı kişiyi tekrar seçince yeni bir konuşma açılır. Aile defterinde oyuncu adına göre arama yapabilir ve geçmişini okuyabilirsin. Konuklar ve konuşmalar oyun kurgusudur. Karakterlerin mutlaka o bölümde aynı masada oldukları anlamına gelmez.
+
+**27 özel sofrada** bir söz seçersin. Bir puan hemen gelir. Hemen sonraki bölümün bulmacasını çözersen sözünün devamını görür, aynı yolda bir puan daha alırsın. Sözler defterde kalır. Yeni bölüme geçtikten sonra geçmiş bölüm yalnızca serbest modda denenebilir.
+
+### Bulmacalar
+
+| Oyun | Amaç |
+| --- | --- |
+| Masraf defteri | Seçilen kalemlerin toplamını zarfın içindeki tutara eşitle. Tutarlar oyun değerleridir. |
+| Aile albümü | Kapalı portrelerin eşlerini bul. Sezona göre üç ila beş çift vardır. |
+| Yırtık fotoğraf | Bölümün mekânını altı parçayı takas ederek tamamla. |
+| Köşkün ışıkları | Bir pencereyi ve yatay dikey komşularını birlikte değiştirerek dokuzunu da aydınlat. |
+| Hatıra sırası | Geçmiş bölümlerin olaylarını eskiden yeniye diz. |
+
+Her sofra ve her bulmaca birer yaprak kazandırır. Toplam 348 yaprak vardır. Aynı bölümde iki yaprak toplayınca ana karar o bölüm için iki puan eder. Bir yaprak ya da sıfır yaprakla karar bir puandır. Üç son arasında puan eşitliğinde, en son seçilen yol öne geçer. Ana karar, o bölümün sofra sözünden sonra değerlendirilir.
 
 ## Yaprak Dökümü hikâyesi
 
-Hikâye, sofra kampanyasından bağımsızdır. 1–38, 39–80, 81–118, 119–159 ve 160–174 aralıkları beş sezonu oluşturur. Her kart bir bölümdeki durumu ve rolünü verir. İki seçenekten birini seçersin. 28 kartta önceki bir seçimle açılabilen üçüncü yol vardır. Örneğin 91. bölümdeki aile fotoğrafı 99 ve 173. bölümlerde farklı sonuçlar doğurur. Sonraki bölüme geçmeden kararı değiştirebilirsin.
+1–38, 39–80, 81–118, 119–159 ve 160–174 aralıkları beş sezonu oluşturur. Her kart bir bölümdeki durumu ve rolünü verir. İki seçenekten birini seçersin. 28 kartta önceki bir seçimle açılabilen üçüncü yol vardır. Örneğin 91. bölümdeki aile fotoğrafı 99 ve 173. bölümlerde farklı sonuçlar doğurur. Sonraki bölüme geçmeden kararı değiştirebilirsin.
 
 Bir karar Bağ, Gerçek veya Özgürlük puanlarından birini artırır. En yüksek toplam **Bir tabak daha**, **Açık defter** veya **Ayrı anahtarlar** sonunu getirir. Eşitlikte en son tercih edilen eşit puanlı yol kazanır. Her bölümün başında dizinin kendi akışına dönülür. Alternatif sonuçlar oyun kurgusudur.
 

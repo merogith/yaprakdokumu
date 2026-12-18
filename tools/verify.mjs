@@ -1,4 +1,5 @@
 import './check_story.mjs';
+import './check_family.mjs';
 import {data,game as g} from './load.mjs';
 import assert from 'node:assert/strict';
 import {output} from './output.mjs';

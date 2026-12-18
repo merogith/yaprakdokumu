@@ -4,11 +4,12 @@ from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from check_story_ui import check_story_ui
+from check_family_ui import check_family_ui
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 parser=argparse.ArgumentParser()
 parser.add_argument('--live',action='store_true',help='GitHub Pages sürümünü yerel derlemeyle karşılaştır')
-parser.add_argument('--screenshots',action='store_true',help='docs içindeki üç görseli yeniden üret')
+parser.add_argument('--screenshots',action='store_true',help='docs içindeki mobil ve masaüstü görsellerini yeniden üret')
 args=parser.parse_args()
 waiting=threading.Event()
 release=threading.Event()
@@ -31,6 +32,9 @@ else:
  threading.Thread(target=srv.serve_forever,daemon=True).start()
  url='http://127.0.0.1:%s/yaprakdokumu/'%srv.server_port
 def monitor(page,errors):
+ # Windows'ta yoğun işlemci yükünde ilk Chromium yüklemesi gecikebilir.
+ # Yavaş bağlantı deneyi bağımsız 6500 ms sınırını korur.
+ page.set_default_navigation_timeout(30000)
  page.on('pageerror',lambda e: errors.append(str(e)))
  page.on('console',lambda msg: errors.append((msg.location['url'],msg.text)) if msg.type=='error' else None)
  page.on('response',lambda res: errors.append((res.status,res.url)) if res.status>=400 else None)
@@ -100,13 +104,13 @@ with sync_playwright() as pw:
     caches.open('merogith-yaprakdokumu-eski');
     caches.open('diger-uygulama');
    }""")
-  assert p.goto(url).status==200
+  assert p.goto(url+'#kulup').status==200
   p.wait_for_function('!!navigator.serviceWorker.controller')
   assert p.locator('.episode').count()==1,'Masanın bölüm bağı eksik'
   if width==390:installed(p)
   if width==390 and not args.live:
    try:
-    res=p.goto(url+'?yavas',timeout=6500)
+    res=p.goto(url+'?yavas#kulup',timeout=6500)
     assert waiting.is_set() and res.from_service_worker and res.status==200
     assert p.locator('.seat').count()==6
     print('Yanıtsız bağlantıda kayıtlı sürüm açıldı.')
@@ -198,7 +202,7 @@ with sync_playwright() as pw:
  p=b.new_page(viewport={'width':320,'height':640},is_mobile=True,has_touch=True)
  errors=[]
  monitor(p,errors)
- p.goto(url)
+ p.goto(url+'#kulup')
  p.wait_for_function('!!navigator.serviceWorker.controller')
  p.context.set_offline(True)
  p.set_default_timeout(4500)
@@ -237,6 +241,7 @@ with sync_playwright() as pw:
  print('24 akşam, sekiz karar, 24 kaynak bağlantısı, son ekran ve çevrimdışı yeniden yüklemeler geçti.')
  p.close()
  check_story_ui(b,url,monitor,args.live)
+ check_family_ui(b,url,monitor,args.live,args.screenshots)
  b.close()
  # Aynı profilde tarayıcı işlemini kapat ve ağı keserek yepyeni bir süreç başlat.
  with TemporaryDirectory(prefix='sofra-cold-') as profile:
@@ -246,7 +251,7 @@ with sync_playwright() as pw:
    try:
     page=ctx.pages[0]
     errors=[];monitor(page,errors)
-    res=page.goto(url,wait_until='domcontentloaded',timeout=30000 if args.live else 12000)
+    res=page.goto(url+'#kulup',wait_until='domcontentloaded')
     page.wait_for_function('!!navigator.serviceWorker.controller')
     if offline:assert res.from_service_worker
     else:

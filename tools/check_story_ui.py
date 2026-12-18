@@ -10,7 +10,7 @@ def check_story_ui(browser, url, monitor, live):
     p.set_default_timeout(30000 if live else 10000)
     errors = []
     monitor(p, errors)
-    assert p.goto(url + '#sofra').status == 200
+    assert p.goto(url + '#kulup').status == 200
     p.wait_for_function('!!navigator.serviceWorker.controller')
     p.locator('nav button').first.tap()
     p.locator('nav button').first.tap()

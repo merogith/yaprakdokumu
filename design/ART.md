@@ -1,4 +1,6 @@
-# Çarşamba Sofrası · Görsel kaynaklar
+# Yaprak Dökümü · Görsel kaynaklar
+
+[Tekinler](tekin1.webp), [yakınlar](tekin2.webp) ve [konuklar](tekin3.webp) dörder sütunlu, üçer sıralı 1448 × 1086 portre çizimleridir. [İlk altı mekân](mekan1.webp) ve [diğer altı mekân](mekan2.webp) ikişer sütun ve üçer sıradan oluşur. Oyunun yerleşik görsel üretim aracıyla çizdirilen bu sahneleri banka, hastane, adliye, aile yemeği, düğün, avlu, şantiye, kahve, cezaevi, havaalanı, sokak ve taşınma temalarıyla bölümlere bağladık. Oyuncu fotoğrafı kullanılmadı. Portre sırası [aile verisindeki](../data/family.json) `portraits` dizisinde tutulur.
 
 [Mevsimler](mevsimler.webp) 1536 × 1024 boyutunda özgün bir çizimdir. Yerleşik görsel üretim aracıyla bu oyun için oluşturuldu. İki sütun ve üç sıradaki altı sahne köşk, mektuplar, vapur, yüzükler, bavul ve Karadeniz kıyısını gösterir. Beş sezona ve oyun sonuna ait bu çizimler tek WebP dosyasından CSS ile gösterilir.
 

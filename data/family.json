@@ -1,0 +1,5818 @@
+{
+  "portraits": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    19,
+    20,
+    23,
+    38,
+    40,
+    48,
+    32,
+    35,
+    54,
+    58,
+    13,
+    14,
+    25,
+    28,
+    29,
+    21,
+    22,
+    39,
+    36,
+    57,
+    30
+  ],
+  "people": [
+    {
+      "name": "Ali Rıza Tekin",
+      "label": "Ali Rıza",
+      "actor": "Halil Ergün",
+      "bio": "Hayriye’nin eşi, beş çocuğun babası. Haksızlığa razı gelmeyip kaymakamlıktan ayrılır. İş kaybı ve köşkün satışı otoritesini sarsar. Şevket’in tutuklanmasıyla sağlığı çöker. Leyla’yı gerçeği açıklamaya ikna eder.",
+      "reading": "Adalet ve aile itibarı onun için iç içe. İlkesini korurken çocuğuna ulaşmakta zorlanır. Son yıllarda bir arada kalmak daha çok öne çıkar.",
+      "episodes": [
+        1,
+        2,
+        10,
+        14,
+        64,
+        91,
+        99,
+        160,
+        166,
+        173
+      ],
+      "motive": "Evin direği olma isteğiyle çocuklarının kendisine açılabilmesi arasında kalır.",
+      "lines": [
+        "Yemekten önce sofradaki eksikleri sayarım. Siz beni hep kusur arıyorum sanırsınız.",
+        "Çocuklarım benden bir şey sakladıklarında önce sesimi yükseltiyorum. Sonra o sesi ben de duyar gibi oluyorum.",
+        "Bir akşam ceketi çıkarıp aranıza oturayım. Babam ne der diye yarıda kestiğiniz cümleyi o zaman tamamlarsınız belki."
+      ]
+    },
+    {
+      "name": "Hayriye Tekin",
+      "label": "Hayriye",
+      "actor": "Güven Hokna",
+      "bio": "Ali Rıza’nın eşi. Leyla’dan aldığı parayı, Necla hakkında öğrendiklerini ve çocuklarla gizli temaslarını eşine açıklamak zorunda kalır. Neyyir’le hem dertleşir hem küser. Halasından miras kalır.",
+      "reading": "Darboğazları geçici uzlaşmalarla aşmaya çalışır. Korku ve kaygı, kime inanacağını değiştirir.",
+      "episodes": [
+        15,
+        22,
+        23,
+        31,
+        32,
+        80,
+        112,
+        115,
+        165,
+        171
+      ],
+      "motive": "Aileyi doyurmak için bulduğu çareler, paylaşmaktan çekindiği sırlara dönüşür.",
+      "lines": [
+        "Çarşıdan dönerken fileyi ikiye bölerim. Dolu görünür.",
+        "Biriniz para istese önce yüzüne, sonra babanızın odasına bakıyorum.",
+        "Şu mutfakta bir kere de biri bana sorsun, Hayriye sen ne istersin diye. Cevabımı düşündüm bugün."
+      ]
+    },
+    {
+      "name": "Fikret Tekin",
+      "label": "Fikret",
+      "actor": "Bennu Yıldırımlar",
+      "bio": "En büyük kız. İstanbul’dan ayrılıp Tahsin ve çocuklarıyla Adapazarı’nda yaşam kurar. Cevriye’yle çatışır, Deniz’le bağ kurar. Umut doğar. Tahsin’in ihanetiyle kendi hayatını yeniden düşünür.",
+      "reading": "Başkalarına bakmayı görev sayar. Kendini geri çekmesi bazen öfkesini anlatmanın tek yolu olur.",
+      "episodes": [
+        14,
+        35,
+        36,
+        37,
+        38,
+        45,
+        51,
+        58,
+        135,
+        152,
+        172
+      ],
+      "motive": "Herkesin emanetini tutarken kendine ait bir hayat kurmaya çalışır.",
+      "lines": [
+        "Çayı nasıl içtiğinizi biliyorum. Benimkini bilen var mı?",
+        "Bir sırrı saklayınca insan onun sahibi de oluyor galiba. Artık neresini anlatabilirim, bilmiyorum.",
+        "Gidersem birilerinin arkadan kızacağını biliyorum. Bir kere de o seslere rağmen bavulumu kapatacağım."
+      ]
+    },
+    {
+      "name": "Ferhunde Güven",
+      "label": "Ferhunde",
+      "actor": "Deniz Çakır",
+      "bio": "Şevket’le ilişkisi evliyken başlar. İlk döneminde evin bütçesi, Sedef ve aile sırları etrafında çatışmalar çıkar. Levent’le yakınlaşır, Mithat’la evlenerek köşke döner. Sonra köşkü geri verir.",
+      "reading": "Bilgiyi koz olarak tutma, dışarıda kalmaktan korkma ve statü arayışı birlikte okunabilir. 15’teki hamilelik iddiası ile 68’de öğrendiği hamilelik ayrı olaylardır.",
+      "episodes": [
+        5,
+        7,
+        11,
+        14,
+        15,
+        21,
+        25,
+        68,
+        70,
+        80,
+        118,
+        119,
+        140,
+        141,
+        171
+      ],
+      "motive": "Kendi güvenliğini kurmak ister. Kendisine kapanacağından korktuğu kapıları bazen ilk o kapatır.",
+      "lines": [
+        "Bu eve girdiğimde kaç kişinin beni süzdüğünü saydım.",
+        "Bir sofraya çağrılmayı o kadar bekledim ki artık kimin nereye oturacağını ben söylemek istiyorum.",
+        "Çantamı kapının yanına koymamı fark ettin mi? Kal dendiğinde hemen inanamıyorum da ondan."
+      ]
+    },
+    {
+      "name": "Oğuz Ayhan",
+      "label": "Oğuz",
+      "actor": "Tolga Karel",
+      "bio": "İlk bölümlerde Sansar lakabıyla anılır. Leyla’yla evlenir, Necla’yla kaçar. Ceyda ve Yaman’la bağları aileye uzanır. İşlediği cinayeti Şevket üstlenir. Ölüm haberi nihai sonuç değildir.",
+      "reading": "Birden çok kişiye farklı gerçekler sunarak zaman kazanır. Sakladığı ilişkiler ekonomik bağımlılıkla birleşir.",
+      "episodes": [
+        2,
+        19,
+        25,
+        31,
+        38,
+        42,
+        55,
+        85,
+        123,
+        136,
+        158,
+        166,
+        169
+      ],
+      "motive": "Kontrolü elinde tutmak için kurduğu ayrı hayatlar birbirine yaklaşır.",
+      "lines": [
+        "Aynı akşam iki yerde sözüm var. İkisine de yetişirim sandım.",
+        "Söz verdiğimde bir an her şey düzeliyor. İnsanı o ânın kolaylığına alıştırıyorlar.",
+        "Birisi kapıyı çalınca ilk düşündüğüm şey hangi hikâyeyi kime anlattığım oluyor."
+      ]
+    },
+    {
+      "name": "Şevket Tekin",
+      "label": "Şevket",
+      "actor": "Caner Kurtaran / Hasan Küçükçetin",
+      "bio": "Ailenin tek oğlu. Bankada çalışır, Ferhunde’yle evlenir. Kumar ve borç onu cezaevine götürür. Çıktıktan sonra inşaata yönelir. Çok sonra Leyla ve bebeği için Oğuz’un suçunu üstlenir.",
+      "reading": "Evin yükünü tek başına taşıma dürtüsüyle, sorunlarını son ana kadar saklama eğilimi yan yana gider.",
+      "episodes": [
+        2,
+        5,
+        7,
+        27,
+        53,
+        54,
+        64,
+        74,
+        90,
+        91,
+        96,
+        103,
+        137,
+        159
+      ],
+      "motive": "Aileye yetmek ve sevilmek ister. Kaybettiğini tek başına geri alma çabası borcu büyütür.",
+      "lines": [
+        "Maaş gününü benden evvel evdekiler bekliyor.",
+        "Babam aferin derse bütün haftayı çıkarıyorum. Bir kere başını çevirse sabahı bulamıyorum.",
+        "Siz uyurken kâğıtları mutfakta topluyorum. Bu gece ilk defa birini uyandırıp yardım isteyeceğim."
+      ]
+    },
+    {
+      "name": "Leyla Tekin",
+      "label": "Leyla",
+      "actor": "Gökçe Bahadır",
+      "bio": "Görkem’le motosiklet kazasına karışır. Oğuz’la nikâhı ve Necla’nın kaçışı iki kardeşi ayırır. Nazmi’yle yeni bir başlangıç arar. Sonunda Oğuz’u ihbar eder ve Ahu doğar.",
+      "reading": "Kabul görme ihtiyacı ve terk edilme korkusu kararlarını zorlaştırır. İtirafı, aile içindeki suskunluğu bozan bir dönüm noktasıdır.",
+      "episodes": [
+        3,
+        4,
+        18,
+        19,
+        28,
+        42,
+        61,
+        94,
+        100,
+        111,
+        136,
+        166,
+        167
+      ],
+      "motive": "Kendisi olarak görülmek ister. Reddedilme korkusu onu kırıldığı yere geri götürür.",
+      "lines": [
+        "Kardeşimle aynı elbiseyi giysek ilk ona yakıştı derler.",
+        "Bazen sırf dönüp bana baksınlar diye kapıyı hızlı kapatıyorum.",
+        "Birisi beni seçince kendi kararımı vermişim gibi seviniyorum. İkisi arasındaki farkı yeni yeni anlıyorum."
+      ]
+    },
+    {
+      "name": "Necla Tekin",
+      "label": "Necla",
+      "actor": "Fahriye Evcen",
+      "bio": "Üniversiteye girişi İstanbul’a taşınmayı tetikler. Cem’le nişanını bozup Oğuz’la gider. Sonra aileye döner ve Cem’le evlenir. Cem’in ölümünden sonra projelerini üstlenir. Ali Sarper’le evliliği ayrılık kararına varır.",
+      "reading": "Aile yargısından bağımsız bir hayat kurma isteği zamanla mesleki sorumluluğa dönüşür. Leyla’yla karşılaşmalarında geçmiş yeniden açılır.",
+      "episodes": [
+        1,
+        31,
+        34,
+        38,
+        42,
+        50,
+        57,
+        59,
+        84,
+        127,
+        129,
+        147,
+        170
+      ],
+      "motive": "Emeğiyle yükselmek ister. Gururu yüzünden yasını ve pişmanlığını paylaşmakta zorlanır.",
+      "lines": [
+        "Okul çantama ne koyacağımı kendim seçtim. Bu kadarını bile özlüyormuşum.",
+        "Bir tartışmadan sonra hemen çalışmaya otururum. Sayılar kimin haklı olduğunu sormuyor.",
+        "Leyla’yla bir gün iki yabancı gibi çay içebilsek. Belki o zaman birbirimize bakınca ilk o geceyi hatırlamayız."
+      ]
+    },
+    {
+      "name": "Neyyir Genç",
+      "label": "Neyyir",
+      "actor": "Bedia Ener",
+      "bio": "Sedef’in annesi, Hayriye’nin komşusu ve sırdaşı. Fikret’in Tahsin’le buluşmasına eşlik eder. Kızının Şevket’e dair sakladıklarını öğrenir. Kahveci Ahmet’le evlilik kararı alır.",
+      "reading": "Bir yanda komşuluk bağı, diğer yanda kızını koruma kaygısı vardır.",
+      "episodes": [
+        6,
+        7,
+        32,
+        36,
+        68,
+        110,
+        112
+      ],
+      "motive": "Komşusuna sadık kalırken kızının sesini duymaya çalışır.",
+      "lines": [
+        "Karşı kapının gıcırtısından kim geldi bilirim.",
+        "Hayriye derdini anlatırken benim kızın sesi koridorda kayboluyor bazen.",
+        "Bir gün çayı sadece kendim için demledim. Sonra gidip soğumadan Sedef’i çağırdım."
+      ]
+    },
+    {
+      "name": "Sedef Turan",
+      "label": "Sedef",
+      "actor": "Seda Demir",
+      "bio": "Neyyir’in kızı. Şevket’e aşkını açıklar, zor dönemlerinde sırrını tutar. Leyla’ya annesine ulaşmakta yardım eder. Milano’ya gider. Final çizgisinde Emir’le evlenir.",
+      "reading": "Yıllarca beklemesiyle kendi hayatına yön verme kararı arasında belirgin bir değişim görülür.",
+      "episodes": [
+        6,
+        7,
+        12,
+        13,
+        21,
+        68,
+        109,
+        117,
+        129
+      ],
+      "motive": "Sevdiğinin derdini dinlerken kendi hayatının sırasını beklemekten yorulur.",
+      "lines": [
+        "Onların evine bakan pencereye çiçek koydum.",
+        "Çiçeğin suyunu verip de hemen döndüğüm günler daha çok iş çıkarıyorum.",
+        "Bilet alırken içimden onun bana kal demesini bekledim. Sonra kendi adımı biletin üstünde gördüm."
+      ]
+    },
+    {
+      "name": "Ahmet Genç",
+      "label": "Ahmet",
+      "actor": "Yusuf Atala",
+      "bio": "Mahallenin kahvecisi. Neyyir’le evlilik kararı alır. Ali Rıza’nın zor döneminde onun emanetinden söz edilir.",
+      "reading": "Mahalle desteğini aile bağlarına taşıyan kişilerden biri.",
+      "episodes": [
+        112,
+        149
+      ],
+      "motive": "Dinlemeyi bilen kahveci, kendisine bırakılan emaneti korur.",
+      "lines": [
+        "Bir çay koyarım, anlatmak kolaylaşır.",
+        "Kahvede duyduğum her laf eve benimle gelmez.",
+        "Birinin emanetini saklamak için bazen dükkânı erken kapatmak gerekiyor."
+      ]
+    },
+    {
+      "name": "Ceyda Ayhan",
+      "label": "Ceyda",
+      "actor": "Başak Sayan",
+      "bio": "Yaman’ın eşi olduğu dönemde Oğuz’la gizli ilişkisi vardır. Hamileliği ve daha sonra Oğuz’la kurduğu aile Leyla’yı doğrudan etkiler. Kaan’ın annesidir.",
+      "reading": "İlişki, çocuk ve maddi güvence birbirine bağlandığında saf değiştirebilir.",
+      "episodes": [
+        20,
+        25,
+        28,
+        42,
+        123
+      ],
+      "motive": "Oğuz’la kurduğu bağla oğluna sağlamak istediği güven arasında kalır.",
+      "lines": [
+        "İki ev arasında kaç yalan taşınır bilir misin?",
+        "Telefonu çalınca adımın ekranda nasıl yazıldığını merak ediyorum.",
+        "Benim adımı istediği gibi saklasın. Çocuğumun adını açıkça söyleyecek."
+      ]
+    },
+    {
+      "name": "Nurdan Güven",
+      "label": "Nurdan",
+      "actor": "Perihan Savaş",
+      "bio": "Ferhunde’nin annesi. Mithat kızını istemeye gelir. Ferhunde gözaltındayken karakolda yanındadır.",
+      "reading": "Kamusal krizlerde kızının yanında beliren koruyucu bir figür.",
+      "episodes": [
+        118,
+        140
+      ],
+      "motive": "Kızını korumakla onun adına konuşmak arasındaki çizgiyi arar.",
+      "lines": [
+        "Ferhunde küçükken de kapıları böyle kapatırdı.",
+        "Yüzüne bakınca annesi olduğumu unutup akıl vermeye başlıyorum.",
+        "Bu kez kapıda oturup onun elini uzatmasını bekledim."
+      ]
+    },
+    {
+      "name": "Gülşen Keskin",
+      "label": "Gülşen",
+      "actor": "Eren Balkan",
+      "bio": "Ferhunde’nin yakını. Ali Rıza’yla karşılaşması bir yalanı açığa çıkarır. Evden ayrılan Ferhunde ona sığınır. Daha sonra kendi düğünü vardır.",
+      "reading": "Sır taşıyabilen ama karşılaşmalarla istemeden sır da açabilen bir dost.",
+      "episodes": [
+        13,
+        14,
+        87,
+        113
+      ],
+      "motive": "Ferhunde’ye kapısını açar. Bildiklerini saklamanın bedelini öğrenir.",
+      "lines": [
+        "Yedek çarşaf dolapta, istediğin kadar kal.",
+        "Bir kez ağzımdan kaçırdığım şey hâlâ dönüp beni buluyor.",
+        "Arkadaşımı sevmeye devam edip onun yerine susmayı bırakabilir miyim?"
+      ]
+    },
+    {
+      "name": "Cem Aydınoğlu",
+      "label": "Cem",
+      "actor": "Kıvanç Kasabalı",
+      "bio": "Necla’nın nişanlısı, ardından eşi. İlk nişan bozulur, yıllar içinde yeniden birleşirler. Aydınoğlu ailesinin beklentileri evliliklerine taşınır. Ölümünün ardından Necla işlerini devralır.",
+      "reading": "Necla’ya güvenme isteğiyle ailesinin itirazları arasında kalır.",
+      "episodes": [
+        30,
+        33,
+        34,
+        37,
+        73,
+        84,
+        85,
+        100,
+        126,
+        127,
+        129
+      ],
+      "motive": "Kendi ailesinin beklentileri ile Necla’ya duyduğu güveni uzlaştırmaya çalışır.",
+      "lines": [
+        "Bir yüzüğü cebinde taşımak kutusunda taşımaktan zor.",
+        "Annemler bir şey sorunca önce Necla’nın yüzüne bakıyorum.",
+        "Herkese bir açıklama borcum varmış gibi davranıyorum. Bizim aramızda kalan güzel bir günü kimseye anlatmayacağım."
+      ]
+    },
+    {
+      "name": "Ayşe Tekin",
+      "label": "Ayşe",
+      "actor": "Efsun Karaali / Şebnem Ceceli",
+      "bio": "Tekinlerin en küçük kızı. Evdeki gerilimin etkileri okul ve günlük yaşamına taşınır. Babasıyla kaybolması ailede paniğe yol açar.",
+      "reading": "Büyüklerin sakladığı sorunların çocuk üzerindeki etkisini görünür kılar.",
+      "episodes": [
+        1,
+        62,
+        95,
+        140,
+        162
+      ],
+      "motive": "Büyüklerin sakladığı gerilimleri küçük ayrıntılardan sezer.",
+      "lines": [
+        "Beni uyudu sanıyorlar. Tabakların sesini sayıyorum.",
+        "Ablalarım tartışınca ikisine de aynı resmi çiziyorum.",
+        "Bu evden taşınırsak boyumu ölçtüğümüz kapı da bizimle gelsin."
+      ]
+    },
+    {
+      "name": "Tahsin Başsoy",
+      "label": "Tahsin",
+      "actor": "Ahmet Saraçoğlu",
+      "bio": "Çocuklarıyla yaşayan Tahsin, Fikret’le evlenir. Bakım ihtiyacıyla başlayan birliktelik sevgiye dönüşür. Bahar’la yaşananlar evliliği sarsar.",
+      "reading": "Annesinin ve çocuklarının beklentilerini karşılama çabası, eşiyle açık konuşmayı geciktirir.",
+      "episodes": [
+        33,
+        36,
+        37,
+        49,
+        50,
+        58,
+        135,
+        146,
+        152,
+        156
+      ],
+      "motive": "Fikret’le ev kurarken çocuklarına ve annesine karşı sorumluluklarıyla yüzleşir.",
+      "lines": [
+        "Annem bir şey deyince hemen öksürürüm. Konu değişsin diye.",
+        "Çocuklar alışsın diye bekledim. Fikret’in de bu eve alışması gerektiğini unuttum.",
+        "Bazen susup herkesi idare ettiğimi sanıyorum. Sonra bir bakıyorum evin bütün sesleri artmış."
+      ]
+    },
+    {
+      "name": "Reyhan",
+      "label": "Reyhan",
+      "actor": "Gülşah Ertuğrul",
+      "bio": "Tahsin ile Bahar’ın birlikteliğine tanık olur. Daha sonra Mithat’la birlikte bir barıştırma girişiminde bulunur. Fikret’in yakın çevresindendir.",
+      "reading": "Gördüğünü anlatmakla bir ilişkiyi korumak arasında kalır.",
+      "episodes": [
+        146,
+        171
+      ]
+    },
+    {
+      "name": "Cevriye Başsoy",
+      "label": "Cevriye",
+      "actor": "Güler Ökten",
+      "bio": "Tahsin’in annesi. Fikret’in yeni evde yer edinmesine direnir. Deniz’in Fikret’e yakınlaşmasıyla ev içindeki dengesi değişir.",
+      "reading": "Evde söz sahibi kalmak ister. Hangi bilginin kimden geldiği onun için önemlidir.",
+      "episodes": [
+        45,
+        46,
+        51,
+        63,
+        112,
+        135,
+        171
+      ],
+      "motive": "Evin içindeki yerini kaybetmekten korkar. Torunlarının yeni bağlarını yakından izler.",
+      "lines": [
+        "Şekerliğin yeri kırk senedir aynı.",
+        "Deniz bir şeyi önce ona gösterince elimdekini nereye koyacağımı şaşırdım.",
+        "Bir sabah hiçbir şeye karışmasam, beni yine kahvaltıya çağırırlar mı?"
+      ]
+    },
+    {
+      "name": "Yaman Güner",
+      "label": "Yaman",
+      "actor": "Bülent Fil",
+      "bio": "Oğuz’un iş ortağı ve Ceyda’nın ilk eşi. Düğün yemeğini verir. Kredi, ihbar mektubu ve iş bağlantılarıyla Tekinlerin hayatına girer.",
+      "reading": "Maddi güç ve özel hayattaki kırılganlık aynı anda görülür.",
+      "episodes": [
+        9,
+        11,
+        20,
+        29,
+        53,
+        86,
+        123
+      ],
+      "motive": "Yemek davetini de iş ortaklığı gibi yönetmek ister.",
+      "lines": [
+        "Hesabı ödeyen kişi masadaki sessizliği de duyar.",
+        "Herkesi karşıma oturttum. Yanımda kimin durduğunu görememişim.",
+        "Teklifimi kabul edince dostum oldu sandım. Bir daha o kadar hızlı güvenmeyeceğim."
+      ]
+    },
+    {
+      "name": "Kemal Aydınoğlu",
+      "label": "Kemal",
+      "actor": "Nezih Tuncay",
+      "bio": "Cem’in babası ve Aydınoğlu şirketiyle ilişkilendirilen iş insanı. Ali Rıza, Kemal Bey’in yanında çalışmaya başlar.",
+      "reading": "Aile ile iş çevresinin kesiştiği noktalardan biri.",
+      "episodes": [
+        90
+      ],
+      "motive": "Ailenin geleceğini korumak için oğlunun hayatına karışır.",
+      "lines": [
+        "İş konuşmayalım dedim, dosyayı yine yanıma aldım.",
+        "Cem’in imzasına bakınca kendi el yazımı arıyorum.",
+        "Benden habersiz attığı ilk adımı şimdi ne çok merak ediyorum."
+      ]
+    },
+    {
+      "name": "Suzan Aydınoğlu",
+      "label": "Suzan",
+      "actor": "Selma Özkanlı",
+      "bio": "Cem’in annesi. Necla’yı oğlunun geleceği açısından tehdit sayar.",
+      "reading": "Oğlunun tercihlerini aileyi koruma bakışından değerlendirir.",
+      "episodes": [
+        73
+      ],
+      "motive": "Oğlunun huzurunu kendi ölçüleriyle korumaya çalışır.",
+      "lines": [
+        "Cem’in en sevdiği tabak hâlâ burada.",
+        "Bir gelin beklerken evimin düzeni de aynı kalsın istedim.",
+        "Birini tanımanın en güç yolu ona oğlumun gözleriyle bakmakmış."
+      ]
+    },
+    {
+      "name": "Mithat Kara",
+      "label": "Mithat",
+      "actor": "Mustafa Avkıran",
+      "bio": "Tekinlerin sattığı köşkü alır. Ferhunde’yle evlenir. Levent ve Şevket’le ilgili kuşkularıyla uğraşır. Daha sonra Reyhan’la yakınlaşır.",
+      "reading": "Ev sahibi olarak elindeki ekonomik güç, duygusal hayatta aynı güveni sağlamaz.",
+      "episodes": [
+        102,
+        106,
+        108,
+        112,
+        118,
+        119,
+        128,
+        138,
+        141,
+        171
+      ],
+      "motive": "Köşkü satın alabilir. O evde kendine bir yer bulması daha zordur.",
+      "lines": [
+        "Anahtarı verdiler. Hangi kilidin takıldığını söylemediler.",
+        "Bazen odaları dolaşıp bana ait olan bir ses arıyorum.",
+        "Kapı açıldığında yüzüme sevinçle bakan biri olsun istedim. Bunu tapuya yazmıyorlar."
+      ]
+    },
+    {
+      "name": "Nurinisa \"Nuniş\"",
+      "label": "Nurinisa",
+      "actor": "Uğur Kıvılcım",
+      "bio": "Nuniş lakabıyla listelenir. Arapça uyarlama adlarını kullanan kaynak, aynı oyuncunun rolünü Reyhan’ın büyükannesi ve Cevriye’nin arkadaşı olarak açıklar. Bu bağ ikinci bir Türkçe kaynakla doğrulanmalı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Deniz Başsoy",
+      "label": "Deniz",
+      "actor": "Beliz Aksoy / Neslihan Atagül",
+      "bio": "Tahsin’in kızı. Fikret’e önce mesafelidir. Evden kaçışı sonrasında ilişkileri düzelir. Fikret daha sonra hayal kırıklığını onunla paylaşır.",
+      "reading": "Üvey anneye direnişten sırdaşlığa ilerleyen bir bağ kurar.",
+      "episodes": [
+        49,
+        50,
+        51,
+        155
+      ],
+      "motive": "Yeni gelen birine yakınlık duymanın geçmişe ihanet olup olmadığını tartar.",
+      "lines": [
+        "Fikret’in koyduğu tabağa önce dokunmadım.",
+        "Bir gün beni savunduğunda ona teşekkür etmeden odama kaçtım.",
+        "Yanına gidip ödevimi göstereceğim. Nasıl sesleneceğimi yolda bulurum."
+      ]
+    },
+    {
+      "name": "Mehmet Başsoy",
+      "label": "Mehmet",
+      "actor": "Berk Boğaç Akgüneş",
+      "bio": "Tahsin’in çocuklarından biri. Aile bağı farklı dildeki oyuncu tanımına dayanıyor.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Caner Başsoy",
+      "label": "Caner",
+      "actor": "Mustafa Orbay Avcı",
+      "bio": "Tahsin’in oğlu. Tedavisi için İstanbul’a gelmeleri ailelerin temas kurduğu döneme rastlar.",
+      "reading": "",
+      "episodes": [
+        33
+      ]
+    },
+    {
+      "name": "Can Türe",
+      "label": "Can",
+      "actor": "Ege Aydan",
+      "bio": "Oya’nın avukat eşi. Leyla’yla gelişen yakınlığı hem Tekinleri hem kendi evliliğini etkiler.",
+      "reading": "Mesleki yardımla özel ilgiyi birbirinden ayırmakta zorlanır.",
+      "episodes": [
+        44,
+        53,
+        62,
+        65,
+        72
+      ],
+      "motive": "Görev gereği dinlediği bir hikâyeye duygularını karıştırır.",
+      "lines": [
+        "Duruşma saatini ezberledim.",
+        "Eve geç kalışımın bir açıklaması var. Oya’nın yüzüne nasıl bakacağımın yok.",
+        "Her cümleyi savunabilirim sandım. Bu akşam kendi ağzımdan çekiniyorum."
+      ]
+    },
+    {
+      "name": "Oya Türe",
+      "label": "Oya",
+      "actor": "Türkan Kılıç",
+      "bio": "Can’ın eşi. Leyla’yla Can’ın yakınlığından kuşkulanır ve Leyla’yla yüzleşir.",
+      "reading": "",
+      "episodes": [
+        53,
+        62,
+        72
+      ],
+      "motive": "Kocasının suskunluğunda kendisine anlatılmayanları arar.",
+      "lines": [
+        "Gece kapıyı anahtarla açışından anlıyorum.",
+        "Can’a soracağım soruları artık kendi kendime yanıtlıyorum.",
+        "Leyla’nın gözlerine bakacağım. Cevabı duymak benim de hakkım."
+      ]
+    },
+    {
+      "name": "Erkan Taşkın \"Katır\"",
+      "label": "Erkan",
+      "actor": "Necip Memili",
+      "bio": "Katır lakabıyla anılır. Şevket’e kat karşılığı inşaat fikrini getirir. İkilinin cezaevi bağlantısı diğer dildeki kaynakta da geçer.",
+      "reading": "",
+      "episodes": [
+        103,
+        106
+      ],
+      "motive": "Şevket’le bir çıkış arar. Her inşaat hesabında yeni bir risk vardır.",
+      "lines": [
+        "Şu boş arsada ben dört kat görüyorum.",
+        "Şevket’le aynı dar yerde aynı geniş hayali kurduk.",
+        "Temeli atınca borcun da altını doldurduk sanmıştım."
+      ]
+    },
+    {
+      "name": "Talat",
+      "label": "Talat",
+      "actor": "Ayberk Pekcan",
+      "bio": "Dışarıdaki adamları üzerinden Necla’nın işine müdahale eden cezaevi bağlantısı. Berat’ın kardeşidir.",
+      "reading": "",
+      "episodes": [
+        58,
+        71
+      ]
+    },
+    {
+      "name": "Ali Sarper",
+      "label": "Ali",
+      "actor": "Barış Bağcı",
+      "bio": "Necla’nın Cem’den sonraki eşi. İş hayatında karşılaşırlar. Yakınlaşma, aileyle anlaşmazlık ve ayrılık dönemleri izlenir.",
+      "reading": "Geçmişi kapanmamış bir ilişkiye dışarıdan giren kişi olarak sınır çizmeye çalışır.",
+      "episodes": [
+        139,
+        141,
+        147,
+        161,
+        170
+      ],
+      "motive": "Necla’yla ortak bir gelecek arar. Geçmişin evdeki yerine alışmak zorundadır.",
+      "lines": [
+        "Necla’nın masasındaki fotoğraf her sabah aynı yöne bakıyor.",
+        "Bir anısına yer açmamı istediğinde ben nereye geçeceğimi bilemedim.",
+        "Birlikte kurduğumuz evi ikimiz de farklı tarif ediyoruz. Dinlemek için vaktim hâlâ var mı?"
+      ]
+    },
+    {
+      "name": "Ufuk",
+      "label": "Ufuk",
+      "actor": "Melina Özprodomos",
+      "bio": "Kadro listesinde Ufuk olarak geçiyor. Tek başına ad, aile bağını doğrulamıyor.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Emir Şahin",
+      "label": "Emir",
+      "actor": "Engin Hepileri",
+      "bio": "Sedef’in son dönem partneri ve evlendiği kişi. Türkçe bölüm tanıtımlarında adı açık geçmediği için final bağlantısı ikincil kaynaklardan izlendi.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Görkem Ünlü",
+      "label": "Görkem",
+      "actor": "Jess Molho",
+      "bio": "Leyla’yı motosikletine alan genç. Gece dönüşü yaşlı bir yayaya çarpar.",
+      "reading": "",
+      "episodes": [
+        3,
+        4
+      ],
+      "motive": "Bir gecenin heyecanı, yere düşen bir insanın sorumluluğuyla kesilir.",
+      "lines": [
+        "Yol kısa, dedim. Gece uzun sürdü.",
+        "Aynanın içinde ışıklar küçülüyordu. O sesi hâlâ duyabiliyorum.",
+        "Bir adım geri dönmekle nelerin değişeceğini düşünmeden edemiyorum."
+      ]
+    },
+    {
+      "name": "Süreyya Kılıç",
+      "label": "Süreyya",
+      "actor": "Jeyan Mahfi Tözüm",
+      "bio": "Ali Rıza’nın ailesinin büyüttüğü ve sonradan eve gelen kadın. Taşıdığı eski fotoğrafın kime ait olduğuyla ilgili iddiası Şevket’i şaşırtır.",
+      "reading": "",
+      "episodes": [
+        10,
+        11
+      ],
+      "motive": "Geçmişe ait bir fotoğrafla kendi hikâyesine tanık arar.",
+      "lines": [
+        "Bu resmin köşesi avucumda eskidi.",
+        "Arkasına tarih atılsaydı bana inanmak daha kolay olur muydu?",
+        "Birinin bu fotoğrafı eline alıp beni de kadrajın içinde görmesini bekledim."
+      ]
+    },
+    {
+      "name": "Jülide",
+      "label": "Jülide",
+      "actor": "Nükhet Akkaya",
+      "bio": "Necla’nın kaldığı pansiyonun sahibi. Necla’nın çaresizliğinden yararlanmaya çalışır.",
+      "reading": "",
+      "episodes": [
+        50,
+        60
+      ]
+    },
+    {
+      "name": "Levent Tuncel",
+      "label": "Levent",
+      "actor": "Nihat Altınkaya",
+      "bio": "Ferhunde’nin iş çevresinden eski sevgilisi. Aslı’yla geçmişi ve Ferhunde’nin anlattıkları çatışır. İleride Mithat’la karşı karşıya gelir.",
+      "reading": "",
+      "episodes": [
+        74,
+        80,
+        83,
+        92,
+        128
+      ],
+      "motive": "İş ve eski ilişkiler arasında kurduğu dengeyi geçmişi sarsar.",
+      "lines": [
+        "Aynı ofise iki geçmiş sığmıyor.",
+        "Aslı’yla konuşurken Ferhunde’nin duyacağı kelimeleri seçiyorum.",
+        "Bir gün ikisi de bana sormadan konuşacaklar. Beni asıl korkutan bu."
+      ]
+    },
+    {
+      "name": "Aslı Okay",
+      "label": "Aslı",
+      "actor": "Burcu Günay",
+      "bio": "Levent’in eski sevgilisi. Ferhunde’yle mücadelesi ve Şevket’le görüşmeleri gerilimi tırmandırır.",
+      "reading": "",
+      "episodes": [
+        83,
+        86,
+        90,
+        94,
+        97
+      ],
+      "motive": "Geçmişinin Ferhunde tarafından anlatılmasına karşı kendi sözünü arar.",
+      "lines": [
+        "Dosyamı başkasına taşıtmam.",
+        "Levent’in adını duyar duymaz kimin sustuğuna baktım.",
+        "O masadan kalkarken ilk kez son sözü söylemeye ihtiyaç duymadım."
+      ]
+    },
+    {
+      "name": "Dr. Nazmi Duru",
+      "label": "Nazmi",
+      "actor": "Caner Cindoruk",
+      "bio": "Leyla’yla evlilik planı yapan doktor. Geçmişin ortaya çıkmasıyla ikili yeniden hesaplaşır.",
+      "reading": "",
+      "episodes": [
+        94,
+        98,
+        100,
+        104,
+        111
+      ],
+      "motive": "Leyla’yla yeni bir hayat isterken duyduklarını yargılamadan dinlemeyi öğrenir.",
+      "lines": [
+        "Hastanede beklemeyi öğrendim. Evde aynı sabrım yok.",
+        "Bir soru sormadan önce cevabı çoktan seçmiş olduğumu fark ettim.",
+        "Leyla’nın bana anlattıklarından çok sustuğum yerde yüzünün nasıl değiştiğini hatırlıyorum."
+      ]
+    },
+    {
+      "name": "Serdar Kanat",
+      "label": "Serdar",
+      "actor": "Arda Esen",
+      "bio": "İki dildeki kadro listesinde Serdar rolüyle yer alıyor. Açık bölüm tanıtımında bağı saptanamadı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Seyfi Kuyuncu",
+      "label": "Seyfi",
+      "actor": "Mehmet Güler",
+      "bio": "Oğuz’un geçmişindeki hesaplaşmayla anılır. Adamlarının intikam alacağından korkulur. Soyadı için Serhat kaydındaki yazım ayrımına bak.",
+      "reading": "",
+      "episodes": [
+        161,
+        162
+      ]
+    },
+    {
+      "name": "İsmail",
+      "label": "İsmail",
+      "actor": "Burak Davutoğlu",
+      "bio": "İsmail adı Türkçe kadro çizelgesinde geçiyor. Bölüm içindeki işlevi doğrulanamadı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Sacide Eren",
+      "label": "Sacide",
+      "actor": "Özlem Hasgül",
+      "bio": "Sacide Eren adı kadro kaydında var. Ayrıntılı biyografi için sahne kanıtı gerekli.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Konsolos Sermet Bey",
+      "label": "Sermet",
+      "actor": "Mustafa Selçuk Gürmeriç",
+      "bio": "Konsolos unvanıyla listelenir. Diğer bağlar doğrulanamadı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Seyfi'nin Eşi",
+      "label": "Seyfi’nin eşi",
+      "actor": "Ceren Erginsoy",
+      "bio": "Kadroda kişisel adı verilmemiş. Yalnızca Seyfi’nin eşi olarak kayıtlı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Selin Aydınoğlu",
+      "label": "Selin",
+      "actor": "Sedef Avcı",
+      "bio": "Selin rolünü Sedef Avcı oynar. Sedef Turan’ı oynayan Seda Demir ile karıştırılmamalı. Aydınoğlu soyadı tek başına kardeşlik kanıtı sayılmadı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Serhat Kuyuncu",
+      "label": "Serhat",
+      "actor": "Ali Sunal",
+      "bio": "Oğuz’u sıkıştırır, Leyla’ya yardım teklif eder. Türkçe kadro listesinde Kuyuncu, Kanal D’nin 165. bölüm metninde Koyuncu yazıyor.",
+      "reading": "",
+      "episodes": [
+        162,
+        163,
+        165,
+        168,
+        170
+      ],
+      "motive": "Oğuz’un peşindeyken Leyla’nın kime güveneceğini de etkilemek ister.",
+      "lines": [
+        "Bir kapı kapanırsa ötekinin önünde beklerim.",
+        "Leyla’ya yardım teklif ettim. Şartımı sormasını bekledim.",
+        "Bu hesapta kimin kimden korktuğunu anlamak, rakamları toplamaktan zor."
+      ]
+    },
+    {
+      "name": "Natali",
+      "label": "Natali",
+      "actor": "Çağrı Vila Lostuvalı",
+      "bio": "Natali adı kadro çizelgesinde yer alıyor. Hikâye ayrıntısı doğrulanamadı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Hande Tuncel",
+      "label": "Hande",
+      "actor": "Özlem İnce / Yeliz Şar",
+      "bio": "Hande Tuncel için iki oyuncu kaydı var. Levent’le soyadı ortaklığı üzerinden akrabalık varsayılmadı.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Ceyda'nın annesi",
+      "label": "Ceyda’nın annesi",
+      "actor": "Nazan Ayas",
+      "bio": "Kadroda Ceyda’nın annesi olarak anılır. Kişisel ad verilmemiş.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Davulcu",
+      "label": "Davulcu",
+      "actor": "Rana Cabbar",
+      "bio": "Davulcu rolüyle listelenir. Karakterin kişisel adı belirtilmiyor.",
+      "reading": "",
+      "episodes": []
+    },
+    {
+      "name": "Nezih",
+      "label": "Nezih",
+      "actor": "Doğrulanmadı",
+      "bio": "Nezih, Sedef’e evlenmeyi ve Amerika’ya gitmeyi teklif eder.",
+      "reading": "",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "name": "Berat",
+      "label": "Berat",
+      "actor": "Doğrulanmadı",
+      "bio": "Berat, Talat’ın kardeşidir. Oğuz’un Ferhunde’yi davadan vazgeçirmeye çalıştığı dönemde onu takip eder.",
+      "reading": "",
+      "episodes": [
+        71
+      ],
+      "motive": "Başkalarının hesabına adım adım iz sürer.",
+      "lines": [
+        "Yürüdüğü sokakları iki defa dolaştım.",
+        "Talat’ın adını bilmesi beni tanıdığı anlamına gelmiyor.",
+        "Bir gün biri ardıma takılsa ilk fark edeceğim şey adımlarının benimkilere uyması olur."
+      ]
+    },
+    {
+      "name": "Kaan",
+      "label": "Kaan",
+      "actor": "Doğrulanmadı",
+      "bio": "Kaan, Oğuz’un oğludur. Leyla’nın onunla yalnız kaldığı sırada bir dikkatsizlik yaşanır.",
+      "reading": "",
+      "episodes": [
+        112
+      ]
+    },
+    {
+      "name": "Umut",
+      "label": "Umut",
+      "actor": "Doğrulanmadı",
+      "bio": "Umut, Fikret ve Tahsin’in bebeğidir. Hastaneden eve gelişi sevinç yaratır, rahatsızlanması aileyi tekrar bir araya getirir.",
+      "reading": "",
+      "episodes": [
+        135,
+        172
+      ]
+    },
+    {
+      "name": "Bahar",
+      "label": "Bahar",
+      "actor": "Doğrulanmadı",
+      "bio": "Şarkıcı Bahar, Tahsin’le yakınlığı nedeniyle Fikret’in evliliğindeki kırılmanın merkezindedir.",
+      "reading": "",
+      "episodes": [
+        146,
+        147,
+        149,
+        152
+      ],
+      "motive": "Tahsin’le yakınlığının başka bir evdeki yankısıyla karşılaşır.",
+      "lines": [
+        "Şarkı bitince ışıklar hep aynı adama dönüyor.",
+        "İstek kâğıdının arkasına adını yazmıştı.",
+        "Bir şarkıyı sahneden söyleyince onu dinleyen herkesin hikâyesine giriyorsun."
+      ]
+    },
+    {
+      "name": "Nurten",
+      "label": "Nurten",
+      "actor": "Doğrulanmadı",
+      "bio": "Nurten, Ali Rıza’nın yeni evindeki komşusudur. Ali Rıza onun uğradığı şiddete tanık olur.",
+      "reading": "",
+      "episodes": [
+        157
+      ],
+      "motive": "Kapalı bir evde yaşadıklarını güvenebileceği birine anlatmak ister.",
+      "lines": [
+        "Merdivende bir selam duymak bile iyi geliyor.",
+        "Komşum bir şey duyduğunda yüzüme nasıl bakacak diye düşünüyordum.",
+        "Kapıyı çalacak birinin olduğunu bilmek bana kendi sesimi hatırlattı."
+      ]
+    },
+    {
+      "name": "Ahu",
+      "label": "Ahu",
+      "actor": "Doğrulanmadı",
+      "bio": "Ahu, Leyla’nın kızıdır. Doğumu Oğuz hakkında gerçeğin açıklanmasını izler.",
+      "reading": "",
+      "episodes": [
+        167
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "a": 1,
+      "b": 2,
+      "bond": "Eşler",
+      "change": "Para kararları ve çocuklardan saklanan bilgiler",
+      "episodes": [
+        22,
+        23,
+        115,
+        173
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "bond": "Baba ve kızı",
+      "change": "Sustuğu için suçlanan büyük kızın ayrılışı",
+      "episodes": [
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "bond": "Baba ve oğlu",
+      "change": "Geçim, kumar ve yeniden kavuşma",
+      "episodes": [
+        9,
+        64,
+        91,
+        160
+      ]
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "bond": "Baba ve kızı",
+      "change": "Nikâh, bağışlanma ve gerçeği anlatma",
+      "episodes": [
+        19,
+        154,
+        166
+      ]
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "bond": "Baba ve kızı",
+      "change": "Göç, aileye dönüş ve ilk ev ziyareti",
+      "episodes": [
+        1,
+        59,
+        110
+      ]
+    },
+    {
+      "a": 1,
+      "b": 16,
+      "bond": "Baba ve kızı",
+      "change": "En küçük çocuğun korunması, kaybolma korkusu",
+      "episodes": [
+        62,
+        162
+      ]
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "bond": "Kayınpeder ve gelin",
+      "change": "Ev otoritesi ve Şevket’i koruma",
+      "episodes": [
+        14,
+        87,
+        88
+      ]
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "bond": "Kayınpeder ve damat",
+      "change": "Geçmişten gelen güvensizlik",
+      "episodes": [
+        2,
+        19,
+        24,
+        162
+      ]
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "bond": "Komşular",
+      "change": "Sırdaşlık, küslük ve yeniden temas",
+      "episodes": [
+        6,
+        32,
+        112
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "bond": "Kaynana ve gelin",
+      "change": "Önce etkilenme, sonra suçlama",
+      "episodes": [
+        22,
+        32,
+        80,
+        171
+      ]
+    },
+    {
+      "a": 3,
+      "b": 17,
+      "bond": "Eşler",
+      "change": "Bakım ihtiyacı, sevgi ve güven kaybı",
+      "episodes": [
+        36,
+        37,
+        58,
+        152
+      ]
+    },
+    {
+      "a": 3,
+      "b": 19,
+      "bond": "Gelin ve kaynana",
+      "change": "Evde kimin sözü geçecek",
+      "episodes": [
+        45,
+        46,
+        63
+      ]
+    },
+    {
+      "a": 3,
+      "b": 25,
+      "bond": "Üvey anne ve çocuk",
+      "change": "Gerilimden sırdaşlığa",
+      "episodes": [
+        49,
+        50,
+        51,
+        155
+      ]
+    },
+    {
+      "a": 3,
+      "b": 56,
+      "bond": "Anne ve oğlu",
+      "change": "Bebeğin eve gelişi, sağlık kaygısı",
+      "episodes": [
+        135,
+        172
+      ]
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "bond": "Kardeşler",
+      "change": "Kaçışı engelleyememe, sonra ortak hareket",
+      "episodes": [
+        37,
+        79
+      ]
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "bond": "Eşler, ardından eski eşler",
+      "change": "Ekonomik beklenti ve intikam",
+      "episodes": [
+        7,
+        21,
+        80,
+        137
+      ]
+    },
+    {
+      "a": 4,
+      "b": 10,
+      "bond": "Şevket çevresinde rekabet",
+      "change": "Kıskançlık, tuzak ve gözetleme",
+      "episodes": [
+        20,
+        21,
+        117
+      ]
+    },
+    {
+      "a": 4,
+      "b": 13,
+      "bond": "Anne ve kızı",
+      "change": "Evlilik kararı ve gözaltı",
+      "episodes": [
+        118,
+        140
+      ]
+    },
+    {
+      "a": 4,
+      "b": 14,
+      "bond": "Arkadaşlar",
+      "change": "Sığınma ve sırların açığa çıkması",
+      "episodes": [
+        13,
+        14,
+        113
+      ]
+    },
+    {
+      "a": 4,
+      "b": 23,
+      "bond": "Eşler",
+      "change": "Köşk ve sadakatsizlik",
+      "episodes": [
+        118,
+        119,
+        138,
+        141
+      ]
+    },
+    {
+      "a": 4,
+      "b": 38,
+      "bond": "İş ve aşk",
+      "change": "Gizli yakınlık ve yüzleşme",
+      "episodes": [
+        80,
+        92,
+        128
+      ]
+    },
+    {
+      "a": 4,
+      "b": 39,
+      "bond": "Rakipler",
+      "change": "Levent ve geçmişe dair bilgi",
+      "episodes": [
+        83,
+        86,
+        96
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "bond": "Karşılıklı tehdit",
+      "change": "Gizli ilişkiyi öğrenme ve kaçırılma",
+      "episodes": [
+        25,
+        55,
+        73
+      ]
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "bond": "Evlilik ve yeniden yakınlaşma",
+      "change": "Güven, çocuk ve ihbar",
+      "episodes": [
+        19,
+        136,
+        166
+      ]
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "bond": "Gizli ilişki",
+      "change": "Kaçış ve aile krizi",
+      "episodes": [
+        31,
+        37,
+        42
+      ]
+    },
+    {
+      "a": 5,
+      "b": 12,
+      "bond": "Gizli ilişki ve evlilik",
+      "change": "Hamilelik ve geçmiş hesaplar",
+      "episodes": [
+        25,
+        28,
+        123
+      ]
+    },
+    {
+      "a": 5,
+      "b": 20,
+      "bond": "İş ortakları",
+      "change": "Kredi ve özel ilişkiler",
+      "episodes": [
+        11,
+        20,
+        123
+      ]
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "bond": "Çatışma ve suçu üstlenme",
+      "change": "Aynı cezaevinden ikinci tutukluluğa",
+      "episodes": [
+        74,
+        158,
+        159
+      ]
+    },
+    {
+      "a": 5,
+      "b": 48,
+      "bond": "Hasımlar",
+      "change": "Seyfi’den kalan hesap",
+      "episodes": [
+        162,
+        163,
+        165
+      ]
+    },
+    {
+      "a": 6,
+      "b": 10,
+      "bond": "Karşılıksız başlayan sevgi",
+      "change": "İtiraf, sır saklama ve ayrılık",
+      "episodes": [
+        12,
+        68,
+        129
+      ]
+    },
+    {
+      "a": 6,
+      "b": 30,
+      "bond": "İş ortaklığı",
+      "change": "İnşaatla yeniden başlama",
+      "episodes": [
+        103,
+        106
+      ]
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "bond": "Kız kardeşler",
+      "change": "Oğuz üzerinden kopuş ve hesaplaşma",
+      "episodes": [
+        31,
+        42,
+        61
+      ]
+    },
+    {
+      "a": 7,
+      "b": 40,
+      "bond": "Evlilik hazırlığı",
+      "change": "Geçmişin açıklanması",
+      "episodes": [
+        94,
+        100,
+        111
+      ]
+    },
+    {
+      "a": 7,
+      "b": 28,
+      "bond": "Yakınlaşma",
+      "change": "Can’ın evliliği",
+      "episodes": [
+        53,
+        62,
+        72
+      ]
+    },
+    {
+      "a": 7,
+      "b": 59,
+      "bond": "Anne ve kızı",
+      "change": "İtirafın ardından doğum",
+      "episodes": [
+        166,
+        167
+      ]
+    },
+    {
+      "a": 8,
+      "b": 15,
+      "bond": "Nişan, ayrılık, evlilik",
+      "change": "İkinci şans ve yas",
+      "episodes": [
+        34,
+        84,
+        127
+      ]
+    },
+    {
+      "a": 8,
+      "b": 32,
+      "bond": "Eşler",
+      "change": "İş, aile ve ayrılık",
+      "episodes": [
+        147,
+        161,
+        169
+      ]
+    },
+    {
+      "a": 9,
+      "b": 10,
+      "bond": "Anne ve kızı",
+      "change": "Şevket konusunda endişe",
+      "episodes": [
+        7,
+        68
+      ]
+    },
+    {
+      "a": 9,
+      "b": 11,
+      "bond": "Evlilik kararı",
+      "change": "Mahalleden aileye",
+      "episodes": [
+        112
+      ]
+    },
+    {
+      "a": 10,
+      "b": 53,
+      "bond": "Evlilik teklifi",
+      "change": "Amerika ve Şevket arasında kalma",
+      "episodes": [
+        12
+      ]
+    },
+    {
+      "a": 15,
+      "b": 22,
+      "bond": "Anne ve oğlu",
+      "change": "Suzan’ın Necla’ya itirazı",
+      "episodes": [
+        73
+      ]
+    },
+    {
+      "a": 17,
+      "b": 27,
+      "bond": "Baba ve oğlu",
+      "change": "Tedavi için İstanbul yolculuğu",
+      "episodes": [
+        33
+      ]
+    },
+    {
+      "a": 17,
+      "b": 57,
+      "bond": "Yakınlaşma",
+      "change": "Fikret’in güveninin yıkılması",
+      "episodes": [
+        146,
+        149,
+        152
+      ]
+    },
+    {
+      "a": 18,
+      "b": 23,
+      "bond": "Yakınlaşma",
+      "change": "Barıştırma girişimi",
+      "episodes": [
+        171
+      ]
+    },
+    {
+      "a": 28,
+      "b": 29,
+      "bond": "Eşler",
+      "change": "Leyla üzerinden yüzleşme",
+      "episodes": [
+        53,
+        62,
+        72
+      ]
+    },
+    {
+      "a": 31,
+      "b": 54,
+      "bond": "Kardeşler",
+      "change": "Takip ve baskı",
+      "episodes": [
+        71
+      ]
+    }
+  ],
+  "cast": [
+    [
+      "Halil Ergün",
+      "Ali Rıza Tekin",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Güven Hokna",
+      "Hayriye Tekin",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Bennu Yıldırımlar",
+      "Fikret Tekin",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Deniz Çakır",
+      "Ferhunde Güven",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Tolga Karel",
+      "Oğuz Ayhan",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Caner Kurtaran",
+      "Şevket Tekin",
+      "Ana · Ana · Ana · – · –"
+    ],
+    [
+      "Hasan Küçükçetin",
+      "Şevket Tekin",
+      "– · – · Ana · Ana · Ana"
+    ],
+    [
+      "Gökçe Bahadır",
+      "Leyla Tekin",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Fahriye Evcen",
+      "Necla Tekin",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Bedia Ener",
+      "Neyyir Genç",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Seda Demir",
+      "Sedef Turan",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Yusuf Atala",
+      "Ahmet Genç",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Başak Sayan",
+      "Ceyda Ayhan",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Perihan Savaş",
+      "Nurdan Güven",
+      "Konuk · – · Ana · Ana · Ana"
+    ],
+    [
+      "Eren Balkan",
+      "Gülşen Keskin",
+      "Ana · Ana · Ana · Ana · –"
+    ],
+    [
+      "Kıvanç Kasabalı",
+      "Cem Aydınoğlu",
+      "Ana · Ana · Ana · Ana · –"
+    ],
+    [
+      "Efsun Karaali",
+      "Ayşe Tekin",
+      "Ana · – · – · – · –"
+    ],
+    [
+      "Şebnem Ceceli",
+      "Ayşe Tekin",
+      "Ana · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Ahmet Saraçoğlu",
+      "Tahsin Başsoy",
+      "Konuk · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Gülşah Ertuğrul",
+      "Reyhan",
+      "– · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Güler Ökten",
+      "Cevriye Başsoy",
+      "Konuk · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Bülent Fil",
+      "Yaman Güner",
+      "Ana · Ana · Ana · Ana · Konuk"
+    ],
+    [
+      "Nezih Tuncay",
+      "Kemal Aydınoğlu",
+      "Ana · Ana · Ana · Ana · –"
+    ],
+    [
+      "Selma Özkanlı",
+      "Suzan Aydınoğlu",
+      "Ana · Ana · Ana · Ana · –"
+    ],
+    [
+      "Mustafa Avkıran",
+      "Mithat Kara",
+      "– · – · Ana · Ana · Ana"
+    ],
+    [
+      "Uğur Kıvılcım",
+      "Nurinisa \"Nuniş\"",
+      "– · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Beliz Aksoy",
+      "Deniz Başsoy",
+      "Konuk · – · – · – · –"
+    ],
+    [
+      "Neslihan Atagül",
+      "Deniz Başsoy",
+      "– · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Berk Boğaç Akgüneş",
+      "Mehmet Başsoy",
+      "Konuk · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Mustafa Orbay Avcı",
+      "Caner Başsoy",
+      "Konuk · Ana · Ana · Ana · Ana"
+    ],
+    [
+      "Ege Aydan",
+      "Can Türe",
+      "– · Ana · Ana · – · –"
+    ],
+    [
+      "Türkan Kılıç",
+      "Oya Türe",
+      "– · Ana · Ana · – · –"
+    ],
+    [
+      "Necip Memili",
+      "Erkan Taşkın \"Katır\"",
+      "– · Ana · Ana · – · –"
+    ],
+    [
+      "Ayberk Pekcan",
+      "Talat",
+      "– · Ana · Ana · – · –"
+    ],
+    [
+      "Barış Bağcı",
+      "Ali Sarper",
+      "– · – · – · Ana · Ana"
+    ],
+    [
+      "Melina Özprodomos",
+      "Ufuk",
+      "– · – · – · Ana · Ana"
+    ],
+    [
+      "Engin Hepileri",
+      "Emir Şahin",
+      "– · – · – · Konuk · Ana"
+    ],
+    [
+      "Jess Molho",
+      "Görkem Ünlü",
+      "Konuk · – · – · – · –"
+    ],
+    [
+      "Jeyan Mahfi Tözüm",
+      "Süreyya Kılıç",
+      "Konuk · – · – · – · –"
+    ],
+    [
+      "Nükhet Akkaya",
+      "Jülide",
+      "– · Konuk · – · – · –"
+    ],
+    [
+      "Nihat Altınkaya",
+      "Levent Tuncel",
+      "– · Konuk · Konuk · Konuk · –"
+    ],
+    [
+      "Burcu Günay",
+      "Aslı Okay",
+      "– · Konuk · Konuk · Konuk · –"
+    ],
+    [
+      "Caner Cindoruk",
+      "Dr. Nazmi Duru",
+      "– · – · Konuk · – · –"
+    ],
+    [
+      "Arda Esen",
+      "Serdar Kanat",
+      "– · – · Konuk · Konuk · –"
+    ],
+    [
+      "Mehmet Güler",
+      "Seyfi Kuyuncu",
+      "– · – · – · Konuk · –"
+    ],
+    [
+      "Burak Davutoğlu",
+      "İsmail",
+      "– · – · – · Konuk · –"
+    ],
+    [
+      "Özlem Hasgül",
+      "Sacide Eren",
+      "– · – · – · Konuk · Konuk"
+    ],
+    [
+      "Mustafa Selçuk Gürmeriç",
+      "Konsolos Sermet Bey",
+      ""
+    ],
+    [
+      "Ceren Erginsoy",
+      "Seyfi'nin Eşi",
+      "– · – · – · – · Konuk"
+    ],
+    [
+      "Sedef Avcı",
+      "Selin Aydınoğlu",
+      "Konuk · Konuk · Konuk · Konuk · –"
+    ],
+    [
+      "Ali Sunal",
+      "Serhat Kuyuncu",
+      "– · – · – · – · Konuk"
+    ],
+    [
+      "Çağrı Vila Lostuvalı",
+      "Natali",
+      "– · – · – · – · Konuk"
+    ],
+    [
+      "Özlem İnce",
+      "Hande Tuncel",
+      ""
+    ],
+    [
+      "Yeliz Şar",
+      "Hande Tuncel",
+      ""
+    ],
+    [
+      "Nazan Ayas",
+      "Ceyda'nın annesi",
+      ""
+    ],
+    [
+      "Rana Cabbar",
+      "Davulcu",
+      ""
+    ],
+    [
+      "Halil Ergün",
+      "Ali Rıza Tekin",
+      ""
+    ],
+    [
+      "Bennu Yıldırımlar",
+      "Fikret",
+      ""
+    ],
+    [
+      "Güven Hokna",
+      "Hayriye",
+      ""
+    ],
+    [
+      "Gökçe Bahadır",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Güler Ökten",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Fahriye Evcen",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Tolga Karel",
+      "Oğuz",
+      ""
+    ],
+    [
+      "Perihan Savaş",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nezih Tuncay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Seda Demir",
+      "Sedef",
+      ""
+    ],
+    [
+      "Deniz Çakır",
+      "Ferhunde",
+      ""
+    ],
+    [
+      "Hasan Küçükçetin",
+      "şevket",
+      ""
+    ],
+    [
+      "Türkan Kılıç",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Bülent Fil",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Bedia Ener",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Burcu Günay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Neslihan Atagül",
+      "Deniz",
+      ""
+    ],
+    [
+      "Mustafa Avkıran",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ege Aydan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Uğur Kıvılcım",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Caner Kurtaran",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Yusuf Atala",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Caner Cindoruk",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ahmet Saraçoğlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ayberk Pekcan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ufuk Aşar",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nihat Alptuğ Altınkaya",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Başak Sayan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Engin Hepileri",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Barış Bağcı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Tolga Futacı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Kıvanç Kasabalı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Şebnem Ceceli",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ayla Akay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Arzu Atalay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Şebnem Sürücü",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Efsun Karaali",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Güngör Varlı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Burcu Özkanca Günay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nihat Kantemir",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Necip Memili",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Mehmet Güler",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ayda Aksel",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Zafer Ergin",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Serap Aksoy",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Kerim Afşar",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Tarık Tarcan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Sevtap Parman",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Yasemin Alkaya",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Göksu Başaran",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Zerrin Tekindor",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Emir Çiçek",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Çağrı Vila Lostuvalı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Sedef Avcı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ayşen İnci",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Jess Molho",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Halil Babür",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Rana Cabbar",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Sevda Ferdağ",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ali Sunal",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Saadet Gürses",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Devrim Parscan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nedim Doğan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Yaşar Güner",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Jeyan Mahfi Tözüm",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Mete Horozoğlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Aylin Kontente",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Yeliz Şar",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Arda Esen",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Güzin Usta",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ceren Erginsoy",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nihal Menzil",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Metin Şentürk",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ece Kasapoğlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Tahsin Taşkın",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "İsmail Düvenci",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Semra Dinçer",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Cem Kurtoğlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Metin Şentürk",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Banu Fotocan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ahmet Saraçoğlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ali Anıl Kahya",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Arda Esen",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Arzu Atalay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ayberk Pekcan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ayçin Karayılan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Baran Uğurlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Barış Bağcı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Başak Sayan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Bedia Ener",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Bennu Yıldırımlar",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Bülent Fil",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Bülent Onur",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Burcu Günay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Caner Cindoruk",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Caner Kurtaran",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Deniz Çakır",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Ege Aydan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Emir Çiçek",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Engin Hepileri",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Erol Aksoy",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Fahriye Evcen",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Gökçe Bahadır",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Güler Ökten",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Güven Hokna",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Halil Ergün",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Hasan Küçükçetin",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Jess Molho",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Kanbolat Görkem Arslan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Kıvanç Kasabalı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Mete Horozoğlu",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Mustafa Avkıran",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Necip Memili",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Necla Fide",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nedim Doğan",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Neslihan Atagül",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nezih Tuncay",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nihat Altınkaya",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nihat Kantemir",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Nükhet Akkaya",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Özlem Hasgül",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Perihan Savaş",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Saltuk Kaplangı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Seda Demir",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Sedef Avcı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Selma Özkanlı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Tolga Futacı",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Tolga Karel",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Türkan Kılıç",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Uğur Kıvılcım",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Yeliz Şar",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Göksu Başaran",
+      "Belirtilmemiş",
+      ""
+    ],
+    [
+      "Necip Memili",
+      "Erkan",
+      ""
+    ],
+    [
+      "Engin Hepileri",
+      "Emir",
+      ""
+    ],
+    [
+      "Deniz Çakır",
+      "Ferhunde Tekin",
+      ""
+    ],
+    [
+      "Fahriye Evcen",
+      "Necla Tekin",
+      ""
+    ],
+    [
+      "Gökçe Bahadır",
+      "Leyla Tekin",
+      ""
+    ],
+    [
+      "Seda Demir",
+      "Sedef",
+      ""
+    ],
+    [
+      "Sedef Avcı",
+      "Selin",
+      ""
+    ]
+  ],
+  "chapters": [
+    {
+      "voice": "Valizleri açmadan hesabı kapatmam gerek. Şu defterde hangisinin hayalini çizeyim ben?",
+      "side": "Leyla’nın hazırlık kursu, Ayşe’nin okulu, evin tadilatı… Emekli ikramiyesi erirken Ali Rıza’nın yeni işinde de vicdanıyla maaşı karşı karşıya gelir.",
+      "art": 1,
+      "date": "2006-09-13",
+      "lead": 1,
+      "other": 2,
+      "event": {
+        "speaker": 2,
+        "title": "İstanbul’a taşınma",
+        "theme": "Ailenin bütçesi",
+        "line": "Şu evin damı akarsa çocukların kitapları da ıslanır. Hangisini önce halledelim?",
+        "options": [
+          {
+            "path": "B",
+            "action": "İşleri çocuklarla paylaş",
+            "result": "Şevket merdiveni tuttu, Necla kitapları kuru odaya taşıdı. İlk akşam yemeği gazete kâğıtlarının üstünde yendi.",
+            "after": "İlk yağmurda çocukların kurduğu oluk suyu bahçeye verdi. Ayşe leğenleri geri götürdü."
+          },
+          {
+            "path": "G",
+            "action": "Defteri ortaya aç",
+            "result": "Ayşe bile boya parasını gördü. Hayriye haftalardır ilk kez hesabı kafasından yapmadan uyudu.",
+            "after": "Şevket ilk maaşının hesabını aynı defterin ikinci sayfasına açtı. Kimse ondan henüz para istememişti."
+          }
+        ]
+      },
+      "guests": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        16
+      ]
+    },
+    {
+      "voice": "Bankanın kapısından oğlun diye girdim baba. Akşam eve döndüğümde evin büyüğü ben mi olacağım?",
+      "side": "Şubede Şevket’in gözü Ferhunde’ye takılır. Necla, Oğuz’a kapılırken Leyla da ailesinden habersiz bir doğum gününe gider.",
+      "art": 7,
+      "date": "2006-09-20",
+      "lead": 6,
+      "other": 1,
+      "guests": [
+        6,
+        1,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "voice": "Gazetedeki o birkaç satırı annem okursa beni tanır mı?",
+      "side": "Yaralının durumu ciddidir. Polis kapıya dayandığında Leyla’nın sakladığı gece artık evdekilerin de meselesidir.",
+      "art": 17,
+      "date": "2006-09-27",
+      "lead": 7,
+      "other": 35,
+      "guests": [
+        7,
+        35,
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "İfade kâğıdına bakıyorum da kızımın el yazısı ne zaman böyle değişti?",
+      "side": "Aynı sırada Şevket, Ferhunde’nin evli olduğunu öğrenir. Uzak durmak istemesi Ferhunde’yi vazgeçirmeye yetmez.",
+      "art": 9,
+      "date": "2006-10-05",
+      "lead": 1,
+      "other": 7,
+      "guests": [
+        1,
+        7,
+        35,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "voice": "Sırf bir akşam daha oturmak için yarını yok sayabilir miyim?",
+      "side": "Evde bütçeye katkı için Kapalıçarşı’ya el işi götürülür. Ferhunde ise baş başa yemeğin ardından Şevket’i eve çağırır.",
+      "art": 4,
+      "date": "2006-10-12",
+      "lead": 6,
+      "other": 4,
+      "event": {
+        "speaker": 4,
+        "title": "Romantik yemek",
+        "theme": "Gizlenen ilişki",
+        "line": "Çay soğudu Şevket. Bu gece benden ne duymak istiyorsun?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Yüzüğün hikâyesini sor",
+            "result": "Ferhunde fincanı bırakıp evliliğinden söz etti. Sofranın öteki ucunda ilk defa bir isim vardı.",
+            "after": "Şevket duyduğu ismi kapının önünde hatırladı. Bu defa soracağı soruyu yutmadan bekledi."
+          },
+          {
+            "path": "Y",
+            "action": "Hesabı iste, eve yalnız dön",
+            "result": "Dışarıda yağmur başladı. Şevket cebindeki anahtarı avucuna bastırdı, kapıdan girerken bahane aramadı.",
+            "after": "Sabah bankada ilk kez yan yana iki masa kadar uzak kaldılar. Ferhunde çantasını kendi sandalyesine astı."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        4,
+        35,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "voice": "İki annenin arasında bir duvar var. Keşke sesi de tutsaydı.",
+      "side": "Hayriye, oğlunu kaybetme endişesiyle eşini razı eder. Ferhunde’yle Ali Rıza ilk karşılaşmalarında bile gerilir.",
+      "art": 2,
+      "date": "2006-10-19",
+      "lead": 10,
+      "other": 6,
+      "guests": [
+        10,
+        6,
+        9,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "voice": "Yandaki evde gelinlik konuşuluyor. Ben kızımın nefesini sayıyorum.",
+      "side": "Ali Rıza nikâhı bir yanlışı düzeltme çabası sayar. Şevket ile Hayriye ise düğün yapılmasında ısrar eder.",
+      "art": 1,
+      "date": "2006-10-26",
+      "lead": 9,
+      "other": 10,
+      "guests": [
+        9,
+        10,
+        1,
+        2,
+        6,
+        3
+      ]
+    },
+    {
+      "voice": "Babamın bakışını tanırım. İlk defa nereye baktığını görmek istemiyorum.",
+      "side": "Hayriye’nin çantası çalınınca ada gezisi karakolda biter. Erken dönüşleri Ferhunde’nin kurduğu düzeni açığa çıkarır.",
+      "art": 1,
+      "date": "2006-11-02",
+      "lead": 8,
+      "other": 5,
+      "guests": [
+        8,
+        5,
+        2,
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "voice": "Babam en güzel kravatını takmış. Ben cebimde evin hesabıyla geldim.",
+      "side": "Ferhunde önce Hayriye ile Şevket’in aklına girer. Babasını ikna etmek Şevket’e kalırken Ali Rıza yalnızca oğluyla vakit geçireceğini sanır.",
+      "art": 10,
+      "date": "2006-11-09",
+      "lead": 6,
+      "other": 4,
+      "event": {
+        "speaker": 1,
+        "title": "Baba oğul yemeği",
+        "theme": "Köşkün geleceği",
+        "line": "Bunca zamandır oğlumla baş başa bir yemek bekledim. Senin aklın nerede?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Babana eski günleri sor",
+            "result": "Ali Rıza bahçedeki dutu anlattı. Şevket borç hesabını cebinde tuttu, tatlıyı paylaştılar.",
+            "after": "Şevket kahvaltıya dut reçeli getirdi. Babası kavanozun altındaki masraf pusulasını kendi açtı."
+          },
+          {
+            "path": "G",
+            "action": "Paraya neden sıkıştığını anlat",
+            "result": "Masada iki çatal birden sustu. Babası rakamı bir daha söylemesini istedi.",
+            "after": "Ali Rıza rakamları ezberlemişti. Sabah itirazını ederken oğlunun borcunu da masadan kaldırmadı."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        4,
+        1,
+        20,
+        2,
+        5
+      ]
+    },
+    {
+      "voice": "O kapının pervazında beş çocuğun boyu işaretli. Bunu hangi müteahhit ölçebilir?",
+      "side": "Ali Rıza’nın ailesinin büyüttüğü Süreyya yıllar sonra yalnız kalıp köşke döner. Aile onu içeri alırken çantasındaki sırrı henüz bilmez.",
+      "art": 10,
+      "date": "2006-11-16",
+      "lead": 1,
+      "other": 2,
+      "event": {
+        "speaker": 6,
+        "title": "Sabah kahvaltısı",
+        "theme": "Mülkiyet ve otorite",
+        "line": "Baba, evin bir hatırası var da bizim yarınımız yok mu?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Bahçeyi hep birlikte onar",
+            "result": "Hayriye çekmeceden eski iş gömleklerini çıkardı. Ustanın geleceği günü aile takvimine yazdılar.",
+            "after": "Bahçeyi toplarken eski bir aile fotoğrafı çıktı. Şevket cebindeki fotoğrafa bakıp sustu."
+          },
+          {
+            "path": "Y",
+            "action": "Şevket’e başka ev arama payı ver",
+            "result": "Şevket ilanları işaretledi. Ayrı bir kapının masrafını ilk kez kendi maaşıyla ölçtü.",
+            "after": "Oğlunun ayırdığı ilanları Hayriye ütü masasının altında buldu. Kirasını karşılayabilecekleri bir evi işaretledi."
+          }
+        ]
+      },
+      "guests": [
+        1,
+        2,
+        6,
+        36,
+        3,
+        4
+      ]
+    },
+    {
+      "voice": "Babama soramadığım bir soru, müdürüme atamadığım bir imza. İkisi de aynı cebimde.",
+      "side": "Oğuz’la Yaman’ın istediği kredi usule aykırıdır. Şevket önce tavrını koyar, sonra Ferhunde işin içine girer.",
+      "art": 7,
+      "date": "2006-11-23",
+      "lead": 6,
+      "other": 5,
+      "event": {
+        "speaker": 36,
+        "title": "Eski fotoğraf",
+        "theme": "Aile sırrı",
+        "line": "Fotoğrafı sana gösterdim. Onu bu akşam kimin önüne koyacaksın?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Önce babandan dinle",
+            "result": "Şevket fotoğrafı ters çevirdi, babasının yüzüne baktı. Bir iddiayı hüküm gibi taşımaktan kurtuldu.",
+            "after": "Babası anlatırken Şevket resmin kenarına bir tarih düştü. Süreyya’nın iddiası artık ona tek başına yük değildi."
+          },
+          {
+            "path": "B",
+            "action": "Anneni de yanına çağır",
+            "result": "Hayriye iki adamın arasına bir sandalye çekti. Geceyi tek başına geçirecek kimse kalmadı.",
+            "after": "Hayriye fotoğrafı saklamadı. Sabah masaya koydu, arkasına kendi hatırladıklarını yazdı."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        5,
+        36,
+        1,
+        4,
+        20
+      ]
+    },
+    {
+      "voice": "Nezih’in sorusuna evet dedim. Oysa içimdeki cevabı başka biri bekliyor.",
+      "side": "Nezih’le Amerika ihtimali gündemdedir. Tam söz kesileceği gün evlilik kavgasının büyüdüğünü öğrenmek Sedef’in suskunluğunu bozar.",
+      "art": 3,
+      "date": "2006-11-30",
+      "lead": 10,
+      "other": 6,
+      "guests": [
+        10,
+        6,
+        36,
+        1,
+        4,
+        9
+      ]
+    },
+    {
+      "voice": "Evdeki bir yalanı buldum da kızımın doğduğu günü nasıl unuttum?",
+      "side": "Fikret’in unutulan doğum gününü eski nişanlısının gönderdiği çiçek ele verir. Çiçekleri teslim alan kişi Ferhunde’dir.",
+      "art": 2,
+      "date": "2006-12-07",
+      "lead": 1,
+      "other": 4,
+      "guests": [
+        1,
+        4,
+        10,
+        14,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "Bir pastayı kesemedik. Şimdi iki ev arasında ben bölünüyorum.",
+      "side": "Ali Rıza oğlundan evliliğinin sorumluluğunu almasını ister. Barışmaya giden Şevket geri çevrilir. Ferhunde kayınpederinin gelmesini bekler.",
+      "art": 10,
+      "date": "2006-12-14",
+      "lead": 6,
+      "other": 4,
+      "event": {
+        "speaker": 3,
+        "title": "Doğum günü",
+        "theme": "Aşağılama ve dayanışma",
+        "line": "Benim doğum günüm. Şu masada bir kere de kimseyi barıştırmasam?",
+        "options": [
+          {
+            "path": "Y",
+            "action": "Fikret’i yürüyüşe çıkar",
+            "result": "Mumlar masada kaldı. Fikret ilk dileğini vapur düdüğünün altında kendine sakladı.",
+            "after": "Fikret vapur biletini kitabına ayraç yaptı. Şevket odasına girerken bu kez kapıyı çaldı."
+          },
+          {
+            "path": "B",
+            "action": "Bir dilimi Ferhunde’ye ayır",
+            "result": "Gülşen’in kapısına küçük bir kutu gitti. Ferhunde çatalı eline aldı, uzun süre pastaya dokunmadı.",
+            "after": "Boş pasta kutusu geri geldi. İçinde Ferhunde’nin tek satırlık bir teşekkür notu vardı."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        4,
+        3,
+        1,
+        14,
+        2
+      ]
+    },
+    {
+      "voice": "Kapı açılınca önce gelinime mi sarılacağım, yoksa bir haber mi soracağım?",
+      "side": "Şevket’in şüphelerini Fikret bile yatıştıramaz. Gülşen’in evindeki gizli buluşma yüzünden yeni bir hesaplaşma başlar.",
+      "art": 17,
+      "date": "2006-12-21",
+      "lead": 2,
+      "other": 4,
+      "guests": [
+        2,
+        4,
+        1,
+        3,
+        6,
+        14
+      ]
+    },
+    {
+      "voice": "Bir kapının arkasında duyduklarımı yıllardır sakladıklarına mı sayacağım?",
+      "side": "Gülşen’in evindeki karşılaşma, geçmişi kimin anlatacağı sorusunu doğurur. Hayriye’yle Ali Rıza’nın arası da açılır.",
+      "art": 2,
+      "date": "2006-12-28",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        1,
+        2,
+        14,
+        3
+      ]
+    },
+    {
+      "voice": "Herkes o kapıdan girsin istiyorum. Babamın ayak sesini duyunca da saklanacak yer arıyorum.",
+      "side": "Leyla, Oğuz’la hesabı kendi başına kapatmak isterken hastaneye düşer. Haberi alan Ali Rıza doğruca kızına koşar.",
+      "art": 8,
+      "date": "2007-01-04",
+      "lead": 7,
+      "other": 3,
+      "guests": [
+        7,
+        3,
+        1,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "voice": "Babamın tansiyonunu soran çok. Leyla’ya ne söyleyeceğimizi soran yok.",
+      "side": "Ferhunde de kendini sorumlu hisseder. Oğuz’u sıkıştırmak için kapısına gidip bildiklerini koz olarak kullanır.",
+      "art": 17,
+      "date": "2007-01-11",
+      "lead": 3,
+      "other": 7,
+      "guests": [
+        3,
+        7,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "Nikâh defterine attığı imza, bizim kapıdaki adını silmez ki.",
+      "side": "Leyla evden böyle ayrılmanın üzüntüsünü taşır. Ferhunde ise evlilik üzerinden Oğuz’dan para almaya devam eder.",
+      "art": 11,
+      "date": "2007-01-18",
+      "lead": 1,
+      "other": 7,
+      "guests": [
+        1,
+        7,
+        4,
+        5,
+        3,
+        6
+      ]
+    },
+    {
+      "voice": "Beni gelin diye oturttukları sandalyeden niye kalkıp gitmek istiyorum?",
+      "side": "Şevket kardeşine arka çıkmak ister. Onun Sedef’le yakınlığını izleyen Ferhunde iki kişilik bir tuzak hazırlamaya başlar.",
+      "art": 11,
+      "date": "2007-01-25",
+      "lead": 7,
+      "other": 12,
+      "event": {
+        "speaker": 7,
+        "title": "Düğün yemeği",
+        "theme": "Gizli ilişkiler",
+        "line": "Ceyda gözünü benden ayırmıyor. Bu sofrada yanımda oturur musun?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Leyla’nın sandalyesine yaklaş",
+            "result": "Şevket yer değiştirince Leyla’nın omuzları indi. Ferhunde, Sedef’e çevirdiği bakışını geri çekmedi.",
+            "after": "Leyla ertesi sabah ağabeyinin gömleğini ütüledi. Bir kelime etmeden dün akşamın yerini hatırlattı."
+          },
+          {
+            "path": "G",
+            "action": "Ceyda’nın sözünü tamamlamasını bekle",
+            "result": "Ceyda ilk defa sözünün kesilmediğini gördü. Leyla o akşam eve birkaç soruyla döndü.",
+            "after": "Leyla, Ceyda’ya sormak istediği soruyu bir kâğıda yazdı. Oğuz’un cevabını onun yerine koymadı."
+          }
+        ]
+      },
+      "guests": [
+        7,
+        12,
+        20,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "voice": "Bana kız deseler teyzeler, abla deseler çocuklar geliyor. Bir kere de Sedef diye dinlesinler.",
+      "side": "Kahvede İhsan Bey’e Neyyir’le evlilik fikri açılır. Hayriye damat adayını kahveci sanınca söylenti bambaşka bir hâl alır.",
+      "art": 7,
+      "date": "2007-02-01",
+      "lead": 10,
+      "other": 4,
+      "guests": [
+        10,
+        4,
+        2,
+        6,
+        9,
+        1
+      ]
+    },
+    {
+      "voice": "Yıllardır aynı paltodan çıkan adamı ilk defa bir yabancı gibi izliyorum.",
+      "side": "Leyla, Oğuz’a karşı mesafesini Paris balayı haberini alınca gevşetir. Dönüşte alıştığı konfor evdeki beklentilerini de değiştirir.",
+      "art": 3,
+      "date": "2007-02-08",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        1,
+        4,
+        5,
+        7,
+        12
+      ]
+    },
+    {
+      "voice": "Bu parayı ben aldım. Utancı niye kızım taşısın?",
+      "side": "Ferhunde’yle Oğuz birbirlerine karşı hamle hazırlığındadır. Aralarındaki pazarlığın etkisi Tekinlerin evine kadar uzanır.",
+      "art": 2,
+      "date": "2007-02-15",
+      "lead": 2,
+      "other": 7,
+      "event": {
+        "speaker": 7,
+        "title": "Elden para",
+        "theme": "Yardım ve gurur",
+        "line": "Anne, parayı sen tut. Babam sorarsa ne diyeceğiz?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Zarfın üzerine Leyla yaz",
+            "result": "Ali Rıza zarfı bulunca kime soracağını bildi. Hayriye kızını konuşmanın dışında bırakmadı.",
+            "after": "Leyla aldığı ilk karşılıkla annesine yeni bir zarf verdi. Bu kez içinde yazılı bir hesap da vardı."
+          },
+          {
+            "path": "B",
+            "action": "Yardımı ortak erzağa çevir",
+            "result": "Leyla’yla Hayriye iki fileyle döndüler. Akşam çorbasının kimin parasıyla kaynadığı aralarında kaldı.",
+            "after": "Erzak dolabına bir liste asıldı. Evin eksiğini ilk defa bir tek Hayriye düşünmedi."
+          }
+        ]
+      },
+      "guests": [
+        2,
+        7,
+        1,
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "voice": "Damat diye elimi uzatsam kızımın bunca gözyaşını nereye koyarım?",
+      "side": "Yaman’ın partisinde herkes Leyla’yı konuşurken Ferhunde, Oğuz’la Ceyda’nın sakladığı ilişkiyi keşfeder.",
+      "art": 10,
+      "date": "2007-02-22",
+      "lead": 1,
+      "other": 5,
+      "guests": [
+        1,
+        5,
+        4,
+        7,
+        12,
+        20
+      ]
+    },
+    {
+      "voice": "Şu adres oturduğum evden kıymetli oldu. Peki onu bilmenin borcunu kime ödeyeceğim?",
+      "side": "Şevket eski borcu yeni bir borçla kapatmaya çalışır. Ferhunde’nin altın gününde yaşananlar Fikret’in de sabrını tüketir.",
+      "art": 17,
+      "date": "2007-03-01",
+      "lead": 4,
+      "other": 12,
+      "guests": [
+        4,
+        12,
+        3,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "voice": "O altınlar yarın bulunsa bu akşam üstüme yapışan sözler nereye gidecek?",
+      "side": "Şevket artık babasından yardım ister. Ali Rıza kendi çocukluğunun geçtiği evi elden çıkarmayı göze alır. Fikret’e yönelen suçlamanın henüz kanıtı yoktur.",
+      "art": 4,
+      "date": "2007-03-08",
+      "lead": 3,
+      "other": 4,
+      "event": {
+        "speaker": 3,
+        "title": "Kayıp altın",
+        "theme": "Suçlama",
+        "line": "Altını bulamadı diye neden benim çekmecemi açıyor?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Son görüldüğü saati sor",
+            "result": "Konuşma birden saatlere ve odalara döndü. Ferhunde’nin şüphesi masada kanıt yerine geçmedi.",
+            "after": "Fikret masadaki saat çizelgesini katlayıp aldı. Suçlamaya cevap vermek için odasını açması gerekmedi."
+          },
+          {
+            "path": "Y",
+            "action": "Fikret’in odasını kapat",
+            "result": "Anahtar Fikret’in cebinde kaldı. Öfkesi dinene kadar kapıyı kimse çalmadı.",
+            "after": "Kapının önünde anahtar yerine bir fincan vardı. Fikret soğumadan aldı."
+          }
+        ]
+      },
+      "guests": [
+        3,
+        4,
+        1,
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "voice": "Benim borcum yüzünden Ayşe’nin odasını da mı satacağız?",
+      "side": "Ferhunde istediğini öfkeyle elde edemeyince yol değiştirir. Çiftlikte Yaman’ın Leyla ve Oğuz’a verdiği haber de sevinçle karşılanmaz.",
+      "art": 1,
+      "date": "2007-03-15",
+      "lead": 6,
+      "other": 1,
+      "guests": [
+        6,
+        1,
+        4,
+        5,
+        7,
+        20
+      ]
+    },
+    {
+      "voice": "Haberi ben de herkesle beraber alkışladım. Parmaklarım hâlâ buz gibi.",
+      "side": "Reklam kampanyasının tanıtımında Sedef ilgi odağıdır. Ferhunde kıskançlığını saklamaya çalışırken Yaman’a beklenmedik bir telefon gelir.",
+      "art": 8,
+      "date": "2007-03-22",
+      "lead": 7,
+      "other": 5,
+      "guests": [
+        7,
+        5,
+        12,
+        4,
+        10,
+        20
+      ]
+    },
+    {
+      "voice": "Beni ele veren mektubu ararken her tanıdığımın el yazısına düşman oldum.",
+      "side": "Fikret hem Leyla’nın hem de kendisinin güvenini yitirmiş hisseder. Evde Cem’in ailesini ağırlamanın hazırlıkları başlar.",
+      "art": 2,
+      "date": "2007-03-29",
+      "lead": 5,
+      "other": 20,
+      "guests": [
+        5,
+        20,
+        3,
+        7,
+        15,
+        1
+      ]
+    },
+    {
+      "voice": "Sırf bize oturmaya gelecek olsalar insan o kadar erken arar mı?",
+      "side": "Oğuz, Cem’le Necla’nın yakınlaşmasına dayanamaz. Ziyaretin sevinci Hayriye için aynı gece yerini başka bir kaygıya bırakır.",
+      "art": 10,
+      "date": "2007-04-05",
+      "lead": 2,
+      "other": 8,
+      "guests": [
+        2,
+        8,
+        15,
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "voice": "Bir kardeşime söz versem ötekine yalan olacak. Ben hangisinin ablasıyım?",
+      "side": "Ferhunde öğrendiği sırrı saklar. Hayriye’nin dikkatini başka yöne çekmek için olanlardan Sedef’i sorumlu gösterir.",
+      "art": 2,
+      "date": "2007-04-12",
+      "lead": 3,
+      "other": 8,
+      "guests": [
+        3,
+        8,
+        2,
+        4,
+        5,
+        10
+      ]
+    },
+    {
+      "voice": "Neyyir’in kapısını yıllardır çalmadan açarım. Şimdi yumruğum havada kaldı.",
+      "side": "Nişan gününü belirlemek evdeki çekişmeyi dindirmez. Necla, Leyla’yı kıskandıracak fırsatları kollamaya devam eder.",
+      "art": 1,
+      "date": "2007-04-26",
+      "lead": 2,
+      "other": 9,
+      "event": {
+        "speaker": 9,
+        "title": "Komşu kavgası",
+        "theme": "Dedikodu ve sadakat",
+        "line": "Bunca yıllık komşuluğun hatırına bir de benden dinler misin?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Neyyir’e baştan anlattır",
+            "result": "Hayriye, Ferhunde’nin sözünün nerede bittiğini kendi korkusunun nerede başladığını ayırt etti.",
+            "after": "İki komşu duydukları sözleri karşılaştırdı. Kimin neyi bizzat gördüğünü en son Sedef sordu."
+          },
+          {
+            "path": "B",
+            "action": "Sedef’i de kahvaltıya çağır",
+            "result": "Sedef, annesiyle yan yana çayı demledi. Ekmek almaya iki komşu birlikte çıktı.",
+            "after": "Sabah ekmeğinin yarısı yine karşı kapıya gitti. Neyyir tabağı boş göndermedi."
+          }
+        ]
+      },
+      "guests": [
+        2,
+        9,
+        4,
+        10,
+        7,
+        8
+      ]
+    },
+    {
+      "voice": "Herkes elime bakıyor. Ben kapıya bakıyorum.",
+      "side": "Caner’in yakın zamanda annesini kaybetmesi Fikret’i etkiler. Necla’nın nişanına duyduğu pişmanlığı ise Oğuz’un ısrarı besler.",
+      "art": 11,
+      "date": "2007-05-03",
+      "lead": 8,
+      "other": 15,
+      "guests": [
+        8,
+        15,
+        17,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "Cem’in avucunda şu küçücük halka, benim elimde koca bir boşluk.",
+      "side": "Ferhunde yeni bir şantaj fırsatı bulur. Olup biteni anlayan Fikret de bu evde kendine başka bir çıkış yolu arar.",
+      "art": 4,
+      "date": "2007-05-10",
+      "lead": 8,
+      "other": 15,
+      "guests": [
+        8,
+        15,
+        3,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "voice": "Valizde kardeşimin kazağı var. Bizim evden götürdüğü tek şey o olsa keşke.",
+      "side": "Oğuz planını değiştirir. Fikret’in babasını yaklaşan tehlikeye karşı uyarmasıysa evdeki gerilimi büyütür.",
+      "art": 5,
+      "date": "2007-05-17",
+      "lead": 7,
+      "other": 8,
+      "guests": [
+        7,
+        8,
+        3,
+        5,
+        1,
+        4
+      ]
+    },
+    {
+      "voice": "Çocuklara nasıl bakacağımı sordunuz. Biriniz de benim nasıl yaşamak istediğimi sorar mı?",
+      "side": "İstanbul’da Leyla, Oğuz’un peşine düşer. Cem de Necla’nın yalanını fark ederek onu izlemeye karar verir.",
+      "art": 10,
+      "date": "2007-05-24",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        9,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "voice": "Bohçayı kucağıma tutuşturduklarından beri kendi eşyamı hangi çantaya koydum bilmiyorum.",
+      "side": "Necla ile Oğuz havaalanına giderken Fikret bildiği hâlde sustuğu için suçlanır. Tanıtımda Fikret’in nikâhı bu bölümdedir.",
+      "art": 11,
+      "date": "2007-06-05",
+      "lead": 3,
+      "other": 1,
+      "event": {
+        "speaker": 3,
+        "title": "Nişan bohçası",
+        "theme": "Görünen ve saklanan",
+        "line": "Bohçayı açmadan beni dinleyin. Biriniz olsun sözümü kesmeyin.",
+        "options": [
+          {
+            "path": "G",
+            "action": "Fikret’in bildiğini sırayla yaz",
+            "result": "Ali Rıza kalemi eline alınca evde ilk defa tek bir ses duyuldu. Fikret bilmediği yere çizgi çekti.",
+            "after": "Babasının elinde o kâğıdı gören Fikret ilk kez kendisini savunmadan evden çıkabildi."
+          },
+          {
+            "path": "B",
+            "action": "Bohçayı kaldır, Leyla’ya git",
+            "result": "Hayriye’nin kolunda bohçanın kırmızı ipinin izi kaldı. Kızının yatağının ucuna oturdu.",
+            "after": "Leyla sabah olunca annesinin bileğindeki kırmızı izi fark etti. Çözülmemiş bohçayı birlikte kaldırdılar."
+          }
+        ]
+      },
+      "guests": [
+        3,
+        1,
+        2,
+        8,
+        7,
+        5
+      ]
+    },
+    {
+      "voice": "Tek tek odaları dolaştım. Ben bunca yıl gidecekleri yere mi bakmışım, yüzlerine mi?",
+      "side": "Bir kızının ardından koşmak diğerinin acısını hafifletmez. Ali Rıza, bir gün geri dönmek isterlerse ellerini tutabilecek gücü arar.",
+      "art": 18,
+      "date": "2007-06-20",
+      "lead": 1,
+      "other": 3,
+      "guests": [
+        1,
+        3,
+        7,
+        8,
+        5,
+        20
+      ]
+    },
+    {
+      "voice": "Beklerken çocuklara ne diyeceğimi on defa değiştirdim. Ona ne diyeceğim hâlâ aklımda yok.",
+      "side": "Köşkte Ferhunde bile Ali Rıza’nın kızını durduracağını umar. İstanbul’da bir oda boşalırken Fikret için Adapazarı’nda gündelik hayat başlar.",
+      "art": 5,
+      "date": "2007-09-05",
+      "lead": 17,
+      "other": 3,
+      "guests": [
+        17,
+        3,
+        1,
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "voice": "Oğuz’a söylediğim her kelimenin Leyla’ya da değdiğini çok geç anladım.",
+      "side": "Ali Rıza’nın öfkesi Ferhunde’yi ürkütür. Leyla intikamı düşünürken Fikret yeni evinde de beklediği huzuru bulamaz.",
+      "art": 12,
+      "date": "2007-09-12",
+      "lead": 1,
+      "other": 7,
+      "guests": [
+        1,
+        7,
+        3,
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "voice": "Kapı çalınca sevindim. Sonra babam hangi odayı görecek diye telaşlandım.",
+      "side": "İstanbul’da Necla koparmak istemediği son bağ olarak Ferhunde’ye telefon numarasını verir. Leyla o bağın izini sürer.",
+      "art": 12,
+      "date": "2007-09-19",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        1,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "voice": "Ablamın ağzından çıkacak tek bir isim bütün bu evi üzerime yıkabilir.",
+      "side": "Oğuz buluşmanın arkasında Ferhunde’nin olduğunu düşünür. Ona karşı hazırladığı oyun Şevket’in evliliğini de hedef alır.",
+      "art": 10,
+      "date": "2007-09-26",
+      "lead": 8,
+      "other": 7,
+      "guests": [
+        8,
+        7,
+        12,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "Çay biterse kalkarlar diye demliği ocaktan indiremiyorum.",
+      "side": "Leyla boşanacağı günü bekler. Ferhunde onun yanında yerini alırken Necla’nın evden ayrılmasının bedeli ağırlaşır.",
+      "art": 12,
+      "date": "2007-10-03",
+      "lead": 3,
+      "other": 10,
+      "guests": [
+        3,
+        10,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "voice": "Bu geceyi geçirecek bir yer istiyorum. Yarın soracakları sorulara yarın cevap veririm.",
+      "side": "Leyla’nın durumu kötüleştikçe Ali Rıza’ya avukat Can destek olur. Adapazarı’nda Fikret’in evinde geçici bir sükûnet vardır.",
+      "art": 18,
+      "date": "2007-10-10",
+      "lead": 8,
+      "other": 12,
+      "guests": [
+        8,
+        12,
+        28,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "O kadar çok kapı açıp kapadım ki yüzünü gerçekten gördüm mü diye korkuyorum.",
+      "side": "Şevket üzerindeki maddi baskıyı artık saklayamaz. Kızının eşiğe gelişiyle uğraşan Hayriye oğlunun bankada aştığı sınırdan habersizdir.",
+      "art": 1,
+      "date": "2007-10-17",
+      "lead": 2,
+      "other": 8,
+      "guests": [
+        2,
+        8,
+        19,
+        6,
+        3,
+        17
+      ]
+    },
+    {
+      "voice": "Şu borsa kâğıdının ucunu çeksem karşıma babamın yüzü çıkacak.",
+      "side": "Ceyda’yla Necla arasında kalan Oğuz’un Necla’ya nasıl davrandığını Ali Rıza görür. Uzaktan izlemek artık ona yetmez.",
+      "art": 17,
+      "date": "2007-10-24",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        19,
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "voice": "Çocukların yarın ne giyeceğini biliyorum da kendim sabah nerede uyanacağım bilmiyorum.",
+      "side": "Ali Rıza evin geçimiyle uğraşırken Leyla da isyan eder. Vaktiyle sevdiği pembe manto artık ona yük gibi gelir.",
+      "art": 3,
+      "date": "2007-10-31",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        1,
+        7,
+        19,
+        4
+      ]
+    },
+    {
+      "voice": "Adresi anneme versem beni mi bulur, benden geriye kalanı mı?",
+      "side": "İmzasız mektup Ferhunde’yi meraka düşürür. Fikret ise Deniz konusunda Tahsin’le konuşurken sonuçlarını göze alarak sesini yükseltir.",
+      "art": 2,
+      "date": "2007-11-07",
+      "lead": 8,
+      "other": 5,
+      "guests": [
+        8,
+        5,
+        3,
+        4,
+        12,
+        17
+      ]
+    },
+    {
+      "voice": "O adamdan ayrıldığını bilmek uyumama yetmiyor. Kızım bu gece nerede uyuyor?",
+      "side": "Tahsin’le Fikret ilk yolculuklarında bir çınarın gölgesinde soluklanır. Önlerinde Fikret’in baba evine eşiyle dönme sınavı vardır.",
+      "art": 17,
+      "date": "2007-11-14",
+      "lead": 1,
+      "other": 2,
+      "guests": [
+        1,
+        2,
+        17,
+        25,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "Kızımın kaçtığı ev, dün bir kadına yuva diye söz verdiğim yer.",
+      "side": "Deniz’in dönüşü de en az gidişi kadar olaylı geçer. Tahsin ile Fikret’in çocuğa karşı tutumları giderek ayrışır.",
+      "art": 5,
+      "date": "2007-11-21",
+      "lead": 17,
+      "other": 3,
+      "guests": [
+        17,
+        3,
+        25,
+        19,
+        1,
+        4
+      ]
+    },
+    {
+      "voice": "Bir ev tutarsam babamı her akşam kandırmam gerekmez. Peki ya sabahları?",
+      "side": "Gazetede çıkan bir haber Ferhunde’nin taşınma sevincini kursağında bırakır. Kavgadan sonra Şevket’e bir oyun hazırlamaya başlar.",
+      "art": 18,
+      "date": "2007-11-28",
+      "lead": 6,
+      "other": 1,
+      "guests": [
+        6,
+        1,
+        19,
+        25,
+        4,
+        3
+      ]
+    },
+    {
+      "voice": "Herkes salonda alkışlıyor. Bir tek ben kimin kimi kandırdığını sayıyorum.",
+      "side": "Kutlama için baba evine gelen Fikret ve Tahsin kendi evlerinde ayrı yatarken burada ilk kez aynı odayı paylaşır.",
+      "art": 11,
+      "date": "2007-12-05",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        3,
+        17,
+        19,
+        25
+      ]
+    },
+    {
+      "voice": "Bankada sıfırları iki kere sayarım. Burada sormaya bile utanıyorum.",
+      "side": "Ali Rıza ile Hayriye, Necla’nın kaldığı pansiyonu görmek için oraya müşteri gibi gider. Dönüşte yeni bir sorun onları beklemektedir.",
+      "art": 14,
+      "date": "2007-12-21",
+      "lead": 6,
+      "other": 20,
+      "event": {
+        "speaker": 6,
+        "title": "Kâğıt masası",
+        "theme": "Borç ve alışkanlık",
+        "line": "Yaman bir el daha diyor. Ben ilk elde ne kadar verdim hatırlamıyorum.",
+        "options": [
+          {
+            "path": "G",
+            "action": "Hesabı kâğıda dök",
+            "result": "Rakam büyüdükçe Yaman’ın şakaları seyrekleşti. Şevket o kâğıdı eve götürmek zorunda kaldı.",
+            "after": "Şevket uykusuz gecenin sonunda hesabı yeniden topladı. İlk kez kaybını bir sonraki kazancından düşmedi."
+          },
+          {
+            "path": "Y",
+            "action": "Masadan kalkıp son vapura yetiş",
+            "result": "İskelede çayını bozukluklarla aldı. Yaman’ın çağrısı arkasından bir kez daha duyuldu.",
+            "after": "Vapur fişi gömleğinden çıktı. Ferhunde o gece eve geliş saatini bir de Şevket’ten dinledi."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        20,
+        28,
+        29,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Anahtarı iki kere çevirdim. Sanki içimdeki korku dışarıda kalacak.",
+      "side": "Oğuz kaçtıktan sonra önce Ferhunde’yle hesaplaşmayı düşünür. Şevket ise borçlarını kapatacağını umduğu masadan ayrılamaz.",
+      "art": 2,
+      "date": "2007-12-28",
+      "lead": 4,
+      "other": 6,
+      "guests": [
+        4,
+        6,
+        5,
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "voice": "Sesini duyarsam ilk ne söyleyeceğimi biliyorum. Ya duyamazsam?",
+      "side": "Oğuz gitmeden Ferhunde’den intikam almak ister. Onun kaybolması Ali Rıza’nın evinde de büyük bir endişeye yol açar.",
+      "art": 17,
+      "date": "2008-01-09",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        1,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "voice": "İfadeyi okudum. İyi ki sağ, dedim. Bir satır aşağıda bütün hesabımız değişti.",
+      "side": "Necla, Jülide’nin niyetini anladığında pansiyondan çıkmaya karar verir. Kararını uygulayacak vakti kalıp kalmadığı belirsizdir.",
+      "art": 9,
+      "date": "2008-01-16",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        8,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "Tanımadığımız bir gazete bizim kızın nerede olduğunu bizden iyi biliyor.",
+      "side": "Anne ve babasının acısından kendini sorumlu tutan Leyla, kardeşiyle ilgili kararını yeniden tartmaya başlar.",
+      "art": 2,
+      "date": "2008-01-23",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        7,
+        8,
+        19,
+        25
+      ]
+    },
+    {
+      "voice": "Eve gelebilir dedim. Affettim dediğimi kim duydu?",
+      "side": "Fikret’in dönüşü geciktikçe ümidini yitiren Tahsin, sakladığı sevgiyi ona ilk kez açıkça söyler.",
+      "art": 5,
+      "date": "2008-01-30",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        17,
+        3,
+        8,
+        19
+      ]
+    },
+    {
+      "voice": "Fazla mesaiye kalan ben olacağım. Eve geç gitmek için de bir sebebim olur.",
+      "side": "Cevriye, Fikret’in boşluğunu başkasıyla doldurmaya çalışır. Fikret geri dönmeyi kararlaştırmışken evde bir sürpriz hazırlanır.",
+      "art": 7,
+      "date": "2008-02-06",
+      "lead": 7,
+      "other": 8,
+      "guests": [
+        7,
+        8,
+        3,
+        19,
+        20,
+        17
+      ]
+    },
+    {
+      "voice": "Bir hafta sonu olsun başımızı dinleyelim dedik. Şu kalabalıktan çıka çıka o kadın çıktı.",
+      "side": "İki günlük soluklanma hayali Jülide’nin görünmesiyle dağılır. Hayriye onu hâlâ Necla’yı tehlikeye atan pansiyoncu olarak görür.",
+      "art": 12,
+      "date": "2008-02-13",
+      "lead": 2,
+      "other": 6,
+      "guests": [
+        2,
+        6,
+        8,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "voice": "Eskiden aynı tarağa kızardık. Meğer aynada annemin hangimize baktığını sayıyormuşum.",
+      "side": "Adapazarı’nda Fikret ile Tahsin’in yakınlaşması Cevriye’nin hırçınlığını artırır. Gelinle kaynana yeniden karşı karşıya gelir.",
+      "art": 3,
+      "date": "2008-02-20",
+      "lead": 7,
+      "other": 8,
+      "guests": [
+        7,
+        8,
+        3,
+        17,
+        19,
+        25
+      ]
+    },
+    {
+      "voice": "Bu kızın ödevinde evimiz neden penceresiz? Kaç akşamdır yanına oturmadım ben?",
+      "side": "Oya, Can’la ilişkisini sormak için Leyla’nın karşısına çıkar. Ali Rıza’nın yakaladığı bir yalan da aynı kuşkuyu besler.",
+      "art": 1,
+      "date": "2008-02-27",
+      "lead": 2,
+      "other": 16,
+      "guests": [
+        2,
+        16,
+        28,
+        29,
+        1,
+        7
+      ]
+    },
+    {
+      "voice": "Yalanı söylediğim yerde babam duruyor. Doğruya nereden dönülür şimdi?",
+      "side": "Ali Rıza kızından Can’a uzak durması için söz almıştır. Peşinden gittiğinde onu bir kez daha hazırlıksız yakalayan bir şey görür.",
+      "art": 4,
+      "date": "2008-03-05",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        19,
+        28,
+        3,
+        17
+      ]
+    },
+    {
+      "voice": "Çocukken elinden tutup yolu geçirdim. Şimdi o elin içinden şu kâğıtları alamıyorum.",
+      "side": "Şevket’le yüzleşmek Ali Rıza’yı sarsar. Sevda Hanım’la ilgili yıllardır dokunmadığı hatıralar da aynı günlerde canlanır.",
+      "art": 14,
+      "date": "2008-03-12",
+      "lead": 1,
+      "other": 6,
+      "event": {
+        "speaker": 1,
+        "title": "Kumar masası",
+        "theme": "Utanç ve inkâr",
+        "line": "Oğlum, o kapıda gözlerime bakamadın. Şimdi ikimiz kaldık.",
+        "options": [
+          {
+            "path": "B",
+            "action": "Birlikte yardım iste",
+            "result": "Sabah ilk telefon için iki sandalye yan yana çekildi. Şevket numarayı kendisi çevirdi.",
+            "after": "Telefonun yanına bir görüşme saati yazıldı. Şevket günün ilk sözünü kendine verdi."
+          },
+          {
+            "path": "G",
+            "action": "Borçların hepsini tek tek sor",
+            "result": "İkinci sayfaya geçtiklerinde Ali Rıza gözlüğünü sildi. Şevket son ismi de yazdı.",
+            "after": "Denetim sabahı Şevket elini cebine attı. Babasının yazdığı rakamların sonuna bir soru işareti ekledi."
+          }
+        ]
+      },
+      "guests": [
+        1,
+        6,
+        2,
+        4,
+        8,
+        15
+      ]
+    },
+    {
+      "voice": "Kasayı kapatmaya on dakika kaldı. Yaptıklarımı geri almaya bir ömür yetmez.",
+      "side": "Kumarda son umudunu da yitiren Şevket yalnızlaşır. Evdeyse Ali Rıza’nın geçmişi Hayriye’nin aklını kurcalamaya başlar.",
+      "art": 7,
+      "date": "2008-03-19",
+      "lead": 6,
+      "other": 1,
+      "guests": [
+        6,
+        1,
+        28,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "voice": "Otuz sene evveline küsülür mü diyeceksin. Ben bugün sustuğuna küsüyorum.",
+      "side": "Cevriye evdeki huzursuzluğu sezer. Gece vakti gelen misafirler aileyi bekleyen daha ağır bir dönemin habercisi olur.",
+      "art": 10,
+      "date": "2008-03-26",
+      "lead": 2,
+      "other": 3,
+      "guests": [
+        2,
+        3,
+        1,
+        19,
+        17,
+        25
+      ]
+    },
+    {
+      "voice": "Sesini tanıdım. Keşke nerede olduğunu da sesinden anlasam.",
+      "side": "Ferhunde kendi yöntemleriyle çare arar. Aile Şevket’in yokluğunu taşırken Leyla’yla Can arasındaki mesafe iyice azalır.",
+      "art": 17,
+      "date": "2008-04-02",
+      "lead": 10,
+      "other": 6,
+      "guests": [
+        10,
+        6,
+        4,
+        7,
+        28,
+        1
+      ]
+    },
+    {
+      "voice": "Annem soruyor diye mi anlatacağım, yoksa birinin beni duymasına mı ihtiyacım var?",
+      "side": "Bir evde Ferhunde haber vermeyi ertelerken ötekinde Sedef yalnız taşıdığı sırrın ağırlığı altında ezilir.",
+      "art": 8,
+      "date": "2008-04-09",
+      "lead": 10,
+      "other": 9,
+      "event": {
+        "speaker": 10,
+        "title": "Saklanan haberler",
+        "theme": "Hamilelik ve güven",
+        "line": "Annem sordu, sustum. Şevket’in sırrını ne kadar taşıyabilirim?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Neyyir’e gördüğünü anlat",
+            "result": "Neyyir çayın altını kıstı. Sedef ilk defa kendi payıyla başkasının yükünü ayrı ayrı anlattı.",
+            "after": "Neyyir kızının anlattıklarını karşı kapıya taşımadı. Sedef akşam penceresini ilk kez rahat açtı."
+          },
+          {
+            "path": "Y",
+            "action": "Şevket’e bir gün süre ver",
+            "result": "Sedef duvar takviminde yarını işaretledi. Sonra annesiyle kendi işinden konuştu.",
+            "after": "Takvimdeki daire ertesi sabah telefonun yanındaydı. Sedef aramayı Şevket’e bıraktı."
+          }
+        ]
+      },
+      "guests": [
+        10,
+        9,
+        4,
+        6,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Kucağındaki çocuğu uyandırmadan benden nasıl böyle bir şey ister?",
+      "side": "Ceyda’nın çocukla birlikte Ali Rıza’nın evine kadar gelmesi Ferhunde’yi yeni kararlar almaya iter. Oğuz şikâyetin peşini bırakmaz.",
+      "art": 3,
+      "date": "2008-04-16",
+      "lead": 4,
+      "other": 12,
+      "guests": [
+        4,
+        12,
+        1,
+        5,
+        6,
+        10
+      ]
+    },
+    {
+      "voice": "Bir masam, bir maaşım, üzerinde kendi adım yazan bir kapım olsun.",
+      "side": "Ferhunde çalışmak için Levent Tuncel’in çevresine girmeye uğraşır. Necla ile Cem de sık sık karşı karşıya gelir.",
+      "art": 7,
+      "date": "2008-04-23",
+      "lead": 4,
+      "other": 38,
+      "guests": [
+        4,
+        38,
+        8,
+        15,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "Aynı ayak sesi üçüncü sokağı da döndü. Bu defa kuruntu diyemem.",
+      "side": "Yeni işin ilk günü Ferhunde’nin beklediği gibi geçmez. Oğuz’un tehditlerinin evine kadar ulaşabileceğini anlar.",
+      "art": 17,
+      "date": "2008-04-30",
+      "lead": 4,
+      "other": 54,
+      "guests": [
+        4,
+        54,
+        5,
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "voice": "Elimi omzuna koyarsam oğlumu teslim mi etmiş olurum, yoksa yanında mı olurum?",
+      "side": "Ali Rıza kendi eliyle yaptığı teslimden sonra oğlunun peşinde başka birinin de bulunduğunu fark eder.",
+      "art": 1,
+      "date": "2008-05-07",
+      "lead": 1,
+      "other": 6,
+      "guests": [
+        1,
+        6,
+        54,
+        28,
+        29,
+        4
+      ]
+    },
+    {
+      "voice": "Tapuyu cebimde taşırdım. Şimdi içindekileri evlatlarıma nasıl anlatacağım?",
+      "side": "Ferhunde yeni patronuna odaklanır. Ali Rıza’nın korktuğu karşılaşma ise Şevket’in kaldığı cezaevinde gerçekleşir.",
+      "art": 7,
+      "date": "2008-05-14",
+      "lead": 1,
+      "other": 2,
+      "guests": [
+        1,
+        2,
+        54,
+        15,
+        22,
+        4
+      ]
+    },
+    {
+      "voice": "Dışarıda olsa yüzüne bakmam. Burada karımın haberini ondan alıyorum.",
+      "side": "Şevket anlatılanların doğru olup olmadığını bizzat Ferhunde’den duymak ister. Ona ulaşması kafasındaki soruları bitirmez.",
+      "art": 12,
+      "date": "2008-05-21",
+      "lead": 6,
+      "other": 5,
+      "guests": [
+        6,
+        5,
+        22,
+        38,
+        4,
+        1
+      ]
+    },
+    {
+      "voice": "Aynı izi arıyormuşuz. Birimiz ötekini suçlamadan yan yana yürüyebilir miyiz?",
+      "side": "Ferhunde, Necla’nın ne öğrendiğini bilmeden Ali Rıza’ya rest çeker. Evin içinde kimin hangi kanıta sahip olduğu önem kazanır.",
+      "art": 3,
+      "date": "2008-05-28",
+      "lead": 8,
+      "other": 7,
+      "guests": [
+        8,
+        7,
+        22,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "voice": "Oğluma kıyamıyorum diye gerçeği saklarsam yarın kime inanacak?",
+      "side": "Ferhunde evde kendine yeni müttefikler arar. Leyla’nın sakladığı bilginin Necla’ya ulaşması aile içindeki dengeleri değiştirir.",
+      "art": 18,
+      "date": "2008-06-04",
+      "lead": 2,
+      "other": 4,
+      "guests": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        1
+      ]
+    },
+    {
+      "voice": "Aynı eve bir pasta bir de görüş paketi götüreceğim. Annem hangisini önce görsün?",
+      "side": "Aile kısa bir kutlamada nefes almaya çalışırken Ferhunde, Şevket’in yanında gördüğü kişiden kendi istediği anlamı çıkarır.",
+      "art": 15,
+      "date": "2008-06-11",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        4,
+        6,
+        19,
+        25
+      ]
+    },
+    {
+      "voice": "Onun yanında Sedef’i görmek mi canımı yaktı, yoksa kendi yerimi bu kadar çabuk bulmam mı?",
+      "side": "Levent’e yaklaşan Ferhunde kendi hamlelerine güvenir. Fikret ile Necla ise onun gizlediklerini ortaya çıkarmak için birlikte hareket eder.",
+      "art": 5,
+      "date": "2008-06-18",
+      "lead": 4,
+      "other": 38,
+      "guests": [
+        4,
+        38,
+        3,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "voice": "Herkes Şevket’i korumak istiyor. Bir kişi de ona neyi bilmek istediğini sorsa.",
+      "side": "Leyla, avukat Can’dan Ferhunde konusunda akıl ister. Hayriye’nin Ferhunde’ye duyduğu güven de ağır bir sınavdan geçer.",
+      "art": 2,
+      "date": "2008-06-18",
+      "lead": 3,
+      "other": 1,
+      "guests": [
+        3,
+        1,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "voice": "Bu camın arkasından oğluma sarılamam. Peki onu yıkacak haberi nasıl veririm?",
+      "side": "Anne babanın ziyaret için yola çıktığı sırada Leyla ile Necla da kendilerini bekleyen gelişmelerden habersizdir.",
+      "art": 15,
+      "date": "2008-06-25",
+      "lead": 2,
+      "other": 6,
+      "event": {
+        "speaker": 2,
+        "title": "Yakalanma",
+        "theme": "İlişkinin ortaya çıkması",
+        "line": "Levent’le Ferhunde’yi yan yana gördüm. Şevket’e bunu camın ardından mı söylerim?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Gördüğünü mektuba yaz",
+            "result": "Hayriye kâğıtta sadece gördüklerini bıraktı. Mektubu katlarken elleri titredi.",
+            "after": "Şevket zarfı açtı, satırlar arasında annesinin yorumunu aradı. Sonunda kendi sorusunu yazacak boşluk buldu."
+          },
+          {
+            "path": "B",
+            "action": "Önce Ferhunde’yi dinle",
+            "result": "Ferhunde bir bardağı elinde çevirdi. Hayriye ilk defa gelininin cevabı için yer açtı.",
+            "after": "Hayriye hastane yolunda gelininin cevabını hatırladı. Anlatırken hangi sözün kime ait olduğuna dikkat etti."
+          }
+        ]
+      },
+      "guests": [
+        2,
+        6,
+        4,
+        38,
+        1,
+        7
+      ]
+    },
+    {
+      "voice": "Çantasında bulduğum bozuk parayı bile geri vermek istiyorum. Yeter ki uyansın.",
+      "side": "Cem, kaybetme korkusuyla ilişkisine yeniden bakar. Aile içindeki para yardımı da her hatırlatıldığında biraz daha ağırlaşan bir borca dönüşür.",
+      "art": 8,
+      "date": "2008-09-03",
+      "lead": 15,
+      "other": 8,
+      "guests": [
+        15,
+        8,
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "voice": "Yıllardır kullandığım sehpayı yazarken adımı bile sormadılar.",
+      "side": "Ferhunde üzerindeki yükü hafifletmek için görüşe gider. Şevket’le konuşması umduğu gibi geçmeyince evliliği konusunda yeniden düşünür.",
+      "art": 2,
+      "date": "2008-09-10",
+      "lead": 1,
+      "other": 2,
+      "guests": [
+        1,
+        2,
+        4,
+        6,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "Bir tarafta annemin parası, öbür tarafta eşimin baba evi. Borçlu hanesine beni yazın.",
+      "side": "Cevriye’nin itirazı Adapazarı’nda yankılanırken İstanbul’da Ferhunde ile Aslı arasındaki rekabet keskinleşir.",
+      "art": 12,
+      "date": "2008-09-17",
+      "lead": 17,
+      "other": 19,
+      "guests": [
+        17,
+        19,
+        38,
+        39,
+        4,
+        3
+      ]
+    },
+    {
+      "voice": "Ben bugün Necla’nın elini bir kere tutacaktım. Neden durmadan tutmam gerekiyor?",
+      "side": "Nikâh salonunda geçmişten gelen isimlerin yolları kesişir. Haber Oğuz’un davalarından yalnızca biriyle ilgilidir.",
+      "art": 11,
+      "date": "2008-09-24",
+      "lead": 15,
+      "other": 8,
+      "guests": [
+        15,
+        8,
+        5,
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "voice": "Eniştemin yolunu açık edecektik. Şimdi her köşenin ardına bakıyorum.",
+      "side": "Şevket ile Ferhunde boşanma davasında hâkim karşısına çıkar. Ferhunde aileyi en çok hangi konunun yaralayacağını bilir.",
+      "art": 5,
+      "date": "2008-10-01",
+      "lead": 6,
+      "other": 8,
+      "guests": [
+        6,
+        8,
+        15,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "voice": "Ağabeyimin derdine derman olsam kendime kim kalacak?",
+      "side": "Oğuz yeni işinin getirisiyle eski borçlarını kapatmak ister ve Yaman’a gider. Ali Rıza’ya ulaşan beklenmedik telefon ise Leyla’yla ilgilidir.",
+      "art": 10,
+      "date": "2008-10-08",
+      "lead": 7,
+      "other": 6,
+      "event": {
+        "speaker": 39,
+        "title": "İş yemeği",
+        "theme": "Rekabet",
+        "line": "Yaman bizi aynı masaya çağırdı. Benim işimi kim anlatacak?",
+        "options": [
+          {
+            "path": "Y",
+            "action": "Aslı’ya sunumu bırak",
+            "result": "Aslı’nın açtığı dosya masanın ortasında kaldı. Ferhunde kendi sırasını bekledi.",
+            "after": "Aslı’nın adı toplantı notlarının en üstünde kaldı. Ferhunde yeni dosyayı kendi imzasıyla gönderdi."
+          },
+          {
+            "path": "G",
+            "action": "İşin kime ait olduğunu sor",
+            "result": "Yaman iki ismi de not etti. Hesap gelmeden rekabetin sebebi anlaşıldı.",
+            "after": "Bir sonraki toplantıya iki ayrı dosya geldi. Bu kez Yaman kimin hazırladığını sormak zorunda kalmadı."
+          }
+        ]
+      },
+      "guests": [
+        7,
+        6,
+        39,
+        20,
+        4,
+        1
+      ]
+    },
+    {
+      "voice": "Babası bana nasıl bakıyorsa, oğlu hâlâ tam tersini hissediyor demek.",
+      "side": "Aslı yeni bir yol ararken Şevket bir kez daha Ferhunde’nin gösterdiği duyguya inanır. Oğuz’un dönüşü de aileyi tedirgin eder.",
+      "art": 2,
+      "date": "2008-10-15",
+      "lead": 4,
+      "other": 6,
+      "guests": [
+        4,
+        6,
+        14,
+        1,
+        5,
+        39
+      ]
+    },
+    {
+      "voice": "Her cümlemde Oğuz’un adı biraz daha büyüyor. Cem’in duymasını istediğimse bambaşka.",
+      "side": "Ali Rıza oğlunu Ferhunde’den korumaya çalışır. Kendi sınırlarını zorlayacak yeni bir yüzleşmeye doğru ilerler.",
+      "art": 17,
+      "date": "2008-10-22",
+      "lead": 8,
+      "other": 15,
+      "guests": [
+        8,
+        15,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "Kocam kendine gelince önce hesabı soracak. Parayı kimin ödediğini nasıl söyleyeyim?",
+      "side": "Şevket’in duruşma tarihi belli olur. Görüş gününü sabırsızlıkla beklerken aldığı haber, yargılama öncesi sevincini yarıda bırakır.",
+      "art": 8,
+      "date": "2008-10-29",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        1,
+        4,
+        6,
+        38,
+        14
+      ]
+    },
+    {
+      "voice": "Üç zarf. Benim beklediğim bir çift ayak sesiydi.",
+      "side": "Bütün aile duruşma için bir araya gelir. Karar, aynı kapıda bekleyen insanlar için birbirinden çok farklı ihtimaller taşır.",
+      "art": 2,
+      "date": "2008-11-05",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        21,
+        39,
+        1,
+        38
+      ]
+    },
+    {
+      "voice": "İlk defa sofradaki gürültüyü susturmak istemiyorum.",
+      "side": "Sedef’in özlemi kalabalıkta geri planda kalır. Şevket ise özgür kalınca Ferhunde’yle son kez yüzleşerek geçmişi kapatmayı düşünür.",
+      "art": 10,
+      "date": "2008-11-12",
+      "lead": 1,
+      "other": 6,
+      "event": {
+        "speaker": 6,
+        "title": "Aile sofrası",
+        "theme": "Yeniden bir araya gelme",
+        "line": "Bugün herkes yüzüme bakıyor. Sanki ilk defa eve gelmişim.",
+        "options": [
+          {
+            "path": "B",
+            "action": "Ayşe’ye eski oyunlarını anlattır",
+            "result": "Ayşe kaşığı mikrofon yaptı. Şevket’in gülüşüne Ali Rıza da katıldı.",
+            "after": "Şevket kalkarken aynı oyunu gelecek pazar için Ayşe’ye söz verdi. Küçük kız kaşığı sakladı."
+          },
+          {
+            "path": "Y",
+            "action": "Sedef’e kendin haber ver",
+            "result": "Şevket antrede tek başına numarayı çevirdi. Evdeki uğultu ahizenin öbür ucuna kadar ulaştı.",
+            "after": "Sedef’in telefonunun yanında artık cevapsız bir numara yerine ertesi günün saati yazıyordu."
+          }
+        ]
+      },
+      "guests": [
+        1,
+        6,
+        3,
+        7,
+        8,
+        16
+      ]
+    },
+    {
+      "voice": "Dudaklarına bir teşekkür kondursam bunu söz sayar mı?",
+      "side": "Şevket’in Ferhunde’yle görüşmesi Levent’in evlilik planlarını sarsar. Aslı da Şevket’in kırgınlığını kendi lehine kullanmak ister.",
+      "art": 3,
+      "date": "2008-11-19",
+      "lead": 6,
+      "other": 10,
+      "guests": [
+        6,
+        10,
+        21,
+        38,
+        4,
+        39
+      ]
+    },
+    {
+      "voice": "Ona çalış dedikçe sanki yaşlandığını söylemişim gibi yüzünü çeviriyor.",
+      "side": "Ferhunde çevresindeki tehlikelerle uğraşırken Leyla kendisini bekleyenlerden habersiz yeni bir yakınlığa yönelir.",
+      "art": 10,
+      "date": "2008-11-26",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        1,
+        21,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "voice": "Bir telefon çalıyor, karşımda oturan adam gidiyor. Eski korkularımın hepsi kalıyor.",
+      "side": "Şevket’in davranışları evdekileri ve Ferhunde’yi kaygılandırır. Ferhunde’nin başına gelenler ailedeki kuşkulara başka bir yön verecektir.",
+      "art": 17,
+      "date": "2008-12-03",
+      "lead": 7,
+      "other": 8,
+      "guests": [
+        7,
+        8,
+        40,
+        39,
+        4,
+        6
+      ]
+    },
+    {
+      "voice": "Benim hakkımda anlatılanlar odada dolaşıyor. Bir ben konuşunca herkes kalemine bakıyor.",
+      "side": "Hayriye yaşananlara dayanmakta zorlanır. Ayşe’nin ailedeki gerilime verdiği tepki Fikret’in de sabrını zorlar.",
+      "art": 9,
+      "date": "2008-12-10",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        16,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "voice": "Ağzımdan yanlış bir tarih çıkarsa annem düzeltecek mi, arkamı mı kollayacak?",
+      "side": "Leyla geçmişinin bir bölümünü anlatmayınca tanışma akşamında evdekilerin hepsi ne söyleyeceğini hesaplamak zorunda kalır.",
+      "art": 11,
+      "date": "2008-12-17",
+      "lead": 7,
+      "other": 40,
+      "guests": [
+        7,
+        40,
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "voice": "Ablam sormadan yardım edersem iyilik mi yapmış olurum, bir daha mı hayatına karışırım?",
+      "side": "Oğuz kıskançlığına yenilerek Nazmi’nin peşine düşer. Ferhunde de eski hesapların geride kaldığına inanmak ister.",
+      "art": 2,
+      "date": "2008-12-24",
+      "lead": 8,
+      "other": 7,
+      "guests": [
+        8,
+        7,
+        39,
+        4,
+        5,
+        40
+      ]
+    },
+    {
+      "voice": "Boş eve sesim çarpıp dönüyor. Burada ilk defa kendim gibi konuşabilir miyim?",
+      "side": "Nazmi’nin ailesinin geleceği haberi köşkü hareketlendirir. Şevket’in Ferhunde’ye söyledikleri ise onun öfkesini yeniden uyandırır.",
+      "art": 18,
+      "date": "2008-12-31",
+      "lead": 7,
+      "other": 40,
+      "guests": [
+        7,
+        40,
+        4,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "voice": "Bir kızımı gelin çıkarabilmek için öteki çocuklarıma nerede uyuyacaklarını söylemem gerek.",
+      "side": "Ali Rıza için mesele borçtan fazlasıdır. Leyla’ya önceki evliliğinde veremediği düğünü bu defa verebilmeyi ister.",
+      "art": 1,
+      "date": "2009-01-07",
+      "lead": 1,
+      "other": 7,
+      "guests": [
+        1,
+        7,
+        4,
+        5,
+        6,
+        14
+      ]
+    },
+    {
+      "voice": "Sofrada herkes aynı cümleyi yarıda bıraktı. Bir tek ben mi sonunu bilmiyorum?",
+      "side": "Cem’in tezkeresiyle nişan tarihini konuşma planı üst üste gelir. Ailenin söylemekten kaçındığını Nazmi bu kez Ferhunde’den dinler.",
+      "art": 11,
+      "date": "2009-01-14",
+      "lead": 40,
+      "other": 7,
+      "event": {
+        "speaker": 40,
+        "title": "İki kutlama bir arada",
+        "theme": "Tezkere ve nişan",
+        "line": "Cem’in tezkeresi kutlanacak. Nişan tarihini konuşmaya Leyla da hazır mı?",
+        "options": [
+          {
+            "path": "Y",
+            "action": "Leyla’ya daveti erteleme payı ver",
+            "result": "Leyla takvimi kapattı. Kutlama için yalnız Cem’in adının yazılı olduğu bir kart hazırladı.",
+            "after": "Leyla, Nazmi’ye takvimden kopardığı boş yaprağı uzattı. Tarihi birlikte seçeceklerdi."
+          },
+          {
+            "path": "B",
+            "action": "İki aileye de yer aç",
+            "result": "Necla fazladan bir masa örtüsü getirdi. İki kutlamanın planı tek kâğıda sığdı.",
+            "after": "Kutlama listesindeki iki aile, ilk defa karşılıklı telefon numaralarını da yazdı."
+          }
+        ]
+      },
+      "guests": [
+        40,
+        7,
+        15,
+        8,
+        4,
+        1
+      ]
+    },
+    {
+      "voice": "Taşınacağımızı hepimiz biliyorduk. Benim bu gece gideceğimi kimse bilmiyordu.",
+      "side": "Ali Rıza alıcının kendisi için taşıdığı anlamı henüz bilmez. Leyla rastlantıyla bulduğu bir iz üzerinden geçmişine yeniden yaklaşır.",
+      "art": 1,
+      "date": "2009-01-21",
+      "lead": 8,
+      "other": 7,
+      "guests": [
+        8,
+        7,
+        1,
+        2,
+        4,
+        15
+      ]
+    },
+    {
+      "voice": "Babam kapısını sattı, ben kapı aldım. Şimdi ona sevindiğimi nasıl söyleyeyim?",
+      "side": "Satış Tekinlerin borcunu hafifletirken bir yuvanın sonunu da getirir. Ferhunde kendisine yüklenen başka bir borç için çözüm arar.",
+      "art": 18,
+      "date": "2009-01-28",
+      "lead": 8,
+      "other": 15,
+      "event": {
+        "speaker": 2,
+        "title": "Satış yemeği",
+        "theme": "Borç ve yas",
+        "line": "Evin borcunu kapattık diyelim. Şu kapının çiziklerini kime bırakacağım?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Boy çizgilerini kâğıda geçir",
+            "result": "Ayşe en üstteki çizgiye ağabeyinin adını yazdı. Hayriye kâğıdı yeni evin ilk kutusuna koydu.",
+            "after": "Yeni evin ilk işareti Ayşe’nin boy çizgisiydi. Duvarın eski evden daha alçak olduğunu o fark etti."
+          },
+          {
+            "path": "G",
+            "action": "Anahtar teslimini tutanağa bağla",
+            "result": "Mithat tarih attı. Evden çıkacakları sabah artık belli, vedaya ayırabilecekleri günler sayılıydı.",
+            "after": "Hayriye tutanaktaki tarihten geriye doğru saydı. Her odaya veda etmek için ayrı bir sabah ayırdı."
+          }
+        ]
+      },
+      "guests": [
+        8,
+        15,
+        2,
+        1,
+        23,
+        7
+      ]
+    },
+    {
+      "voice": "Çizdiğim ilk dairenin penceresini bile babamın sevdiği tarafa koydum.",
+      "side": "Köşkü boşaltmaları gerekir ama eldeki parayla yeni ev bulmak kolay değildir. Ferhunde satışın ayrıntılarını öğrenmek için yeni sahibe ulaşır.",
+      "art": 13,
+      "date": "2009-02-04",
+      "lead": 6,
+      "other": 1,
+      "guests": [
+        6,
+        1,
+        30,
+        4,
+        7,
+        2
+      ]
+    },
+    {
+      "voice": "Benim geçmişimi ona açmak bu kadar kolaysa onun geçmişini kim saklıyor?",
+      "side": "Leyla, Oğuz’un davetini kabul eder. Bir yandan cevap ararken diğer yandan geçmişte bıraktığı günlere dönmeye başlar.",
+      "art": 14,
+      "date": "2009-02-11",
+      "lead": 7,
+      "other": 4,
+      "guests": [
+        7,
+        4,
+        30,
+        40,
+        5,
+        1
+      ]
+    },
+    {
+      "voice": "Her yalan için bir öncekinin saatini ezberlemem gerek. Nasıl uyuyayım?",
+      "side": "Leyla, Ferhunde’nin eski sırlarına ulaşır. Babasının Şevket’e iş için destek olması da Leyla’yla arasında ayrı bir anlaşmazlık çıkarır.",
+      "art": 3,
+      "date": "2009-02-18",
+      "lead": 7,
+      "other": 5,
+      "guests": [
+        7,
+        5,
+        4,
+        6,
+        1,
+        17
+      ]
+    },
+    {
+      "voice": "Uçağın kalkış saatini bilseydim bile Ferhunde’nin ne zaman konuşacağını bilemem.",
+      "side": "Oğuz karşılaşmayı kendi yararına kullanırken Ali Rıza, kızının açıklamalarındaki tutarsızlıkların izini sürmeye başlar.",
+      "art": 16,
+      "date": "2009-02-25",
+      "lead": 7,
+      "other": 5,
+      "guests": [
+        7,
+        5,
+        23,
+        30,
+        1,
+        4
+      ]
+    },
+    {
+      "voice": "Bu zile basarken kardeşimin yüzüne hangi haberi önce söyleyeceğimi bilmiyorum.",
+      "side": "Leyla babasının hastanede olduğunu bilmez. Şevket adresi öğrenmek için bir kez daha Ferhunde’ye başvurmak zorunda kalır.",
+      "art": 12,
+      "date": "2009-03-04",
+      "lead": 3,
+      "other": 7,
+      "guests": [
+        3,
+        7,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "Evde çivileri bile biz sayardık. Şimdi tanımadığım adam duvarı deliyor.",
+      "side": "Hayriye kaparo verdiği evin tapusunu bir an önce almak ister. Ali Rıza’nın yeni kararı yüzünden o hesap tutmayacaktır.",
+      "art": 13,
+      "date": "2009-03-11",
+      "lead": 2,
+      "other": 23,
+      "guests": [
+        2,
+        23,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "Bana zor günümde el uzatmış adamı geri çeviremem. Ya kendi evimin kapısını kapatıyorsam?",
+      "side": "Mithat’a uzatılan yardım taşınma planını değiştirir. Hayriye ise Leyla’nın hazırladığı plandan habersiz bir buluşmanın içine çekilir.",
+      "art": 7,
+      "date": "2009-04-15",
+      "lead": 1,
+      "other": 2,
+      "guests": [
+        1,
+        2,
+        10,
+        7,
+        23,
+        4
+      ]
+    },
+    {
+      "voice": "Annem perdeleri sordu. Gözleri bende, aklı hâlâ öteki kızında.",
+      "side": "Neyyir’in evinde Leyla’yla karşılaşan Hayriye, Ali Rıza gelince sıkışıp kalır. Nazmi de duyduklarının peşini bırakmaz.",
+      "art": 10,
+      "date": "2009-04-22",
+      "lead": 8,
+      "other": 2,
+      "event": {
+        "speaker": 8,
+        "title": "Doğum günü yemeği",
+        "theme": "İlk ziyaret",
+        "line": "İlk defa evime geliyorlar. Annem neden durmadan Leyla’yı soruyor?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Anneni mutfağa al",
+            "result": "Tencerenin kapağı açılınca Hayriye’nin dili çözüldü. Necla tabağına koyduğu ilk dolmayı annesine verdi.",
+            "after": "Hayriye tarif defterine dolmayı artık Necla’nın yaptığı gibi yazdı. Kenarına doğum gününün tarihini koydu."
+          },
+          {
+            "path": "Y",
+            "action": "Bugünü kendine ayır",
+            "result": "Necla doğum günü pastasını kendi kesti. Kardeşinin konuşulmasını başka bir akşama bıraktı.",
+            "after": "Necla ertesi sabah Leyla’nın adını kendi açtı. Bu defa soru annesinden gelmedi."
+          }
+        ]
+      },
+      "guests": [
+        8,
+        2,
+        1,
+        7,
+        9,
+        40
+      ]
+    },
+    {
+      "voice": "Şu paketi biri elimden alsın. Cem’in yüzüne bir daha bakmak istiyorum.",
+      "side": "Nazmi sonunda Leyla’nın karşısına çıkar. Leyla onu kapısına gönderenin izini ararken kız kardeşi kendi evliliğini tartar.",
+      "art": 2,
+      "date": "2009-04-29",
+      "lead": 8,
+      "other": 15,
+      "guests": [
+        8,
+        15,
+        40,
+        7,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Bu evde doğdum sayılır. Şimdi ayak sesimi belli etmeden koridordan geçiyorum.",
+      "side": "Mithat, Şevket’i evden çıkarmaya çalışır. Gülşen’in düğününde ise Ferhunde’nin unutamayacağı karşılaşmalar yaklaşır.",
+      "art": 1,
+      "date": "2009-05-06",
+      "lead": 6,
+      "other": 23,
+      "event": {
+        "speaker": 23,
+        "title": "Ev boşken davet",
+        "theme": "Gizli ziyaret",
+        "line": "Evi boş sanıyordum. Şevket’in ışığı yanıyor, kapıyı açayım mı?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Önce Şevket’i haberdar et",
+            "result": "Şevket koridorda karşısına kimin çıkacağını bildi. Kapı kolundan elini çekti.",
+            "after": "Şevket ışığı açık bıraktı. Mithat koridora girdiğinde iki adam da birbirini görmezden gelmedi."
+          },
+          {
+            "path": "Y",
+            "action": "Dışarıda buluşmayı öner",
+            "result": "Gülşen taksi çağırdı. Mithat bu kez daveti köşkün kapısından uzakta yaptı.",
+            "after": "Kapının önündeki taksi fişini bulan Mithat cüzdanına koydu. Eve kimi çağırdığını saklamak zorunda kalmadı."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        23,
+        4,
+        14,
+        9,
+        11
+      ]
+    },
+    {
+      "voice": "Ameliyathanenin önünde küslük mü olur? Yine de giderken arkama bakıyorum.",
+      "side": "Ali Rıza ilkeleriyle vicdanı arasında sıkışır. Gülşen’in düğününde Mithat’ın teklifi ve Levent’in sürprizi Ferhunde’yi hazırlıksız yakalar.",
+      "art": 8,
+      "date": "2009-05-13",
+      "lead": 2,
+      "other": 7,
+      "guests": [
+        2,
+        7,
+        14,
+        1,
+        4,
+        23
+      ]
+    },
+    {
+      "voice": "Köşkün anahtarını aldım da benden önce bu odalarda kimler yaşamış, hiç sormadım.",
+      "side": "İşleri düzelmeye başlayan Şevket, beklenmedik bir yakınlaşmayla Sedef’in kendi hayatındaki yerini yeniden görür.",
+      "art": 3,
+      "date": "2009-05-20",
+      "lead": 23,
+      "other": 4,
+      "guests": [
+        23,
+        4,
+        6,
+        10,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Babam beni almaya geldiğinde ben gitmemiştim. Şimdi kendisi bana sığındı.",
+      "side": "Necla’nın anlattıkları Ali Rıza’nın evi terk etmesine yol açar. Adapazarı’nda yaşananlar oranın da huzurlu bir sığınak olmadığını gösterir.",
+      "art": 5,
+      "date": "2009-05-27",
+      "lead": 3,
+      "other": 1,
+      "guests": [
+        3,
+        1,
+        2,
+        7,
+        8,
+        4
+      ]
+    },
+    {
+      "voice": "Saatleri denk getirsek de bir kere habersiz karşılaşsak. Belki o zaman dinler beni.",
+      "side": "Fikret babasının ani dönüş kararı üzerine kendi seçimlerini sorgular. Bahçedeki buluşma ise karanlıktan izlenmektedir.",
+      "art": 17,
+      "date": "2009-06-03",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        11,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "voice": "Onu gördüğümü söylersem bu sefer kimin gecesini bozacağım?",
+      "side": "Fikret’in hamileliği kutlamaya sevinç katar. Ferhunde ise Mithat’ı annesiyle tanıştırıp Şevket’le çekişmesini başka bir düzleme taşır.",
+      "art": 1,
+      "date": "2009-06-10",
+      "lead": 10,
+      "other": 4,
+      "guests": [
+        10,
+        4,
+        3,
+        6,
+        23,
+        1
+      ]
+    },
+    {
+      "voice": "Bir kızımın adını her duyduğumda önce hangi gazeteye düştük diye korkuyorum.",
+      "side": "Mithat, Ferhunde’yi annesi Nurdan’dan istemeye gider. Ferhunde daha nikâh olmadan büyük bir hediye talebiyle onu şaşırtır.",
+      "art": 4,
+      "date": "2009-06-17",
+      "lead": 2,
+      "other": 1,
+      "event": {
+        "speaker": 13,
+        "title": "Kız isteme",
+        "theme": "Evlilik ve mülk",
+        "line": "Kızımı istemeye geldin Mithat Bey. Peki kızım senden ne istedi?",
+        "options": [
+          {
+            "path": "G",
+            "action": "Nikâh hediyesini açıkça konuş",
+            "result": "Nurdan kahveleri dağıtmadan evin sözü açıldı. Mithat ilk kez bu beklentiyi yüksek sesle duydu.",
+            "after": "Kahve tepsisi kalkınca evle ilgili ilk şart bir kâğıda geçti. Nurdan kızının da okumasını bekledi."
+          },
+          {
+            "path": "Y",
+            "action": "Ferhunde’ye kendi adına söz ver",
+            "result": "Ferhunde annesinin yanına oturdu. Ne istediğini tek tek kendi anlattı.",
+            "after": "Ferhunde ertesi gün annesinin kapısını çaldı. Dün kurduğu cümlelerin hangisinden korktuğunu anlattı."
+          }
+        ]
+      },
+      "guests": [
+        2,
+        1,
+        13,
+        23,
+        4,
+        5
+      ]
+    },
+    {
+      "voice": "Eskiden misafir gelince annem beni mutfağa yollardı. Bu gece ev sahibi olduğumu kapıda anladım.",
+      "side": "Fikret ile Ferhunde karşı karşıya gelir. Şevket babasının eski evini geri almayı kendine iş edinir.",
+      "art": 10,
+      "date": "2009-09-02",
+      "lead": 8,
+      "other": 2,
+      "guests": [
+        8,
+        2,
+        23,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "voice": "Kızımı çağırırken de kapının dili böyle ses çıkardı mı? O zaman duymamıştım.",
+      "side": "Ferhunde yeni hayatına başlasa da geçmişin izini bırakmaz. Sedef ile Şevket ise yeniden yakınlaşır.",
+      "art": 1,
+      "date": "2009-09-09",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        1,
+        4,
+        6,
+        7,
+        10
+      ]
+    },
+    {
+      "voice": "Bir kere şüphe ettim ya, o geceyi zihnimde kaç kere oynattım bilmiyorum.",
+      "side": "Şevket gözaltındayken Leyla da Oğuz’a duyduğu inancı yitirir. Aldığı haber ona verdiği kararları tekrar düşündürür.",
+      "art": 17,
+      "date": "2009-09-16",
+      "lead": 23,
+      "other": 4,
+      "guests": [
+        23,
+        4,
+        5,
+        6,
+        7,
+        1
+      ]
+    },
+    {
+      "voice": "Evimizin hangi köşesine otursam biri orayı kullanacakmış gibi hemen kalkıyorum.",
+      "side": "Oğuz aklanınca Leyla’nın gittiğini öğrenir. Tekinler, kızlarının dönüşünün evde neyi değiştirdiğini ayrı ayrı tartar.",
+      "art": 12,
+      "date": "2009-09-23",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        5,
+        4,
+        12,
+        20
+      ]
+    },
+    {
+      "voice": "Babamla aramda yıllar sonra bir karış yer kaldı. Telefon oraya nasıl sığar?",
+      "side": "Şevket, Sedef’in doğum günü için bir sürpriz düşünür. Daha önce uğradığı hayal kırıklıkları onu tereddütte bırakır.",
+      "art": 3,
+      "date": "2009-09-30",
+      "lead": 7,
+      "other": 5,
+      "guests": [
+        7,
+        5,
+        12,
+        20,
+        1,
+        6
+      ]
+    },
+    {
+      "voice": "Kutuyu cebime koyarken her sözü hazırlamıştım. O gencin adını sormak aklıma gelmedi.",
+      "side": "Sedef’le Şevket’in uzaklaşması Hayriye ile Neyyir’i de ayrı taraflara çeker. Dostluklarının sınanacağı bir karşılaşma yakındır.",
+      "art": 4,
+      "date": "2009-10-07",
+      "lead": 6,
+      "other": 10,
+      "guests": [
+        6,
+        10,
+        2,
+        9,
+        4,
+        5
+      ]
+    },
+    {
+      "voice": "Sana anlatmadığım derdim yok Neyyir. O kapıyı ona nasıl açtın?",
+      "side": "Kavganın etkisini en çok çocukları hisseder. Şevket’in önüne bu kez Cem’in bile çözemediği bir engel çıkar.",
+      "art": 14,
+      "date": "2009-10-14",
+      "lead": 2,
+      "other": 9,
+      "guests": [
+        2,
+        9,
+        13,
+        6,
+        15,
+        4
+      ]
+    },
+    {
+      "voice": "Her beyaz önlüklü buradan geçiyor. Bir tanesi durup Cem’in adını söylesin.",
+      "side": "Ali Rıza haberi Necla’dan alır. Aydınoğulları ile Tekinler aynı koridorda birbirlerinden hesap sorarak bekler.",
+      "art": 8,
+      "date": "2009-10-21",
+      "lead": 8,
+      "other": 15,
+      "guests": [
+        8,
+        15,
+        1,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "voice": "Uzaktan bile omzunun nasıl titrediğini görüyorum. Yanına gidince daha çok ağlarsa?",
+      "side": "Şevket ailedeki acıların sorumlusu olarak Ferhunde’yi görür. Hesabını hemen görmek yerine bir plan yapmaya başlar.",
+      "art": 3,
+      "date": "2009-10-28",
+      "lead": 7,
+      "other": 8,
+      "event": {
+        "speaker": 8,
+        "title": "Cenaze",
+        "theme": "Yas",
+        "line": "Cem’in telefonu hâlâ çalıyor. Açınca ne diyeceğimi bilmiyorum.",
+        "options": [
+          {
+            "path": "B",
+            "action": "Aramaları ailece paylaş",
+            "result": "Şevket bir kâğıda gelenlerin adını yazdı. Necla’nın elleri ilk defa boş kaldı.",
+            "after": "Kalabalık dağıldıktan sonra Necla listeyi okudu. Biriyle konuşmak istediğinde arayacağı ilk numarayı seçebildi."
+          },
+          {
+            "path": "Y",
+            "action": "Telefonu sessize alıp bekle",
+            "result": "Kalabalık salona geçti. Necla ile Leyla bir süre hiç konuşmadan yan yana kaldılar.",
+            "after": "Sessiz telefonda Cem’in yarım bıraktığı bir not vardı. Necla onu silmeden cebine koydu."
+          }
+        ]
+      },
+      "guests": [
+        7,
+        8,
+        6,
+        4,
+        1,
+        12
+      ]
+    },
+    {
+      "voice": "Çocukken kâğıttan elbiseler biçerdim. İlk defa kendi ölçümde bir hayat kestim.",
+      "side": "Milano’daki çalışma fırsatı Sedef’e bir veda sorumluluğu da getirir. Şevket’in Ferhunde’ye yakın görünmesinin ardındaysa başka bir amaç vardır.",
+      "art": 16,
+      "date": "2009-11-04",
+      "lead": 10,
+      "other": 6,
+      "guests": [
+        10,
+        6,
+        23,
+        38,
+        4,
+        1
+      ]
+    },
+    {
+      "voice": "Klasörün kapağını açınca yazısı karşıma çıkıyor. Bir an işi devraldığımı unutuyorum.",
+      "side": "Hayriye, Necla ile ağabeyini görüştürmeye çalışır. Bu girişim kızının ailesiyle arasına daha çok mesafe koymasına yol açar.",
+      "art": 13,
+      "date": "2009-11-11",
+      "lead": 8,
+      "other": 15,
+      "guests": [
+        8,
+        10,
+        2,
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "voice": "Yemeği kapıya bırakıp gitseler keşke. Bir lokma için her seferinde iyiymiş gibi yapıyorum.",
+      "side": "Şevket’in kurduğu düzen Ferhunde’yi ona yaklaştırır. Eski duyguların canlanması ikisi için de planın sınırlarını belirsizleştirir.",
+      "art": 2,
+      "date": "2009-11-18",
+      "lead": 8,
+      "other": 2,
+      "guests": [
+        8,
+        2,
+        4,
+        6,
+        1,
+        12
+      ]
+    },
+    {
+      "voice": "Biz çocukları birbirinden korurken onların bizi birbirimizden sakındığını görmedik.",
+      "side": "Cem’in yarım bıraktığı proje Necla’yı yeni insanlarla karşılaştırır. Kardeşleri eski ilişkilerinin içinde başka hesaplar peşindedir.",
+      "art": 8,
+      "date": "2009-11-25",
+      "lead": 1,
+      "other": 6,
+      "guests": [
+        1,
+        6,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "voice": "Bir yakayı tutmak bu kadar kolay. Kendi elime söz geçirmek neden zor?",
+      "side": "Necla, Cem’in önem verdiği projeyi bitirmeye çalışır. Aydınoğlu Holding’de tutunabilmesi de o çalışmaya bağlıdır.",
+      "art": 9,
+      "date": "2009-12-02",
+      "lead": 1,
+      "other": 5,
+      "guests": [
+        1,
+        5,
+        7,
+        8,
+        2,
+        4
+      ]
+    },
+    {
+      "voice": "Oğlumun adı her söylendiğinde şu odadaki birinin yüzü gülsün istedim.",
+      "side": "Oğuz, Leyla’dan vazgeçmeyeceğini Ali Rıza’ya söyler. Tartışmanın ardından Adapazarı’ndan gelen haber aileyi bu kez bir doğum için yola çıkarır.",
+      "art": 8,
+      "date": "2009-12-09",
+      "lead": 3,
+      "other": 8,
+      "guests": [
+        3,
+        8,
+        1,
+        5,
+        7,
+        2
+      ]
+    },
+    {
+      "voice": "Kardeşimin kapısını çalacağım. Ben Ferhunde’yle nerede buluştum diye sorarsa ne diyeceğim?",
+      "side": "Leyla ile Şevket arasında tartışma büyürken Ferhunde, Oğuz’un atacağı adımlara karşı kendini güvenceye almaya çalışır.",
+      "art": 17,
+      "date": "2009-12-16",
+      "lead": 6,
+      "other": 7,
+      "guests": [
+        6,
+        7,
+        4,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Bir bebeğin eline parmağımı verdim. Onunki kadar titriyordu. Kimse görmemiştir umarım.",
+      "side": "Cevriye’nin beklemediği bir gelişme Umut’un eve dönüş sevincini böler. Leyla da kendinden kuşkulandığı bir döneme girer.",
+      "art": 12,
+      "date": "2009-12-23",
+      "lead": 1,
+      "other": 3,
+      "event": {
+        "speaker": 3,
+        "title": "Bebeğin eve gelişi",
+        "theme": "Kuşaklar",
+        "line": "Umut uyudu. Cevriye Hanım’ın yüzünde bir şey var, sen de gördün mü?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Cevriye’ye bir çay götür",
+            "result": "Bebeğin başındaki kalabalık dağıldığında Cevriye’nin yanında hâlâ biri vardı.",
+            "after": "Cevriye sabah demliği Fikret’in yerine ocağa koydu. Fikret’in uykusunu bir çay demliği kadar uzattı."
+          },
+          {
+            "path": "G",
+            "action": "Tahsin’e ne olduğunu sor",
+            "result": "Tahsin odanın kapısını aralık bıraktı. Fikret sevincin içinde duyulmayan haberi bekledi.",
+            "after": "Tahsin konuşurken bebeğin sesi duyuldu. Bu kez ikisi de cümleyi yarıda bırakmamak için bekledi."
+          }
+        ]
+      },
+      "guests": [
+        1,
+        3,
+        17,
+        19,
+        7,
+        25
+      ]
+    },
+    {
+      "voice": "Bu evde fısıldanan söz İstanbul’a benden evvel varıyor.",
+      "side": "Şevket’e yaklaşmaya çalışan Ferhunde de hamilelikten haberdar olur. Leyla kararını daha fazla erteleyemeyeceğini anlar.",
+      "art": 2,
+      "date": "2009-12-30",
+      "lead": 3,
+      "other": 7,
+      "guests": [
+        3,
+        7,
+        2,
+        4,
+        6,
+        19
+      ]
+    },
+    {
+      "voice": "Onun her şeyi hesap ettiğini sanırdım. Şimdi günleri sayan benim.",
+      "side": "Şevket’in uzun süredir hazırladığı oyun aynı gece inşaat çevresinde gelişen olaylarla kesişir. Ferhunde kendisini bekleyen sürprizi bilmez.",
+      "art": 7,
+      "date": "2010-01-06",
+      "lead": 6,
+      "other": 4,
+      "guests": [
+        6,
+        4,
+        7,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "voice": "Bir an onun korktuğunu gördüm. Sonra kurduğum tuzağın kapısını ben açmaya koştum.",
+      "side": "Oyun ortaya çıkınca Ali Rıza büyük bir hayal kırıklığıyla yalnız kalmak ister. Gece kendisine yaklaşan tehlikeden habersizdir.",
+      "art": 17,
+      "date": "2010-01-13",
+      "lead": 6,
+      "other": 23,
+      "guests": [
+        6,
+        23,
+        1,
+        4,
+        2,
+        7
+      ]
+    },
+    {
+      "voice": "Temeli atarken babama bir ev söz vermiştim. Şimdi başında bir sandalye bulamıyorum.",
+      "side": "Şevket ile Sedef yeniden ayrılık acısı yaşar. Ferhunde ise yangınla ilgili soruların kendisine yöneldiğini görür.",
+      "art": 1,
+      "date": "2010-01-20",
+      "lead": 6,
+      "other": 1,
+      "guests": [
+        6,
+        1,
+        32,
+        4,
+        10,
+        2
+      ]
+    },
+    {
+      "voice": "İsmimi söyleyen bir kişi. Onu duymak için kapının öbür tarafında herkes sıra bekliyor.",
+      "side": "Nurdan kızını kurtarmanın bir yolunu arar. Ferhunde’yle Şevket arasındaki çatışma bu kez mahkemeye uzanmıştır.",
+      "art": 9,
+      "date": "2010-01-27",
+      "lead": 4,
+      "other": 23,
+      "guests": [
+        4,
+        23,
+        16,
+        13,
+        6,
+        1
+      ]
+    },
+    {
+      "voice": "Şu kâğıtları Tahsin’in masasına koyana kadar yardım istemek kolaydı.",
+      "side": "Hayriye bir an önce taşınmak ister. Yangının ardından maddi imkânlar daralırken Oğuz’un önüne beklenmedik bir teklif gelir.",
+      "art": 18,
+      "date": "2010-02-03",
+      "lead": 6,
+      "other": 17,
+      "guests": [
+        6,
+        17,
+        23,
+        32,
+        2,
+        4
+      ]
+    },
+    {
+      "voice": "Bu eve ilk çiviyi kim çaktı ben bilirim. Tapuda ise kızımı benden uzaklaştıran adam yazıyor.",
+      "side": "Leyla çocukluğunun evine sahip olmanın buruk sevincini yaşar. Babası ise yaşananlara yön verecek gücünün kalmadığını düşünür.",
+      "art": 1,
+      "date": "2010-02-10",
+      "lead": 1,
+      "other": 2,
+      "guests": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        3
+      ]
+    },
+    {
+      "voice": "Ayşe’yi almaya geldim. Fikret’in gözlerine bakınca ikisinin de bavulunu toplayasım var.",
+      "side": "Şevket inşaatı devretmekle yola devam etmek arasında bocalar. Ferhunde’nin yeniden ortaya çıkması dengeleri değiştirir.",
+      "art": 12,
+      "date": "2010-02-24",
+      "lead": 1,
+      "other": 3,
+      "guests": [
+        1,
+        3,
+        4,
+        6,
+        16,
+        2
+      ]
+    },
+    {
+      "voice": "Şirket kapısında soyadımızı söylesem birimiz iş buluruz. Ya öteki güvenini kaybederse?",
+      "side": "Ali Rıza’nın tahammülü azalırken Fikret de evliliğindeki gerginliğin altında giderek daha fazla yorulur.",
+      "art": 13,
+      "date": "2010-03-03",
+      "lead": 8,
+      "other": 6,
+      "guests": [
+        8,
+        6,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "voice": "Ben bir kere susunca herkes kendi cevabını dolduruyor içime.",
+      "side": "Kızının Tahsin’le arasının açıldığını gören Ali Rıza araya girmek ister. Yapacağı ziyaret onu hazırlıksız yakalayacaktır.",
+      "art": 18,
+      "date": "2010-03-10",
+      "lead": 3,
+      "other": 6,
+      "guests": [
+        3,
+        6,
+        1,
+        2,
+        17,
+        19
+      ]
+    },
+    {
+      "voice": "Kızımı evine gönderecek iki güzel cümle hazırlamıştım. Şimdi o kapıdan nasıl geri çıkayım?",
+      "side": "Gördüğü manzaranın haberi Fikret’e de ulaşır. Başka bir cephede Ferhunde, Tekinlere Necla üzerinden yaklaşmayı düşünür.",
+      "art": 7,
+      "date": "2010-03-17",
+      "lead": 1,
+      "other": 17,
+      "guests": [
+        1,
+        17,
+        57,
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "voice": "Gece vakti bu kapıdan çıktığımı görseler ne derler? İçeridekileri öğrenmezsem ben ne derim?",
+      "side": "Fikret eve dönmeyi seçerken Tahsin hakkındaki kuşkuların zamanlaması önem kazanır. O gece yaşananlar evliliğin gidişini değiştirir.",
+      "art": 17,
+      "date": "2010-03-24",
+      "lead": 19,
+      "other": 3,
+      "guests": [
+        19,
+        3,
+        32,
+        57,
+        17,
+        25
+      ]
+    },
+    {
+      "voice": "Eski yastığım yerinde. Onun yüzü duvara dönük. Ben hangi eve geldim?",
+      "side": "Tahsin yaptığıyla nasıl yüzleşeceğini bilemez. Fikret bu geri çekilmeye başka bir anlam verip aradaki mesafeyi sabırla kapatmayı dener.",
+      "art": 2,
+      "date": "2010-03-31",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        19,
+        25,
+        1,
+        4
+      ]
+    },
+    {
+      "voice": "Kahvede kapanış saatini bilmemek ne güzelmiş. Şimdi her sandalyeyi sayıyorum.",
+      "side": "Çocukları için birikimini harcayan Ali Rıza geceyi geçirecek yer arar. Tahsin de vicdanıyla baş başa kaldığında bir karar verir.",
+      "art": 14,
+      "date": "2010-04-07",
+      "lead": 1,
+      "other": 8,
+      "guests": [
+        1,
+        8,
+        11,
+        57,
+        17,
+        3
+      ]
+    },
+    {
+      "voice": "Düğünümüzde giydiğim ayakkabıdan şu kapının önüne kadar yürüdük. Dönmeye kimin gücü kaldı?",
+      "side": "Ferhunde’den gelen yardımı sadaka olarak gören Ali Rıza öfkelenir. Ferhunde ise onun bu nedenle bile olsa karşısına gelmesinden memnundur.",
+      "art": 4,
+      "date": "2010-04-14",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        1,
+        4,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "voice": "Bir zamanlar bu merdivenin başında kızım düşmesin diye beklerdim. Bugün çıkmasını istemiyorum.",
+      "side": "Tahsin’in bir arkadaşıyla paylaştığı sır, sonuçlarını kendisinin de kestiremediği bir yoldan Fikret’e doğru ilerler.",
+      "art": 1,
+      "date": "2010-04-21",
+      "lead": 1,
+      "other": 7,
+      "guests": [
+        1,
+        7,
+        3,
+        4,
+        17,
+        19
+      ]
+    },
+    {
+      "voice": "Konuşsam bir karar vermiş sayacaklar. Ben daha kendime bir cevap veremedim.",
+      "side": "Tahsin’in özür çabaları karşılıksız kalır. Fikret bir zamanlar sığınak gibi gördüğü evde gitmekle kalmak arasında tek başına kalır.",
+      "art": 8,
+      "date": "2010-04-28",
+      "lead": 3,
+      "other": 17,
+      "guests": [
+        3,
+        17,
+        57,
+        1,
+        19,
+        25
+      ]
+    },
+    {
+      "voice": "Nikâhtan önce babamın kapısını bir kere daha çalmak istiyorum. Bu defa iyi bir haberle.",
+      "side": "Necla, Ali Rıza’nın bir hayalini gerçekleştirmek için adım atar. Ferhunde ile Mithat’ın mahkemeye uzanan ayrılığı aynı döneme denk gelir.",
+      "art": 9,
+      "date": "2010-05-05",
+      "lead": 8,
+      "other": 32,
+      "guests": [
+        8,
+        32,
+        1,
+        4,
+        23,
+        2
+      ]
+    },
+    {
+      "voice": "Azarlasaydı en azından sesini duyardım. Şimdi yüzüne bakıp kendimden cevap bekliyorum.",
+      "side": "Necla’yla Leyla arasında geçmişin kırgınlıkları bir kez daha açığa çıkar. Babalarının gönlünü alma isteği onları birbirlerine yaklaştırmaz.",
+      "art": 15,
+      "date": "2010-05-12",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        8,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "voice": "Babam bir süredir nasihat vermek için değil, bir şey sormak için arıyor. Bundan korkuyorum.",
+      "side": "Ailesinin sorunlarından uzak bir yerde Ferhunde, uzun süre kendine sakladıklarını bir yabancıyla paylaşır.",
+      "art": 17,
+      "date": "2010-05-19",
+      "lead": 6,
+      "other": 7,
+      "guests": [
+        6,
+        7,
+        25,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "voice": "Bana verdiği sözü tutmasa ağlardım. Şimdi babamın kapısına bir şey olmasın istiyorum.",
+      "side": "Sedef’in karşısına yeni bir teklif çıkar. Bu haber Şevket’in uzun süredir korktuğu ayrılığı gündeme getirir.",
+      "art": 14,
+      "date": "2010-05-26",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        17,
+        5,
+        6,
+        10
+      ]
+    },
+    {
+      "voice": "Bitişik duvardan gelen sesi duyduk. Sabah karşılaşınca duymamış gibi yüzüne nasıl bakayım?",
+      "side": "Komşularıyla ilgilenen Tekinler kendi evlerine yaklaşan tehlikeyi de taşır. Oğuz girdiği dünyadan çıkmak için harekete geçer.",
+      "art": 18,
+      "date": "2010-06-02",
+      "lead": 2,
+      "other": 58,
+      "guests": [
+        2,
+        58,
+        1,
+        5,
+        3,
+        6
+      ]
+    },
+    {
+      "voice": "Sesimi duyarlarsa susacaklar. Duymasınlar desem ağabeyim orada tek başına.",
+      "side": "Leyla bebeğini yalnız büyütmekten korkar. Yeniden cezaevine girmek istemeyen Oğuz ise kaçmak için hazırlık yapar.",
+      "art": 2,
+      "date": "2010-06-09",
+      "lead": 7,
+      "other": 6,
+      "guests": [
+        7,
+        6,
+        58,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Daha adını bilmediğim bir çocuğun yarınını kendi ömrümle satın alabilir miyim?",
+      "side": "Leyla bütün çabasına rağmen Şevket’i kararından çeviremez. Ali Rıza çocuklarını yeniden bir araya getirmeye çalışırken bu haberi alır.",
+      "art": 15,
+      "date": "2010-06-16",
+      "lead": 6,
+      "other": 7,
+      "event": {
+        "speaker": 6,
+        "title": "Suçu üstlenme",
+        "theme": "Kardeşlik",
+        "line": "Ben susunca Leyla ile bebeği güvende olacak mı gerçekten?",
+        "options": [
+          {
+            "path": "G",
+            "action": "O gecenin saatlerini kaydet",
+            "result": "Şevket dört satır yazdı. Leyla’nın bir gün anlatmak isteyeceği şeyin izi kaldı.",
+            "after": "Leyla, ağabeyinin yazdığı saatlere kendi gördüğü dakikaları ekledi. Bir gün konuşursa nereden başlayacağını biliyordu."
+          },
+          {
+            "path": "B",
+            "action": "Leyla’ya yalnız kalmayacağına söz ver",
+            "result": "Leyla ağabeyinin elini tuttu. Söz, demir kapı kapandıktan sonra da kulağındaydı.",
+            "after": "Leyla gece korkuyla uyandığında ağabeyinin sözünü tekrarladı. Sabah ilk iş annesinin kapısını çaldı."
+          }
+        ]
+      },
+      "guests": [
+        6,
+        7,
+        5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "voice": "Kocamın kolunu tutan o ele güvenmek zorundayım. Keşke oğlumun eli olsaydı.",
+      "side": "Ali Rıza’nın oğlunu bağışlamasının önündeki en büyük engel cinayet suçlamasıdır. Duruşma günü aile savunmadan çıkacak habere bel bağlar.",
+      "art": 8,
+      "date": "2010-09-15",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        1,
+        58,
+        5,
+        6,
+        3
+      ]
+    },
+    {
+      "voice": "Herkes susuyorum sanıyor. İçimden kalkıp o kapıyı kırana kadar bağırıyorum.",
+      "side": "Babasının incinmesine dayanamayan Ayşe onunla birlikte evden ayrılır. Ali Rıza’nın seçmediği bu yol beklenmedik bir ihtimal doğurur.",
+      "art": 2,
+      "date": "2010-09-22",
+      "lead": 1,
+      "other": 6,
+      "guests": [
+        1,
+        6,
+        32,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "voice": "Beni almaya onca yolu gelmiş adama kendi evimde bir köşe açamadım.",
+      "side": "Oğuz üzerindeki baskının arttığını hisseder. Ali Rıza ise oğlunu hapse götüren yalanı duyurmanın yollarını arar.",
+      "art": 5,
+      "date": "2010-09-29",
+      "lead": 3,
+      "other": 1,
+      "guests": [
+        3,
+        1,
+        16,
+        48,
+        5,
+        4
+      ]
+    },
+    {
+      "voice": "Yıllarca senden uzağa oturtmak istedim çocuklarımı. Şimdi sesim en çok sana yetişiyor.",
+      "side": "Oğuz’un engelleriyle karşılaşan Ali Rıza’ya yardım ihtimali hiç beklemediği birinden, eski gelini Ferhunde’den gelir.",
+      "art": 8,
+      "date": "2010-10-06",
+      "lead": 1,
+      "other": 5,
+      "guests": [
+        1,
+        5,
+        48,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "voice": "Vaktiyle kapısını yüzüme kapatan adam şimdi beni arıyor. Bir kere de ben o kapıyı açsam?",
+      "side": "Fikret babasının bakımevinde olduğunu öğrenir. Şevket de içeride olmasına rağmen babasına yardım için bir yol bulur.",
+      "art": 12,
+      "date": "2010-10-13",
+      "lead": 4,
+      "other": 1,
+      "guests": [
+        4,
+        1,
+        3,
+        5,
+        6,
+        2
+      ]
+    },
+    {
+      "voice": "Babam bir kelime söylesin diye bekledim. Meğer sıra başından beri bendeymiş.",
+      "side": "Ferhunde’nin Serhat’a ulaştırdığı bilgiyle Leyla’nın babasına anlattıkları aynı sırrın iki ucudur. Bundan sonra Leyla’nın resmî bir adım atması gerekir.",
+      "art": 17,
+      "date": "2010-10-20",
+      "lead": 7,
+      "other": 1,
+      "guests": [
+        7,
+        1,
+        48,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "voice": "Şu kâğıdın altına imzamı atınca bebeğime yarın ne anlatacağımı da seçmiş olacağım.",
+      "side": "Oğuz’un kaçışı işleri zorlaştırır. Necla çekinerek de olsa ailesinin yanında yer almaya başlar. Leyla’dan gelen bir başka haber eve umut verir.",
+      "art": 9,
+      "date": "2010-10-27",
+      "lead": 7,
+      "other": 2,
+      "event": {
+        "speaker": 1,
+        "title": "Savcılığa başvuru",
+        "theme": "İtiraf",
+        "line": "Kızım, savcının önünde bu defa kendi sesini duyabilecek misin?",
+        "options": [
+          {
+            "path": "G",
+            "action": "İfadeyi Leyla’ya okut",
+            "result": "Leyla atlanan bir saati düzeltti. Son cümleyi kendi kelimeleriyle kurdu.",
+            "after": "Leyla düzelttiği saati unutmadı. Kızına bırakacağı hikâyenin ilk cümlesini o gün kendi seçti."
+          },
+          {
+            "path": "B",
+            "action": "Çıkışta onu bekle",
+            "result": "Ali Rıza koridorun ucundan ayrılmadı. Leyla kapıdan çıkınca ilk onun gözlerine baktı.",
+            "after": "Koridorda babasının beklediği yeri aklında tuttu. Bu kez bir kapının önünde Leyla bekledi."
+          }
+        ]
+      },
+      "guests": [
+        7,
+        2,
+        1,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "voice": "Kucağımda Ahu, kapının önünde yıllarca düşman bildiğimiz bir kadın. Babamın kalbine nasıl sığdık hepimiz?",
+      "side": "Leyla yeni doğan kızıyla bir hayata başlarken Oğuz’a veda etmek zorunda kalır. Evdekiler Ferhunde için Ali Rıza’nın kararını bekler.",
+      "art": 8,
+      "date": "2010-11-10",
+      "lead": 3,
+      "other": 7,
+      "guests": [
+        3,
+        7,
+        1,
+        4,
+        5,
+        2
+      ]
+    },
+    {
+      "voice": "Bir adım daha yaklaşınca adamı bulurum. Peki o zamana kadar içeride geçen günü kim geri verir?",
+      "side": "Serhat’ın bulduğu izler Oğuz’un etrafındaki alanı daraltır. Tekinlerin haber beklediği o karanlık gece bir başka endişe doğar.",
+      "art": 15,
+      "date": "2010-11-17",
+      "lead": 48,
+      "other": 6,
+      "guests": [
+        48,
+        6,
+        5,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "voice": "Kardeşimi şu yola çıkaran şey sevgi mi, öfke mi? Şimdi sormayacağım.",
+      "side": "Haber Şevket’in çıkma umudunu da sarsar. Necla’nın ayrılık kararını Ali’den duyan aile bu kez iki ayrı yerden haber bekler.",
+      "art": 5,
+      "date": "2010-11-24",
+      "lead": 3,
+      "other": 7,
+      "guests": [
+        3,
+        7,
+        5,
+        6,
+        8,
+        1
+      ]
+    },
+    {
+      "voice": "Bana el uzatan adamın derdi ne olursa olsun o odanın kapısı açılsın istiyorum.",
+      "side": "Oğuz’un öldüğü haberi doğru çıkmaz. Necla ile Ali’nin ayrılık kararını duyan Hayriye ise yine Ferhunde’den şüphelenir.",
+      "art": 8,
+      "date": "2010-12-01",
+      "lead": 7,
+      "other": 48,
+      "guests": [
+        7,
+        48,
+        32,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "voice": "Hayatımı karartan adamın yaşamasına sevineceğim günü hiç düşünmemiştim.",
+      "side": "Ceyda’nın mal varlığı planları sarsılırken Fikret, Leyla’yla konuştuktan sonra kendi kırgınlığına başka bir açıdan bakar.",
+      "art": 9,
+      "date": "2010-12-08",
+      "lead": 6,
+      "other": 12,
+      "guests": [
+        6,
+        12,
+        19,
+        23,
+        3,
+        5
+      ]
+    },
+    {
+      "voice": "Derecenin ucundaki küçücük çizgi ikimizi tekrar yan yana getirdi. Şimdi nereye bakacağımı bilmiyorum.",
+      "side": "Aynı çatıya dönmek Tahsin ile Fikret’in eski sorunlarını çözmez. Bir yandan da Tekinlerin beklediği iyi haberler gelmeye başlar.",
+      "art": 8,
+      "date": "2010-12-15",
+      "lead": 17,
+      "other": 3,
+      "guests": [
+        17,
+        3,
+        19,
+        25,
+        1,
+        2
+      ]
+    },
+    {
+      "voice": "Yıl dönümü için kırk mum bulmak kolay. Şevket’in sandalyesini kim hazırlayacak?",
+      "side": "Kırk yıllık hatıralar Ali Rıza ile Hayriye’nin etrafında yeniden anlatılır. Ailenin sevincine Şevket’in yokluğu eşlik eder.",
+      "art": 10,
+      "date": "2010-12-22",
+      "lead": 7,
+      "other": 3,
+      "event": {
+        "speaker": 2,
+        "title": "Evlilik yıldönümü",
+        "theme": "Eksik sandalye",
+        "line": "Kırk yıl oldu. Şevket’in tabağını yine de koyayım mı?",
+        "options": [
+          {
+            "path": "B",
+            "action": "Boş yere de bir tabak koy",
+            "result": "Ayşe ekmeğin ucunu o tabağa ayırdı. Sofranın bir yanı gece boyunca kimseye verilmedi.",
+            "after": "Şevket eve döndüğünde tabağının içinde Ayşe’nin ayırdığı ekmeği buldu. Bir an için kırkıncı yıl sofrasına yetişmiş oldu."
+          },
+          {
+            "path": "Y",
+            "action": "Şevket’e bir ses kaydı yolla",
+            "result": "Hayriye ile Ali Rıza’nın aynı anda güldüğü birkaç saniye, Şevket’e gönderilen en güzel hediye oldu.",
+            "after": "Yolculuğun başında Hayriye kaydı yeniden açtı. Ali Rıza’nın gülüşü vagonda birkaç saniye daha kaldı."
+          }
+        ]
+      },
+      "guests": [
+        7,
+        3,
+        1,
+        2,
+        8,
+        16
+      ]
+    },
+    {
+      "voice": "Yol uzun. İlk defa yanıma alacağım eşyaları ona sormadan seçiyorum.",
+      "side": "Final derlemesinde Oğuz’un itirafı, Şevket’in özgürlüğü, Sedef ile Emir’in düğünü ve Necla’nın Ali’ye verdiği bebek haberi de yer alır. Bunların tümü kısa tanıtımda açıklanmaz.",
+      "art": 6,
+      "date": "2010-12-29",
+      "lead": 2,
+      "other": 1,
+      "guests": [
+        2,
+        7,
+        6,
+        16,
+        8,
+        3
+      ]
+    }
+  ]
+}

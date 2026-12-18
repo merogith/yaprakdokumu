@@ -168,7 +168,7 @@ async function main(){
    console.log(new Date().toISOString(),branch,'denetleniyor');
    try{identity();checkRemote();sync(branch)}
    catch(err){
-    if(!/could not resolve|failed to connect|error connecting|connection (reset|timed out|refused|was aborted)|couldn't connect|timeout|timed out|no such host|network is unreachable|TLS handshake|HTTP 50[0234]|EAI_AGAIN|ECONNRESET|ENETUNREACH/i.test(err.message))throw err;
+    if(!/could not resolve|failed to connect|error connecting|connection (reset|timed out|refused|was aborted)|connectex: A connection attempt failed|couldn't connect|timeout|timed out|no such host|network is unreachable|TLS handshake|HTTP 50[0234]|EAI_AGAIN|ECONNRESET|ENETUNREACH/i.test(err.message))throw err;
     console.warn('Geçici ağ sorunu. Commit’ler korunuyor.',err.message);
    }
    console.log('60 saniye sonra yeniden denetlenecek. Durdurmak için Ctrl+C.');

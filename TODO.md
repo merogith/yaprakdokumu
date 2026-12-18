@@ -8,5 +8,7 @@
 | 4 | Zorluk eğrisini oyuncularla doğrulama | Özellikle 13. ve 19. akşamlarda ilk deneme, tekrar sayısı ve kullanılan kumanda tercihleri gözlenir. |
 | 5 | Tasarım kitabının yeni baskısı | İlk sürümün PDF dosyası korunur. Yeni baskıda değişen yaprak koşulları, mobil ekranlar ve eşleşmeler yer alır. |
 | 6 | Hikâyeyi yeni oyuncularla deneme | Özel yolun neden açıldığını ve serbest oyunun kaydı etkileyip etkilemediğini oyuncu kendi sözleriyle açıklayabilir. |
+| 7 | Tekinlerin sofrasındaki kararların anlaşılması | Yeni bir oyuncu bir söz verir, sonraki bölümde bulmacayı tamamlar ve puanın neden değiştiğini açıklayabilir. |
+| 8 | Portresiz 23 rolün ayrıntıları | Yeni sahne kanıtları geldikçe oyuncu ve rol kayıtlarını kontrol et. Doğrulanmış karakter özelliklerini oyun yorumu ve tasvirlerden ayır. |
 
 Önce [proje durumunu](PROJECT_STATE.md) ve açık Git değişikliklerini kontrol et. Tamamlanan işleri [değişiklik kaydına](CHANGELOG.md) taşı.

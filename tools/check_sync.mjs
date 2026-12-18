@@ -15,6 +15,9 @@ if(process.env.SOFRA_TEST_REMOTE){
  const original=cp.spawnSync;
  cp.spawnSync=(file,args,opts)=>{
   if(file==='gh'){
+   if(existsSync('offline')&&readFileSync('offline','utf8')==='windows'){
+    return {status:1,stdout:'',stderr:'dial tcp: connectex: A connection attempt failed because the connected party did not properly respond after a period of time'};
+   }
    const endpoint=args[1];
    assert.equal(args[0],'api');
    assert(['user','repos/merogith/yaprakdokumu'].includes(endpoint));
@@ -51,7 +54,7 @@ if(process.env.SOFRA_TEST_REMOTE){
  const workers=[];
  function start(cwd=local){
   const p=fork('tools/sync.mjs',['watch'],{cwd,execArgv:['--import',import.meta.url],
-   env:{...env,SOFRA_TEST_REMOTE:remote.replaceAll('\\','/')},silent:true,timeout:90000});
+   env:{...env,SOFRA_TEST_REMOTE:remote.replaceAll('\\','/')},silent:true,timeout:process.platform==='win32'?300000:90000});
   workers.push(p);
   p.log='';
   for(const s of [p.stdout,p.stderr])s.on('data',d=>p.log+=d.toString());
@@ -97,6 +100,8 @@ if(process.env.SOFRA_TEST_REMOTE){
   writeFileSync(join(local,'.git','info','exclude'),'/offline\n');
   writeFileSync(join(local,'offline'),'');
   assert.equal(await step(a),'tick','Ağ kesilince izleyici durdu. '+a.log);
+  writeFileSync(join(local,'offline'),'windows');
+  assert.equal(await step(a),'tick','Windows zaman aşımında izleyici durdu. '+a.log);
   assert.equal(head(remote),published);assert.equal(head(local),saved);
   rmSync(join(local,'offline'));
   assert.equal(await step(a),'tick',a.log);

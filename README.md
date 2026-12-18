@@ -1,12 +1,17 @@
-# Çarşamba Sofrası
+# Yaprak Dökümü · Tekinlerin Sofrası
 
-**[Yaprak Dökümü · 174 bölümü oyna](https://merogith.github.io/yaprakdokumu/#hikaye)** · **[Çarşamba Sofrası · 24 akşamı oyna](https://merogith.github.io/yaprakdokumu/#sofra)**
+**[Sofrayı kur](https://merogith.github.io/yaprakdokumu/#sofra)** · [Bulmacalar](https://merogith.github.io/yaprakdokumu/#bulmaca) · [174 bölümü oyna](https://merogith.github.io/yaprakdokumu/#hikaye) · [Aile defteri](https://merogith.github.io/yaprakdokumu/#aile) · [İzleme kulübü](https://merogith.github.io/yaprakdokumu/#kulup)
 
 ## Yaprak Dökümü
 
 İstanbul’daki eski evin onarımıyla Necla’nın okul masrafları aynı güne denk geliyor. Ali Rıza olarak parayı nasıl kullanırsın? İlk kararın yıllar sonra bavuluna ne koyabileceğini bile değiştirebilir.
 
-Beş sezon boyunca 16 farklı karakterin yerine geç. Her bölümde bir karar verip sonucunu oku. **Bağ**, **Gerçek** ve **Özgürlük** seçimlerinden en sık yaptığın, oyunun üç sonundan birini açar. 376 seçeneğin 28’i önceki kararlara bağlı. **Aile defteri** için kitap simgesine dokun. Kararlarını görebilir veya numarasını seçtiğin bölümü kaydını değiştirmeden deneyebilirsin.
+1. **Sofra** ekranında altı kişiden ikisine dokunarak yer değiştir. İpuçlarını tamamlayınca birini dinle. 27 özel sofrada vereceğin söz, sonraki bölümde yeni bir sahne açabilir.
+2. **Bulmaca** ekranında hesabı tuttur, fotoğrafı birleştir, portreleri eşleştir, pencereleri aydınlat veya hatıraları sırala. Önceki bölümde söz verdiysen bu bölümün bulmacasını çözerek karşılığını gör. **5 oyun** menüsünde hepsini serbestçe dene.
+3. **Hikâye** ekranında bölümün kararını ver. İki yaprağı da kazandıysan kararın çift puan getirir. Dilersen doğrudan karar vererek de ilerleyebilirsin. 16 rol ve 376 seçenek var. 28 özel yol önceki kararlara bağlı. **Bağ**, **Gerçek** ve **Özgürlük** puanları üç sondan birini açar.
+4. **Aile** ekranında bir isme dokun. Karakterin geçmişine ve bağlarına bak, onu sofrada dinledikçe açılan konuşmaları tekrar oku. Üstteki kitap simgesinden bütün kararlarını görebilir veya bir bölümü kaydını değiştirmeden deneyebilirsin.
+
+[Sofranın telefon görünümü](docs/tekinler.png) · [Masraf defteri](docs/bulmaca.png) · [Karar ekranı](docs/hikaye.png)
 
 Her bölüm dizideki olaydan başlar. Kararlar, sonuçlar ve oyun sonları bu oyun için yazıldı. [Bölüm verisinde](data/story.json) 174 kaynak adresi var. Finalde tanıtımın anlatmadığı gelişmeler için arşivin final incelemesi ile [son buluşma](https://www.kanald.com.tr/yaprakdokumu/foto-galeri/son-yaprak-ali-riza-bey) ve [dönüş](https://www.kanald.com.tr/yaprakdokumu/foto-galeri/basladigi-yerde-biten-yaprak-dokumu) galerileri de kullanıldı. Şiddet, kayıp ve yas temaları içerir.
 
@@ -24,9 +29,11 @@ Bir apartmanda eski bir televizyon bulundu. Komşular her çarşamba toplanıp d
 
 İlk açılışı internet bağlantısıyla yap. Kurulumdan sonra aynı tarayıcı ve cihazda çevrimdışı devam edebilirsin. Destekleyen tarayıcılarda yükleme seçeneğiyle veya iPhone’da Safari’nin Ana Ekrana Ekle menüsüyle oyunu uygulama olarak açabilirsin. Tarayıcı verilerini silmek yerel kaydı da siler.
 
-[Hikâyenin telefon görünümü](docs/hikaye.png) · Sofranın ortasındaki **Yaprak Dökümü** düğmesinden o akşama karşılık gelen bölümü de deneyebilirsin.
+Kulüpte sofranın ortasındaki **Yaprak Dökümü** düğmesinden o akşama karşılık gelen bölümü de deneyebilirsin.
 
 Dosyaları indirdiysen `index.html` dosyasını tarayıcıda aç. Kod, çizimler, bölüm notları ve Türkçe yazı tipleri içindedir. Cihazın dosya ön izlemesi betikleri desteklemiyorsa tarayıcıyla açmak gerekir. Yerel dosya kaydı tarayıcıya göre değişir. İnternet üzerinden kurulum için HTTPS gerekir.
+
+### İzleme kulübünün kuralları
 
 1. Bora ile Şükran’a dokunarak yerlerini değiştir. Tarık’a kimin hangi sırada itiraz edeceğini kontrol et. Profil düğmesinden tepkileri öğren.
 2. Sofrayı kur. Her sözde kartı sola ya da sağa kaydır veya istediğin düğmeye dokun. Seçeneklerin altında gerilim, güven ve kasaya gelecek net değişimler görünür. Gerilim 100 olursa, güven veya kasa sıfıra düşerse aynı geceyi tekrar denersin.

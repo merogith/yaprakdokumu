@@ -1,5 +1,13 @@
 # Değişiklik kaydı
 
+## 19 Aralık 2026 · Tekinlerin Sofrası
+
+- Ana ekran Tekinlerin Sofrası oldu. Eski 24 akşam, üç kulüp sonu ve kulüp kaydı `#kulup` altında korunuyor.
+- 174 bölümün her birine iç ses, yan olay, altı kişilik yerleştirme ve beş türden bir bulmaca eklendi. 27 özel akşamda iki sözden biri seçilebiliyor. Sonraki bulmacayı çözünce seçilen sözün devamı okunuyor.
+- Aile defterine 59 karakter ve rol, 46 bağ, 195 kadro kaydı ve 108 özel konuşma eklendi. 36 yeni portre ve 12 yeni mekân çevrimdışı çalışıyor.
+- Kayıtlar önceki karar sırasını koruyor. Yeni hamleler, sözü tutma ve yakınlık aynı hikâye kaydına bağlandı.
+- Windows izleyicisi GitHub bağlantısındaki geçici `connectex` zaman aşımında bir sonraki denetim turuna geçiyor. Tek kopya ve ayrışma kontrolleri korundu.
+
 ## 17 Aralık 2026 · Yaprak Dökümü’nün beş sezonu
 
 - 174 bölüm için ayrı rol, karar kartı ve sonuçlar yazıldı. 348 temel seçenek ve 28 koşullu yol üç oyun sonuna bağlandı.

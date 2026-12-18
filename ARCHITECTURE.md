@@ -8,6 +8,9 @@ Tarayıcıdaki tek oyunculu oyun için sunucu, hesap veya npm paketi gerekmez. N
 | --- | --- |
 | [tools/load.mjs](tools/load.mjs) | Dokuz JSON dosyasını okur ve sofra modelini oluşturur. |
 | [tools/story.mjs](tools/story.mjs) | 174 bölümün seçimlerini doğrular, izleri ve sonu hesaplar. |
+| [tools/family.mjs](tools/family.mjs) | Sofraları ve bölüm oyunlarını üretir, kayıtları doğrular. Söz, yakınlık, yaprak ve ortak son puanlarını hesaplar. |
+| [design/family.js](design/family.js) | Sofra, kişisel konuşmalar, beş oyun, ilişki sayfaları ve oyuncu araması. |
+| [data/family.json](data/family.json) | Bölüm başına konuklar, iç ses, yan olay ve görsel. Portreler, roller, ilişkiler ve 27 akşamın sözleri. |
 | [design/hikaye.js](design/hikaye.js) ve [hikaye.css](design/hikaye.css) | Mod geçişi, Aile defteri, hikâye kaydı ve serbest oyun. |
 | [tools/model.mjs](tools/model.mjs) | Durum geçişlerini, söz sırasını, masa tepkisini, hafızayı ve finali hesaplar. |
 | [design/sofra.template](design/sofra.template) | Yerleşim, kartlar, diyaloglar ve tarayıcı kaydı. |
@@ -44,9 +47,13 @@ Kimlikler portre konumunu, açılış sırasını ve eski kayıtların anlamın�
 
 ## Hikâye kaydı
 
-Adres sonundaki `#hikaye` ve `#sofra` iki ayrı akışı açar. Adreste seçim yoksa `yd.oyun` anahtarı son modu hatırlar. Doğrudan hikâye açılışında sofra kaydına yazılmaz. [story.json](data/story.json) dizisinde sıra bölüm numarasıdır. Her kayıtta rol, ilişkili kişi, olay, kaynak, seçenek ve sonuçlar bulunur. `requires: [91, 1]` gibi bir koşul, 91. bölümün sıfırdan sayılan 1. seçeneği oynandıysa üçüncü şıkkı açar.
+Adres sonundaki `#sofra`, `#bulmaca`, `#hikaye` ve `#aile` aynı bölümün ekranlarıdır. Çarşamba Sofrası ayrı kaydıyla `#kulup` altında açılır. Adreste seçim yoksa `yd.oyun` anahtarı son modu hatırlar. İlk girişte Tekinlerin Sofrası açılır. [story.json](data/story.json) dizisinde sıra bölüm numarasıdır. Her kayıtta rol, ilişkili kişi, olay, kaynak, seçenek ve sonuçlar bulunur. `requires: [91, 1]` gibi bir koşul, 91. bölümün sıfırdan sayılan 1. seçeneği oynandıysa üçüncü şıkkı açar.
 
 `yd.hikaye.1` değerinde `version: 1`, şık numaraları `picks` ve `view` bulunur. Aşamalar `choose → reply → choose/final`. `storyModel.replay` bütün seçimlerin oynanabildiğini sınar. Dizi sırasını ve şıkların anlamını değiştirmek kayıt geçişi gerektirir. Geçersiz veri yedeklenemezse yazma kapanır. Başka bir sekme kaydı değiştirirse üzerine yazılmaz. Serbest seçimler yalnızca bellekte tutulur.
+
+İsteğe bağlı `home` alanının anahtarı sıfır tabanlı bölüm indisidir. Yalnızca oynanan sofraların yerleri, kartları, sayaçları, seçilen konuk ve söz indisleri tutulur. Kayıt açılırken bütün konuklar ve parçalar doğrulanır. `familyModel.tally` puan, yakınlık ve bonusları kararlardan ve çözümlerden üretir. Eski kayıtlar ek alan olmadan açılır. Önceki sürümlerin yüklenebilmesi için aynı bölümde konukların sırası, oyun türü, karıştırma tohumu ve seçenek sırası sabit kalmalıdır.
+
+Bölüm ve konuk sıraları arşiv kodlarıyla aynı anlamı taşımaz. `people` içindeki ilk kişinin oyun kimliği 1’dir. `portraits` her çizimin kişi kimliğine karşılığını tutar. `art` 1–18 aralığında bir mekân seçer. Üç ayrı sahne görselinin her birinde iki sütun ve üç sıra vardır. Yırtık fotoğraf oyununda her sahne yeniden altıya bölünür.
 
 ## Çevrimdışı çalışma
 
